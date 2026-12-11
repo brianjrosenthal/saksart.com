@@ -2,8 +2,8 @@
  * A canvas replay of the site's original Flash intro; the motion, images and music
  * come from that file (see timeline.js and tools/extract_flash_intro.py).
  *
- * Plays once per browser session on the homepage; "#intro" in the URL or
- * SaksIntro.play() replays it. Skipped for visitors who ask for reduced motion.
+ * Plays every time the homepage loads; SaksIntro.play() replays it without a reload.
+ * Visitors who ask for reduced motion only see it if they ask ("#intro" or the replay link).
  */
 (function () {
   var data = window.SAKS_INTRO;
@@ -11,9 +11,6 @@
   var HOLD = 900;   // ms the finished logo stays before the homepage appears
   var FADE = 900;   // ms cross-fade to the homepage
   var active = null;
-
-  function seen() { try { return sessionStorage.getItem('saksIntroSeen'); } catch (e) { return null; } }
-  function markSeen() { try { sessionStorage.setItem('saksIntroSeen', '1'); } catch (e) {} }
 
   function loadImages(done) {
     var names = {}, left = 0, images = {};
@@ -72,7 +69,6 @@
   function play(opts) {
     if (active || !data) return;
     opts = opts || {};
-    markSeen();
 
     var overlay = document.createElement('div');
     overlay.id = 'saks-intro';
@@ -178,5 +174,5 @@
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var m = /[?&]introframe=([\d.]+)/.exec(location.search);
   if (m) play({ frame: parseFloat(m[1]) });
-  else if (forced || (!seen() && !reduced)) play();
+  else if (forced || !reduced) play();
 })();
