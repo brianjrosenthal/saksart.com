@@ -128,6 +128,8 @@ For more of her work, please visit <a href="https://www.judyrosenthal.com">www.j
 '''
 
 
+PORT_MAG_URL = 'http://www.portarchive.com/1971/09-September%20Page%201%20to%2020.pdf'
+PORT_MAG_COPY = 'uploads/About/PortOfHoustonMagazine-1971-09.pdf'   # downloaded 2026-12-11; not in pmwiki/
 BIO_ARTICLES = [
     ('June 25, 2009 - "Saks Wins First Place in American Heritage Contest"',
      'https://jhvonline.com/saks-wins-first-prize-in-american-heritage-contest-p7034-152.htm'),
@@ -170,6 +172,9 @@ def subpage(name, s):
             page = page.replace(headline + '</a>', f"{headline}</a> (<a class='urllink' href='{url}'>online article</a>)")
         for award, url in BIO_AWARDS:   # and link the same articles from the awards they report
             page = page.replace(award + '\n', f"{award} (<a class='urllink' href='{url}'>Jewish Herald-Voice article</a>)\n")
+        # local copy of the 1971 Port of Houston Magazine issue, in case portarchive.com goes away
+        page = page.replace(PORT_MAG_URL + '</a>', PORT_MAG_URL + "</a> (Archive: <a class='urllink' "
+                            f"href='{rel}{PORT_MAG_COPY}'>link</a>)")
     return page
 
 
@@ -257,6 +262,8 @@ if __name__ == '__main__':
     raw = {f[:-5].replace('.', '/', 1): open(os.path.join(cdir, f), encoding='utf-8', errors='replace').read()
            for f in sorted(os.listdir(cdir)) if f.endswith('.html')}
     PAGES = set(raw) - DROP_PAGES
+    with open(os.path.join(OUT, PORT_MAG_COPY), 'rb') as f:        # the only www/ file with no source elsewhere
+        port_mag = f.read()
     for entry in (os.listdir(OUT) if os.path.isdir(OUT) else []):   # keep www/intro (see extract_flash_intro.py)
         if entry != 'intro':
             e = os.path.join(OUT, entry)
@@ -267,6 +274,9 @@ if __name__ == '__main__':
     for name in sorted(PAGES):
         write(name + '/index.html', subpage(name, raw[name]))
     write('.nojekyll', '')
+    os.makedirs(os.path.dirname(os.path.join(OUT, PORT_MAG_COPY)), exist_ok=True)
+    with open(os.path.join(OUT, PORT_MAG_COPY), 'wb') as f:
+        f.write(port_mag)
     write('css/wiki.css', WIKI_CSS)
     for src, dst in [('saksart/pmwiki.css', 'pmwiki.css'), ('saksart/saksart.css', 'saksart.css'),
                      ('saksart_home/pmwiki.css', 'home.css')]:
