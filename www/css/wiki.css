@@ -1,0 +1,14 @@
+div#wikibody p { font-size: 14px; }
+table.category_pieces { width: 660px; }
+table.category_pieces td { text-align: center; vertical-align: middle; width: 180px; }
+div#wikibody li a { text-decoration: none; }
+div#wikibody li a.selflink { font-style: italic; }
+
+ul, ol, pre, dl, p { margin-top:0px; margin-bottom:0px; }
+.vspace { margin-top:1.33em; }
+.indent { margin-left:40px; }
+.outdent { margin-left:40px; text-indent:-40px; }
+img { border:0px; }
+.frame { border:1px solid #cccccc; padding:4px; background-color:#f9f9f9; }
+.lfloat { float:left; margin-right:0.5em; }
+.rfloat { float:right; margin-left:0.5em; }
