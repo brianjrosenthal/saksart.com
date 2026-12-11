@@ -118,7 +118,7 @@ SUB_BODY = '''<body>
 <div id="copyright">
 	<hr>
 <p>The rights to all artwork on this web site are owned exclusively by Judith-Ann Saks &copy;, all rights reserved.
-For written permission to copy or redistribute, please contact Judith-Ann Saks at "jhir at swbell.net".
+For more of her work, please visit <a href="https://www.judyrosenthal.com">www.judyrosenthal.com</a>.
 </p><hr>
 </div>
 </div> <!-- main div -->
@@ -126,6 +126,20 @@ For written permission to copy or redistribute, please contact Judith-Ann Saks a
 </body>
 </html>
 '''
+
+
+BIO_ARTICLES = [
+    ('June 25, 2009 - "Saks Wins First Place in American Heritage Contest"',
+     'https://jhvonline.com/saks-wins-first-prize-in-american-heritage-contest-p7034-152.htm'),
+    ('July 26, 2007 - "Local Artist Wins National First Prize"',
+     'https://jhvonline.com/local-artist-wins-national-first-prize-for-painting-p2815-96.htm'),
+]
+
+
+BIO_AWARDS = [
+    ('NSDAR: "A Patchwork of Our Past", 2009', BIO_ARTICLES[0][1]),
+    ('NSDAR: "Jamestowne: A New Day-A Heritage Remembered", 2007', BIO_ARTICLES[1][1]),
+]
 
 
 def subpage(name, s):
@@ -143,11 +157,20 @@ def subpage(name, s):
 <br /><a class='urllink' href='https://jhvonline.com/saks-wins-first-prize-in-american-heritage-contest-p7034-152.htm'>Saks wins first prize in American Heritage contest</a>
 </p>
 <div class='vspace'></div>""", text)
+    # Jamestowne page: link the newspaper article about its award
+    text = text.replace('<p>This painting has won a National First Prize for Acrylics.\n</p>',
+                        "<p>This painting has won a National First Prize for Acrylics.\n<a class='urllink' href='https://jhvonline.com/local-artist-wins-national-first-prize-for-painting-p2815-96.htm'>Read about the award in the Jewish Herald-Voice</a>.\n</p>")
     if 'paypal' in text.lower() or '<form' in text.lower():
         problems.append(f'{name}: paypal/form left over')
     bio = 'selflink' if name == 'About/Biography' else 'wikilink'
     body = SUB_BODY.format(bio=bio, menu=menu, text=text)
-    return DOCTYPE + SUB_HEAD.format(title=title, rel=rel) + rewrite(body, rel, name)
+    page = DOCTYPE + SUB_HEAD.format(title=title, rel=rel) + rewrite(body, rel, name)
+    if name == 'About/Biography':       # add the online versions of the two Jewish Herald-Voice articles
+        for headline, url in BIO_ARTICLES:
+            page = page.replace(headline + '</a>', f"{headline}</a> (<a class='urllink' href='{url}'>online article</a>)")
+        for award, url in BIO_AWARDS:   # and link the same articles from the awards they report
+            page = page.replace(award + '\n', f"{award} (<a class='urllink' href='{url}'>Jewish Herald-Voice article</a>)\n")
+    return page
 
 
 def homepage(s):
@@ -162,6 +185,9 @@ def homepage(s):
            f"<br />For more recent work, visit <a class='urllink' href='{NEW_SITE}'>www.judyrosenthal.com</a>.\n"
            "</p>\n</div>\n")
     body = body.replace(old, new)
+    # contact row with the artist's email is gone; the judyrosenthal.com link above replaces it
+    body = re.sub(r'\t<tr>\n\t\t<td width=20><img src="/images/tp.gif" width=10 height=1></td>\n'
+                  r'\t\t<td class=CopyrightText>For written permission.*?</tr>\n', '', body, flags=re.S)
     out = f'''<html>
 <head>
   <title>Saks Art | Art by Judith-Ann Saks</title>
