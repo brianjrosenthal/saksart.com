@@ -1,0 +1,23 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.3) Gecko/20070309 Firefox/2.0.0.3
+author=
+csum=
+ctime=1180292649
+host=65.65.25.172
+name=Abstract.Frog
+rev=4
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:frog_260px.png \\%0a'''The Handsome Prince'''\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a%25apply=a target:_blank%25 [[Attach:frog_full.jpg | Full Size]]%0a%3c/div>%0a! The Handsome Prince%0aGreen frog on a Lily Pad. Did your prince turn into a frog? Or will this frog turn into your prince? %0a%0a(:include Abstract/Sidebar :)
+time=1180292760
+author:1180292760=
+diff:1180292760:1180292740:=3c3%0a%3c '''The Handsome Prince'''\\%0a---%0a> The Handsome Prince\\%0a
+host:1180292760=65.65.25.172
+author:1180292740=
+diff:1180292740:1180292719:=6c6%0a%3c %25apply=a target:_blank%25 [[Attach:frog_full.jpg | Full Size]]%0a---%0a> [[Attach:frog_full.jpg | Full Size]]%0a
+host:1180292740=65.65.25.172
+author:1180292719=
+diff:1180292719:1180292649:=6c6%0a%3c [[Attach:frog_full.jpg | Full Size]]%0a---%0a> [[Attach:frog_full.jpg]]%0a
+host:1180292719=65.65.25.172
+author:1180292649=
+diff:1180292649:1180292649:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:frog_260px.png \\%0a%3c The Handsome Prince\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:frog_full.jpg]]%0a%3c %3c/div>%0a%3c ! The Handsome Prince%0a%3c Green frog on a Lily Pad. Did your prince turn into a frog? Or will this frog turn into your prince? %0a%3c %0a%3c (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1180292649=65.65.25.172

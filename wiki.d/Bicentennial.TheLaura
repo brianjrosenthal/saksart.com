@@ -1,0 +1,75 @@
+version=pmwiki-2.2.130 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+author=
+charset=UTF-8
+csum=
+ctime=1182308374
+host=72.89.117.3
+name=Bicentennial.TheLaura
+rev=22
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:the_Laura_260px.png \\%0aThe Laura\\%0a&copy; Judith-Ann Saks '-1975 All Rights Reserved-''++'\\%0aoil on canvas\\%0a%0a[[Attach:The_Laura_full.jpg | Larger Image]]%0a%0a%3c/div>%0a%0a! The Laura%0aThe Laura was the first steamer to come to Houston. The Allen brothers, Augustus and John, were high powered promoters who had the knack of making their claims come true. Following the Battle of San Jacinto, which freed Texas from Mexico, the Allens purchased about ten thousand acres of land for about one dollar per acre and began advertising Houston in leading newspapers in the United States, including New York, Washington, New Orleans, Mobile, and St. Louis. Houston was pictured in the ad of August 30, 1836 as destined to become a thriving metropolis, with activity humming as buildings would be constructed and trade would be busily carried on.%0a%0aThe city was represented as having a delightful climate and only a few pleasant hours sailing from the bay where one might make excursions and enjoy the seafood. Actually, Houston was an almost uninhabited wilderness including steaming mosquito-infested swamps that were later drained. This location was twelve to fifteen miles by water and eight or ten miles by land further up Buffalo Bayou from Harrisburg, an already existing bayou port. The banks of these twelve or fifteen miles of bayou were covered with dense growth of trees and brush, and the channel was infested with alligators. Houston existed only in the minds of the promoters and on a crude map drawn by Augustus Allen.%0a%0aThe Allens had taken soundings from Harrisburg to their proposed site to determine the bayou's depth. Some months after the announcement of Houston, the founders hired Captain Thomas Wigg Grayson to bring the Laura from Columbus, Texas, to Houston. Since this was a promotional venture to Houston the ship carried not only a large number of newcomers including heroes of the Battle of San Jacinto, but also prominent people, such as judges and professional men with their ladies in fine clothes, who made the trip as an excursion. It was an easy, pleasant trip to Harrisburg, but the twelve to fifteen miles of winding bayou from Harrisburg to Houston took three long days during which both passengers and crew removed logs and obstructions from the bayou while keeping a watch for alligators. Francis R. Lubbock, later a Texas governor, and some of the passengers became impatient and went ahead in a yawl. They missed Houston and backed down the bayou looking for it. When they saw a road cut to the water's edge(now Main Street) with wagon tracks, footprints, and lot stakes, they had found Houston. Governor Lubbock, in his memoirs, stated that he wasn't present when Columbus discovered America, but he was there when Houston was discovered.%0a%0aThis first Bicentennial painting shows the Laura docking at Allen's Landing with Captain Grayson in the wheelhouse and two men assisting with a rope. The man standing in formal dress to the right of the man on shore with the rope is Augustus Allen. He frequently wore a stove-pipe hat, but here it is safely set aside out of sight so it would not be injured in the activity and excitement of supervising the landing or be blown into the bayou. The man with the thumbs in his vest behind the man holding the rope is John Kirby Allen, who made the trip with the Laura. The artist sketched portraits of the Allen brothers and Captain Grayson in the Texas room of the Central Library and used them in painting these persons in positions consistent with their personalities. There are several frontiersmen and a dog on the lower deck. From the upper deck, the excursionists in their fine clothes and other passengers watch the landing.%0a%0aThe foliage is what would be expected. Behind the group on land is a willow tree above which is a magnolia tree. The artist thought that it would be pretty to show the magnolia tree in full bloom, but the director of the Arboretum, Bill Basham, said, "No, not in January". So no blossoms were included. To the upper left is a cottonwood tree; at the lower left is a holly tree below which cattails grow. In the background are Cyprus trees.%0a%0aThe blue flag with one gold star at the prow of the Laura is the Burnett flag that flew over the Republic of Texas during its first two years. The United States flag on the stern has twenty-five stars which was used for only one year--from the time Arkansas became a state until Michigan was admitted.%0a%0aThis painting portrays the birth of Houston's water transportation system in January,1837.%0a%0a%0a%0a(:include Bicentennial/Sidebar :)
+time=1779486289
+author:1779486289=
+diff:1779486289:1459167929:=8a9,36%0a> (:table width="260":)%0a> (:cellnr:)10" x 13" Gicl&eacute;e%0a> (:cell:)$89%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="The Laura, 10'' x 12'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8001_10_12">\%0a> %3cinput type="hidden" name="amount" value="89">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cell:)%0a> (:cellnr:)12" x 16" Gicl&eacute;e%0a> (:cell:)$175%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="The Laura, 12'' x 16'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8001_12_16">\%0a> %3cinput type="hidden" name="amount" value="175">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)15" x 20" Gicl&eacute;e%0a> (:cell:)$299%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value=", 15'' x 20'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8001_15_20">\%0a> %3cinput type="hidden" name="amount" value="299">\%0a> (:include Site.PaypalFormEnd:)%0a> (:tableend:)%0a> [[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a
+host:1779486289=72.89.117.3
+author:1459167929=
+diff:1459167929:1459166795:=8c8,9%0a%3c %0a---%0a> [[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a> %0a36d36%0a%3c [[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a
+host:1459167929=94.174.160.84
+author:1459166795=
+diff:1459166795:1459166750:=
+host:1459166795=94.174.160.84
+author:1459166750=
+diff:1459166750:1306000879:=
+host:1459166750=94.174.160.84
+author:1306000879=
+diff:1306000879:1306000029:=8,38c8%0a%3c [[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a%3c %0a%3c (:table width="260":)%0a%3c (:cellnr:)10" x 13" Gicl&eacute;e%0a%3c (:cell:)$89%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="The Laura, 10'' x 12'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8001_10_12">\%0a%3c %3cinput type="hidden" name="amount" value="89">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cell:)%0a%3c (:cellnr:)12" x 16" Gicl&eacute;e%0a%3c (:cell:)$175%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="The Laura, 12'' x 16'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8001_12_16">\%0a%3c %3cinput type="hidden" name="amount" value="175">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)15" x 20" Gicl&eacute;e%0a%3c (:cell:)$299%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value=", 15'' x 20'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8001_15_20">\%0a%3c %3cinput type="hidden" name="amount" value="299">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:tableend:)%0a%3c %3c/div>%0a%3c %0a---%0a> %0a
+host:1306000879=70.240.77.170
+author:1306000029=
+diff:1306000029:1305999972:=6c6,35%0a%3c %0a---%0a> %3c/div>[[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a> %0a> (:table width="260":)%0a> (:cellnr:)10" x 13" Gicl&eacute;e%0a> (:cell:)$89%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="The Laura, 10'' x 12'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8001_10_12">\%0a> %3cinput type="hidden" name="amount" value="89">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cell:)%0a> (:cellnr:)12" x 16" Gicl&eacute;e%0a> (:cell:)$175%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="The Laura, 12'' x 16'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8001_12_16">\%0a> %3cinput type="hidden" name="amount" value="175">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)15" x 20" Gicl&eacute;e%0a> (:cell:)$299%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value=", 15'' x 20'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8001_15_20">\%0a> %3cinput type="hidden" name="amount" value="299">\%0a> (:include Site.PaypalFormEnd:)%0a> (:tableend:)%0a> %3c/div>%0a
+host:1306000029=70.240.77.170
+author:1305999972=
+diff:1305999972:1305999383:=
+host:1305999972=70.240.77.170
+author:1305999383=
+diff:1305999383:1305999297:=5a6%0a> [[Attach:The_Laura_full.jpg | Larger Image]]%0a36,37d36%0a%3c [[Attach:The_Laura_full.jpg | Larger Image]]%0a%3c %0a
+host:1305999383=70.240.77.170
+author:1305999297=
+diff:1305999297:1305999183:=7,8c7,9%0a%3c %3c/div>[[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a%3c %0a---%0a> %3c/div>%0a> [[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a> %0a
+host:1305999297=70.240.77.170
+author:1305999183=
+diff:1305999183:1305999160:=
+host:1305999183=70.240.77.170
+author:1305999160=
+diff:1305999160:1298500117:=8,37d7%0a%3c [[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a%3c %0a%3c (:table width="260":)%0a%3c (:cellnr:)10" x 13" Gicl&eacute;e%0a%3c (:cell:)$89%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="The Laura, 10'' x 12'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8001_10_12">\%0a%3c %3cinput type="hidden" name="amount" value="89">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cell:)%0a%3c (:cellnr:)12" x 16" Gicl&eacute;e%0a%3c (:cell:)$175%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="The Laura, 12'' x 16'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8001_12_16">\%0a%3c %3cinput type="hidden" name="amount" value="175">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)15" x 20" Gicl&eacute;e%0a%3c (:cell:)$299%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value=", 15'' x 20'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8001_15_20">\%0a%3c %3cinput type="hidden" name="amount" value="299">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:tableend:)%0a%3c %3c/div>%0a
+host:1305999160=70.240.77.170
+author:1298500117=
+diff:1298500117:1298499926:=
+host:1298500117=12.106.206.233
+author:1298499926=
+diff:1298499926:1298483036:=
+host:1298499926=12.106.206.233
+author:1298483036=
+diff:1298483036:1298482972:=4c4%0a%3c &copy; Judith-Ann Saks '-1975 All Rights Reserved-''++'\\%0a---%0a> &copy; Judith-Ann Saks 1975 All Rights Reserved\\%0a
+host:1298483036=70.240.72.185
+author:1298482972=
+diff:1298482972:1298323715:=4c4%0a%3c &copy; Judith-Ann Saks 1975 All Rights Reserved\\%0a---%0a> &copy; Judith-Ann Saks\\%0a
+host:1298482972=70.240.72.185
+author:1298323715=
+diff:1298323715:1298323683:=
+host:1298323715=70.240.72.185
+author:1298323683=
+diff:1298323683:1298323680:=
+host:1298323683=70.240.72.185
+author:1298323680=
+diff:1298323680:1182398109:=
+host:1298323680=70.240.72.185
+author:1182398109=
+diff:1182398109:1182358450:=
+host:1182398109=68.88.224.156
+author:1182358450=
+diff:1182358450:1182308635:=25c25%0a%3c (:include Bicentennial/Sidebar :)%0a\ No newline at end of file%0a---%0a> (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182358450=68.88.224.156
+author:1182308635=
+diff:1182308635:1182308374:=
+host:1182308635=65.67.159.144

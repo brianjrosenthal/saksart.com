@@ -1,0 +1,17 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182760426
+host=70.240.71.147
+name=Nature.RiverWithPinkHighlights
+rev=2
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:mother_and_child_260px.png \\%0aMother and Child\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:mother_and_child_full.jpg | Larger Image]]%0a%3c/div>%0a! Mother and Child%0aPeaceful lake with ducks.%0a%0a(:include Nature/Sidebar :)
+time=1182760493
+author:1182760493=
+diff:1182760493:1182760426:=
+host:1182760493=70.240.71.147
+author:1182760426=
+diff:1182760426:1182760426:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:mother_and_child_260px.png \\%0a%3c Mother and Child\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:mother_and_child_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Mother and Child%0a%3c Peaceful lake with ducks.%0a%3c %0a%3c (:include Nature/Sidebar :)%0a\ No newline at end of file%0a
+host:1182760426=70.240.71.147

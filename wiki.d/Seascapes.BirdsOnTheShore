@@ -1,0 +1,35 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182859010
+host=70.240.91.183
+name=Seascapes.BirdsOnTheShore
+rev=8
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:birds_on_the_shore_260px.png \\%0aBirds on the Shore\\%0a&copy; Judith-Ann Saks\\%0aoil on paper\\%0a[[Attach:Birds_on_the_Shore_full.jpg | Larger Image]]%0a%3c/div>%0a! Birds on the Shore%0aBirds feed at a deserted part of the beach at sunrise.%0a%0a(:include Seascapes/Sidebar :)
+time=1183928799
+author:1183928799=
+diff:1183928799:1182875431:=5c5%0a%3c oil on paper\\%0a---%0a> oil on canvas\\%0a
+host:1183928799=70.240.91.183
+author:1182875431=
+diff:1182875431:1182875413:=11c11%0a%3c (:include Seascapes/Sidebar :)%0a\ No newline at end of file%0a---%0a> (:include Seascape/Sidebar :)%0a\ No newline at end of file%0a
+host:1182875431=65.65.183.203
+author:1182875413=
+diff:1182875413:1182859170:=9,10c9%0a%3c Birds feed at a deserted part of the beach at sunrise.%0a%3c %0a---%0a> %0a
+host:1182875413=65.65.183.203
+author:1182859170=
+diff:1182859170:1182859150:=9a10,11%0a> Birds hunt for food on the shore.%0a> %0a
+host:1182859170=70.240.68.29
+author:1182859150=
+diff:1182859150:1182859101:=9,11c9,10%0a%3c %0a%3c Birds hunt for food on the shore.%0a%3c %0a---%0a> At sunrise birds hunt for food on the shore.%0a> %0a
+host:1182859150=70.240.68.29
+author:1182859101=
+diff:1182859101:1182859073:=9,10c9,10%0a%3c At sunrise birds hunt for food on the shore.%0a%3c %0a---%0a> At sunrise, birds hunt for food on the shore.%0a> %0a
+host:1182859101=70.240.68.29
+author:1182859073=
+diff:1182859073:1182859010:=
+host:1182859073=70.240.68.29
+author:1182859010=
+diff:1182859010:1182859010:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:birds_on_the_shore_260px.png \\%0a%3c Birds on the Shore\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Birds_on_the_Shore_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Birds on the Shore%0a%3c At sunrise, birds hunt for food on the shore.%0a%3c %0a%3c (:include Seascape/Sidebar :)%0a\ No newline at end of file%0a
+host:1182859010=70.240.68.29

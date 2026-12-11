@@ -1,0 +1,20 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182759389
+host=70.240.91.183
+name=Nature.CountryHaven
+rev=3
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Country_Haven_260px.png \\%0aCountry Haven\\%0a&copy; Judith-Ann Saks\\%0aAcrylics\\%0a[[Attach:Country_Haven_full.jpg | Larger Image]]%0a%3c/div>%0a! Country Haven%0aRustic scene in the country.%0a%0a(:include Nature/Sidebar :)
+time=1183928400
+author:1183928400=
+diff:1183928400:1182787551:=5c5%0a%3c Acrylics\\%0a---%0a> oil on canvas\\%0a
+host:1183928400=70.240.91.183
+author:1182787551=
+diff:1182787551:1182759389:=2c2%0a%3c Attach:Country_Haven_260px.png \\%0a---%0a> Attach:Country Haven_260px.png \\%0a
+host:1182787551=65.66.222.243
+author:1182759389=
+diff:1182759389:1182759389:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Country Haven_260px.png \\%0a%3c Country Haven\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Country_Haven_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Country Haven%0a%3c Rustic scene in the country.%0a%3c %0a%3c (:include Nature/Sidebar :)%0a\ No newline at end of file%0a
+host:1182759389=70.240.71.147

@@ -1,0 +1,72 @@
+version=pmwiki-2.2.130 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+author=
+charset=UTF-8
+csum=
+ctime=1182760184
+host=72.89.117.3
+name=Nature.TreesInBlueAndGreen
+rev=20
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Trees_in_Blue_and_Green_260px.png \\%0aTrees in Blue and Green\\%0a&copy; Judith-Ann Saks\\%0aoil on linen canvas\\%0a[[Attach:trees_in_blue_and_green_full.jpg | Larger Image]]\\%0a%0a%3c/div>%0a! Trees in Blue and Green%0aLuxuriant trees and plant life surround a pond in vivrant colors.%0a%3c/div>%0a%0a%0a%0a(:include Nature/Sidebar :)
+time=1779486601
+author:1779486601=
+diff:1779486601:1292183063:=7a8,34%0a> (:table width="260":)%0a> (:cellnr:)Original%0a> (:cell:)$2500%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Trees in Blue and Green, Original, Oil on Linen Canvas">\%0a> %3cinput type="hidden" name="item_number" value="8034_Original">\%0a> %3cinput type="hidden" name="amount" value="2500">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)13" x 20" Gicl&eacute;e%0a> (:cell:)$299%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Trees in Blue and Green, 13'' x 20'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8034_13_20">\%0a> %3cinput type="hidden" name="amount" value="299">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cell:)%0a> (:cellnr:)12" x 18" Gicl&eacute;e%0a> (:cell:)$180%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Trees In Blue And Green, 12'' x 18'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8034_12_18">\%0a> %3cinput type="hidden" name="amount" value="180">\%0a> (:include Site.PaypalFormEnd:)%0a> (:tableend:)%0a
+host:1779486601=72.89.117.3
+author:1292183063=
+diff:1292183063:1292183048:=5,34c5,6%0a%3c oil on linen canvas\\%0a%3c [[Attach:trees_in_blue_and_green_full.jpg | Larger Image]]\\%0a%3c %0a%3c (:table width="260":)%0a%3c (:cellnr:)Original%0a%3c (:cell:)$2500%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Trees in Blue and Green, Original, Oil on Linen Canvas">\%0a%3c %3cinput type="hidden" name="item_number" value="8034_Original">\%0a%3c %3cinput type="hidden" name="amount" value="2500">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)13" x 20" Gicl&eacute;e%0a%3c (:cell:)$299%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Trees in Blue and Green, 13'' x 20'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8034_13_20">\%0a%3c %3cinput type="hidden" name="amount" value="299">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cell:)%0a%3c (:cellnr:)12" x 18" Gicl&eacute;e%0a%3c (:cell:)$180%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Trees In Blue And Green, 12'' x 18'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8034_12_18">\%0a%3c %3cinput type="hidden" name="amount" value="180">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:tableend:)%0a---%0a> oil on canvas\\%0a> [[Attach:trees_in_blue_and_green_full.jpg | Larger Image]]%0a37,41c9,10%0a%3c Luxuriant trees and plant life surround a pond in vivrant colors.%0a%3c %3c/div>%0a%3c %0a%3c %0a%3c %0a---%0a> .%0a> %0a
+host:1292183063=98.248.40.90
+author:1292183048=
+diff:1292183048:1292182204:=5,6c5,34%0a%3c oil on canvas\\%0a%3c [[Attach:trees_in_blue_and_green_full.jpg | Larger Image]]%0a---%0a> oil on linen canvas\\%0a> [[Attach:trees_in_blue_and_green_full.jpg | Larger Image]]\\%0a> %0a> (:table width="260":)%0a> (:cellnr:)Original%0a> (:cell:)$2500%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Trees in Blue and Green, Original, Oil on Linen Canvas">\%0a> %3cinput type="hidden" name="item_number" value="8034_Original">\%0a> %3cinput type="hidden" name="amount" value="2500">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)13" x 20" Gicl&eacute;e%0a> (:cell:)$299%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Trees in Blue and Green, 13'' x 20'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8034_13_20">\%0a> %3cinput type="hidden" name="amount" value="299">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cell:)%0a> (:cellnr:)12" x 18" Gicl&eacute;e%0a> (:cell:)$180%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Trees In Blue And Green, 12'' x 18'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8034_12_18">\%0a> %3cinput type="hidden" name="amount" value="180">\%0a> (:include Site.PaypalFormEnd:)%0a> (:tableend:)%0a9,10c37,41%0a%3c .%0a%3c %0a---%0a> Luxuriant trees and plant life surround a pond in vivrant colors.%0a> %3c/div>%0a> %0a> %0a> %0a
+host:1292183048=98.248.40.90
+author:1292182204=
+diff:1292182204:1292182093:=5c5%0a%3c oil on linen canvas\\%0a---%0a> oil on canvas\\%0a13c13%0a%3c %3cinput type="hidden" name="item_name" value="Trees in Blue and Green, Original, Oil on Linen Canvas">\%0a---%0a> %3cinput type="hidden" name="item_name" value="Trees in Blue and Green, Original, Oil on Linnen Canvas">\%0a
+host:1292182204=98.248.40.90
+author:1292182093=
+diff:1292182093:1292182070:=9c9%0a%3c (:cellnr:)Original%0a---%0a> (:cellnr:)Original, Oil on Linnen Canvas%0a
+host:1292182093=98.248.40.90
+author:1292182070=
+diff:1292182070:1292182044:=7d6%0a%3c %0a
+host:1292182070=98.248.40.90
+author:1292182044=
+diff:1292182044:1292182007:=
+host:1292182044=98.248.40.90
+author:1292182007=
+diff:1292182007:1292181972:=6a7%0a> %0a8,9c9,10%0a%3c (:cellnr:)Original, Oil on Linnen Canvas%0a%3c (:cell:)$2500%0a---%0a> (:cellnr:)13" x 20" Gicl&eacute;e%0a> (:cell:)$299%0a12,14c13,15%0a%3c %3cinput type="hidden" name="item_name" value="Trees in Blue and Green, Original, Oil on Linnen Canvas">\%0a%3c %3cinput type="hidden" name="item_number" value="8034_Original">\%0a%3c %3cinput type="hidden" name="amount" value="2500">\%0a---%0a> %3cinput type="hidden" name="item_name" value="Trees in Blue and Green, 13'' x 20'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8034_13_20">\%0a> %3cinput type="hidden" name="amount" value="299">\%0a16,17d16%0a%3c (:cellnr:)13" x 20" Gicl&eacute;e%0a%3c (:cell:)$299%0a18a18,20%0a> (:cellnr:)12" x 18" Gicl&eacute;e%0a> (:cell:)$180%0a> (:cell:)%0a20,22c22,24%0a%3c %3cinput type="hidden" name="item_name" value="Trees in Blue and Green, 13'' x 20'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8034_13_20">\%0a%3c %3cinput type="hidden" name="amount" value="299">\%0a---%0a> %3cinput type="hidden" name="item_name" value="Trees In Blue And Green, 12'' x 18'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8034_12_18">\%0a> %3cinput type="hidden" name="amount" value="180">\%0a23a26,27%0a> (:cellnr:)Original, Oil on Linnen Canvas%0a> (:cell:)$2500%0a25,27d28%0a%3c (:cellnr:)12" x 18" Gicl&eacute;e%0a%3c (:cell:)$180%0a%3c (:cell:)%0a29,31c30,32%0a%3c %3cinput type="hidden" name="item_name" value="Trees In Blue And Green, 12'' x 18'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8034_12_18">\%0a%3c %3cinput type="hidden" name="amount" value="180">\%0a---%0a> %3cinput type="hidden" name="item_name" value="Trees in Blue and Green, Original, Oil on Linnen Canvas">\%0a> %3cinput type="hidden" name="item_number" value="8034_Original">\%0a> %3cinput type="hidden" name="amount" value="2500">\%0a
+host:1292182007=98.248.40.90
+author:1292181972=
+diff:1292181972:1292181944:=35c35%0a%3c %3c/div>%0a---%0a> %0a
+host:1292181972=98.248.40.90
+author:1292181944=
+diff:1292181944:1292181461:=7d6%0a%3c %0a9,35d7%0a%3c (:cellnr:)13" x 20" Gicl&eacute;e%0a%3c (:cell:)$299%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Trees in Blue and Green, 13'' x 20'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8034_13_20">\%0a%3c %3cinput type="hidden" name="amount" value="299">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cell:)%0a%3c (:cellnr:)12" x 18" Gicl&eacute;e%0a%3c (:cell:)$180%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Trees In Blue And Green, 12'' x 18'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8034_12_18">\%0a%3c %3cinput type="hidden" name="amount" value="180">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)Original, Oil on Linnen Canvas%0a%3c (:cell:)$2500%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Trees in Blue and Green, Original, Oil on Linnen Canvas">\%0a%3c %3cinput type="hidden" name="item_number" value="8034_Original">\%0a%3c %3cinput type="hidden" name="amount" value="2500">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:tableend:)%0a%3c %0a
+host:1292181944=98.248.40.90
+author:1292181461=
+diff:1292181461:1286418362:=7c7%0a%3c (:table width="260":)%0a---%0a> :table width="260":)%0a
+host:1292181461=98.248.40.90
+author:1286418362=
+diff:1286418362:1286418345:=
+host:1286418362=70.240.96.97
+author:1286418345=
+diff:1286418345:1286417874:=9a10,22%0a> (:cellnr:)10" x 13" Gicl&eacute;e%0a> (:cell:)$85%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Trees in Blue and Green, 10'' x 12'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8001_10_12">\%0a> %3cinput type="hidden" name="amount" value="85">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cell:)%0a> (:cellnr:)12" x 16" Gicl&eacute;e%0a> (:cell:)$150%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a
+host:1286418345=70.240.96.97
+author:1286417874=
+diff:1286417874:1286417822:=8,9d7%0a%3c ! Trees in Blue and Green%0a%3c Luxuriant trees and plant life surround a pond in vivrant colors.%0a24,26c22,26%0a%3c %0a%3c %0a%3c %0a---%0a> ! Trees in Blue and Green%0a> Luxuriant trees and plant life surround a pond in vivrant colors.%0a> %0a> %0a> %0a
+host:1286417874=70.240.96.97
+author:1286417822=
+diff:1286417822:1286417707:=
+host:1286417822=70.240.96.97
+author:1286417707=
+diff:1286417707:1286417701:=
+host:1286417707=70.240.96.97
+author:1286417701=
+diff:1286417701:1183842501:=7,20d6%0a%3c :table width="260":)%0a%3c (:cellnr:)10" x 13" Gicl&eacute;e%0a%3c (:cell:)$85%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Trees in Blue and Green, 10'' x 12'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8001_10_12">\%0a%3c %3cinput type="hidden" name="amount" value="85">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cell:)%0a%3c (:cellnr:)12" x 16" Gicl&eacute;e%0a%3c (:cell:)$150%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a25,26d10%0a%3c %0a%3c %0a
+host:1286417701=70.240.96.97
+author:1183842501=
+diff:1183842501:1182760342:=6c6%0a%3c [[Attach:trees_in_blue_and_green_full.jpg | Larger Image]]\\%0a---%0a> [[Attach:trees_in_blue_and_green_full.jpg | Larger Image]]%0a
+host:1183842501=70.240.91.183
+author:1182760342=
+diff:1182760342:1182760184:=9,10c9,10%0a%3c Luxuriant trees and plant life surround a pond in vivrant colors.%0a%3c %0a---%0a> .%0a> %0a
+host:1182760342=70.240.71.147
+author:1182760184=
+diff:1182760184:1182760184:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Trees_in_Blue_and_Green_260px.png \\%0a%3c Trees in Blue and Green\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:trees_in_blue_and_green_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Trees in Blue and Green%0a%3c .%0a%3c %0a%3c (:include Nature/Sidebar :)%0a\ No newline at end of file%0a
+host:1182760184=70.240.71.147

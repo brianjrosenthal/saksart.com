@@ -1,0 +1,53 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10.6; en-US; rv:1.9.1.9) Gecko/20100315 Firefox/3.5.9
+author=
+csum=
+ctime=1182759025
+host=66.220.144.27
+name=Nature.GoneFishing
+rev=14
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Gone_Fishing_260px.png \\%0aGone Fishing\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:Gone_Fishing_full.jpg | Larger Image]]\\%0a%3c/div>%0a!Gone Fishing %0aFishing on a lazy afternoon.%0a%0a(:include Nature/Sidebar :)
+time=1275591101
+author:1275591101=
+diff:1275591101:1246122201:=6a7,11%0a> (:table width="260":)%0a> %0a> %0a> (:tableend:)%0a> %0a
+host:1275591101=66.220.144.27
+author:1246122201=
+diff:1246122201:1246122145:=9c9,12%0a%3c %0a---%0a> (:cellnr:)10" x 12" Giclée%0a> (:cell:)$65.99%0a> (:cell:)%0a> %0a
+host:1246122201=69.151.243.241
+author:1246122145=
+diff:1246122145:1185935690:=12c12,24%0a%3c %0a---%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name"Gone Fishing, 10'' x 12'' Giclée">\%0a> %3cinput type="hidden" name="item_number" value="8008_10_12">\%0a> %3cinput type="hidden" name="amount" value="65.99">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)12" x 16" Giclée%0a> (:cell:)$95.99%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Gone Fishing, 12' x 16' Giclée">\%0a> %3cinput type="hidden" name="item_number" value="8008_12_16">\%0a> %3cinput type="hidden" name="amount" value="95.99">\%0a> (:include Site.PaypalFormEnd:)%0a
+host:1246122145=69.151.243.241
+author:1185935690=
+diff:1185935690:1185935452:=21,23c21,23%0a%3c %3cinput type="hidden" name="item_name" value="Gone Fishing, 12' x 16' Giclée">\%0a%3c %3cinput type="hidden" name="item_number" value="8008_12_16">\%0a%3c %3cinput type="hidden" name="amount" value="95.99">\%0a---%0a> %3cinput type="hidden" name="item_name" value="Gone Fishing, 16'' x 20'' Giclée">\%0a> %3cinput type="hidden" name="item_number" value="8008_16_20">\%0a> %3cinput type="hidden" name="amount" value="129.99">\%0a
+host:1185935690=67.64.187.26
+author:1185935452=
+diff:1185935452:1183914716:=8,9c8%0a%3c %0a%3c (:cellnr:)10" x 12" Giclée%0a---%0a> (:cellnr:)12" x 16" Giclée%0a13,14c12,13%0a%3c %3cinput type="hidden" name="item_name"Gone Fishing, 10'' x 12'' Giclée">\%0a%3c %3cinput type="hidden" name="item_number" value="8008_10_12">\%0a---%0a> %3cinput type="hidden" name="item_name"Gone Fishing, 12'' x 16'' Giclée">\%0a> %3cinput type="hidden" name="item_number" value="8008_12_16">\%0a17,18c16,17%0a%3c (:cellnr:)12" x 16" Giclée%0a%3c (:cell:)$95.99%0a---%0a> (:cellnr:)15" x 20" Giclée%0a> (:cell:)$159.99%0a21,22c20,21%0a%3c %3cinput type="hidden" name="item_name" value="Gone Fishing, 16'' x 20'' Giclée">\%0a%3c %3cinput type="hidden" name="item_number" value="8008_16_20">\%0a---%0a> %3cinput type="hidden" name="item_name" value="Gone Fishing, 15'' x 20'' Giclée">\%0a> %3cinput type="hidden" name="item_number" value="8008_15_20">\%0a
+host:1185935452=67.64.187.26
+author:1183914716=
+diff:1183914716:1183842044:=13c13%0a%3c %3cinput type="hidden" name="item_number" value="8008_12_16">\%0a---%0a> %3cinput type="hidden" name="item_number" value="8003_12_16">\%0a21c21%0a%3c %3cinput type="hidden" name="item_number" value="8008_15_20">\%0a---%0a> %3cinput type="hidden" name="item_number" value="8003_15_20">\%0a
+host:1183914716=70.240.91.183
+author:1183842044=
+diff:1183842044:1183842012:=23a24,25%0a> (:cell:)%0a> (:include Site.PaypalFormEnd:)%0a
+host:1183842044=70.240.91.183
+author:1183842012=
+diff:1183842012:1183841981:=23a24,25%0a> (:cellnr:)18" x 24" Giclée%0a> (:cell:)$229.99%0a
+host:1183842012=70.240.91.183
+author:1183841981=
+diff:1183841981:1183841939:=26a27,30%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Gone Fishing, 18'' x 24'' Giclée">\%0a> %3cinput type="hidden" name="item_number" value="8003_18_24">\%0a> %3cinput type="hidden" name="amount" value="299.99">\%0a
+host:1183841981=70.240.91.183
+author:1183841939=
+diff:1183841939:1183841854:=12c12%0a%3c %3cinput type="hidden" name="item_name"Gone Fishing, 12'' x 16'' Giclée">\%0a---%0a> %3cinput type="hidden" name="item_name"Spirit of Unity and Purpose, 12'' x 16'' Giclée">\%0a20c20%0a%3c %3cinput type="hidden" name="item_name" value="Gone Fishing, 15'' x 20'' Giclée">\%0a---%0a> %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 15'' x 20'' Giclée">\%0a28c28%0a%3c %3cinput type="hidden" name="item_name" value="Gone Fishing, 18'' x 24'' Giclée">\%0a---%0a> %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 18'' x 24'' Giclée">\%0a
+host:1183841939=70.240.91.183
+author:1183841854=
+diff:1183841854:1182787906:=6,33c6%0a%3c [[Attach:Gone_Fishing_full.jpg | Larger Image]]\\%0a%3c (:table width="260":)%0a%3c (:cellnr:)12" x 16" Giclée%0a%3c (:cell:)$65.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name"Spirit of Unity and Purpose, 12'' x 16'' Giclée">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_12_16">\%0a%3c %3cinput type="hidden" name="amount" value="65.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)15" x 20" Giclée%0a%3c (:cell:)$159.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 15'' x 20'' Giclée">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_15_20">\%0a%3c %3cinput type="hidden" name="amount" value="129.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)18" x 24" Giclée%0a%3c (:cell:)$229.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 18'' x 24'' Giclée">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_18_24">\%0a%3c %3cinput type="hidden" name="amount" value="299.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:tableend:)%0a%3c %0a---%0a> [[Attach:Gone_Fishing_full.jpg | Larger Image]]%0a
+host:1183841854=70.240.91.183
+author:1182787906=
+diff:1182787906:1182759081:=
+host:1182787906=65.66.222.243
+author:1182759081=
+diff:1182759081:1182759025:=9,10c9,10%0a%3c Fishing on a lazy afternoon.%0a%3c %0a---%0a> .%0a> %0a
+host:1182759081=70.240.71.147
+author:1182759025=
+diff:1182759025:1182759025:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Gone_Fishing_260px.png \\%0a%3c Gone Fishing\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Gone_Fishing_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c !Gone Fishing %0a%3c .%0a%3c %0a%3c (:include Nature/Sidebar :)%0a\ No newline at end of file%0a
+host:1182759025=70.240.71.147

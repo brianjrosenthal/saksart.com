@@ -1,0 +1,59 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10.5; en-US; rv:1.9.1.5) Gecko/20091102 Firefox/3.5.5
+author=
+csum=
+ctime=1180292286
+host=66.220.144.27
+name=Site.Topright
+rev=16
+targets=Main.HomePage,About.Biography,About.Contact
+text=%3cform target="paypal" action="https://www.paypal.com/cgi-bin/webscr" method="post" id="view_cart_form">\%0a%3cinput type="hidden" name="cmd" value="_cart">\%0a%3cinput type="hidden" name="business" value="jhir@swbell.net">\%0a%3cinput type="hidden" name="display" value="1">\%0a[[Main/HomePage| Home]] * [[About/Biography]] * [[Main/HomePage| Home]] * [[About/Contact]] * \%0a%3ca href="javascript:" onclick="document.getElementById('view_cart_form').submit(); return false;">View Cart%3c/a>\%0a%3c/form>%0a
+time=1275588091
+author:1275588091=
+diff:1275588091:1275583655:=5c5%0a%3c [[Main/HomePage| Home]] * [[About/Biography]] * [[Main/HomePage| Home]] * [[About/Contact]] * \%0a---%0a> [[Main/HomePage| Home]] * [[About/Biography]] * [[Main/HomePage| Home]] * [[About/Art Lessons]] * [[About/Contact]] * \%0a
+host:1275588091=66.220.144.27
+author:1275583655=
+diff:1275583655:1275583347:=5c5%0a%3c [[Main/HomePage| Home]] * [[About/Biography]] * [[Main/HomePage| Home]] * [[About/Art Lessons]] * [[About/Contact]] * \%0a---%0a> [[Main/HomePage| Home]] * [[About/Biography]] * [[Main/HomePage| Home]] * [[About/Art Lessons]] * [[About/Contact]] \%0a
+host:1275583655=76.102.13.6
+author:1275583347=
+diff:1275583347:1275580935:=5c5%0a%3c [[Main/HomePage| Home]] * [[About/Biography]] * [[Main/HomePage| Home]] * [[About/Art Lessons]] * [[About/Contact]] \%0a---%0a> [[Main/HomePage| Home]] [[About/Biography]] [[Main/HomePage| Home]] [[About/Art Lessons]] [[About/Contact]] \%0a
+host:1275583347=76.102.13.6
+author:1275580935=
+diff:1275580935:1275580924:=5c5%0a%3c [[Main/HomePage| Home]] [[About/Biography]] [[Main/HomePage| Home]] [[About/Art Lessons]] [[About/Contact]] \%0a---%0a> [[Main/HomePage| Home]] [[About/Biography]] [[Main/HomePage| Home]] [[About/ArtLessons]] [[About/Contact]] \%0a
+host:1275580935=76.102.13.6
+author:1275580924=
+diff:1275580924:1183829203:=5c5%0a%3c [[Main/HomePage| Home]] [[About/Biography]] [[Main/HomePage| Home]] [[About/ArtLessons]] [[About/Contact]] \%0a---%0a> [[Main/HomePage| Home]] [[About/Biography]] [[About/Contact]] \%0a
+host:1275580924=76.102.13.6
+author:1183829203=
+diff:1183829203:1183829173:=0a1%0a> [[Main/HomePage| Home]] [[About/Biography]] [[About/Contact]] \\%0a5d5%0a%3c [[Main/HomePage| Home]] [[About/Biography]] [[About/Contact]] \%0a
+host:1183829203=70.240.91.183
+author:1183829173=
+diff:1183829173:1183829159:=1c1%0a%3c [[Main/HomePage| Home]] [[About/Biography]] [[About/Contact]] \\%0a---%0a> [[Main/HomePage| Home]] [[About/Biography]] [[About/Contact]] \%0a
+host:1183829173=70.240.91.183
+author:1183829159=
+diff:1183829159:1183829123:=1,6c1,7%0a%3c [[Main/HomePage| Home]] [[About/Biography]] [[About/Contact]] \%0a%3c %3cform target="paypal" action="https://www.paypal.com/cgi-bin/webscr" method="post" id="view_cart_form">\%0a%3c %3cinput type="hidden" name="cmd" value="_cart">\%0a%3c %3cinput type="hidden" name="business" value="jhir@swbell.net">\%0a%3c %3cinput type="hidden" name="display" value="1">\%0a%3c %3ca href="javascript:" onclick="document.getElementById('view_cart_form').submit(); return false;">View Cart%3c/a>\%0a---%0a> [[Main/HomePage| Home]] [[About/Biography]] [[About/Contact]] [[https://www.paypal.com/cgi-bin/webscr?cmd=_cart&business=jhir@swbellnet&display=1 | View Cart]]%0a> %0a> %3cform target="paypal" action="https://www.paypal.com/cgi-bin/webscr" method="post" id="view_cart_form">%0a> %3cinput type="hidden" name="cmd" value="_cart">%0a> %3cinput type="hidden" name="business" value="jhir@swbell.net">%0a> %3cinput type="hidden" name="display" value="1">%0a> %3ca href="javascript:" onclick="document.getElementById('view_cart_form').submit(); return false;">view cart%3c/a>%0a
+host:1183829159=70.240.91.183
+author:1183829123=
+diff:1183829123:1183829115:=3c3%0a%3c %3cform target="paypal" action="https://www.paypal.com/cgi-bin/webscr" method="post" id="view_cart_form">%0a---%0a> %3cform target="paypal" action="https://www.paypal.com/cgi-bin/webscr" method="post" id="view_cart_form>%0a
+host:1183829123=70.240.91.183
+author:1183829115=
+diff:1183829115:1183829059:=3c3%0a%3c %3cform target="paypal" action="https://www.paypal.com/cgi-bin/webscr" method="post" id="view_cart_form>%0a---%0a> %3cform target="paypal" action="https://www.paypal.com/cgi-bin/webscr" method="post" name="view_cart_form>%0a7c7%0a%3c %3ca href="javascript:" onclick="document.getElementById('view_cart_form').submit(); return false;">view cart%3c/a>%0a---%0a> %3ca href="javascript:" onclick="document.forms['view_cart_form'].submit(); return false;">view cart%3c/a>%0a
+host:1183829115=70.240.91.183
+author:1183829059=
+diff:1183829059:1183828991:=3c3%0a%3c %3cform target="paypal" action="https://www.paypal.com/cgi-bin/webscr" method="post" name="view_cart_form>%0a---%0a> %3cform target="paypal" action="https://www.paypal.com/cgi-bin/webscr" method="post">%0a5a6%0a> %3cinput type="image" src="https://www.paypal.com/en_US/i/btn/view_cart.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">%0a7d7%0a%3c %3ca href="javascript:" onclick="document.forms['view_cart_form'].submit(); return false;">view cart%3c/a>%0a
+host:1183829059=70.240.91.183
+author:1183828991=
+diff:1183828991:1183828947:=2,8d1%0a%3c %0a%3c %3cform target="paypal" action="https://www.paypal.com/cgi-bin/webscr" method="post">%0a%3c %3cinput type="hidden" name="cmd" value="_cart">%0a%3c %3cinput type="hidden" name="business" value="jhir@swbell.net">%0a%3c %3cinput type="image" src="https://www.paypal.com/en_US/i/btn/view_cart.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">%0a%3c %3cinput type="hidden" name="display" value="1">%0a%3c %3c/form>%0a
+host:1183828991=70.240.91.183
+author:1183828947=
+diff:1183828947:1182018213:=1c1%0a%3c [[Main/HomePage| Home]] [[About/Biography]] [[About/Contact]] [[https://www.paypal.com/cgi-bin/webscr?cmd=_cart&business=jhir@swbellnet&display=1 | View Cart]]%0a---%0a> [[Main/HomePage| Home]] [[About/Biography]] [[About/Contact]]%0a
+host:1183828947=70.240.91.183
+author:1182018213=
+diff:1182018213:1180292333:=1c1%0a%3c [[Main/HomePage| Home]] [[About/Biography]] [[About/Contact]]%0a---%0a> [[Home/Splash | Home]] [[About/Biography]] [[About/Contact]]%0a
+host:1182018213=65.64.247.229
+author:1180292333=
+diff:1180292333:1180292286:=1c1,3%0a%3c [[Home/Splash | Home]] [[About/Biography]] [[About/Contact]]%0a---%0a> * [[Home/Splash | Home]]%0a> * [[About/Biography]]%0a> * [[About/Contact]]%0a
+host:1180292333=65.65.25.172
+author:1180292286=
+diff:1180292286:1180292286:=1,3d0%0a%3c * [[Home/Splash | Home]]%0a%3c * [[About/Biography]]%0a%3c * [[About/Contact]]%0a
+host:1180292286=65.65.25.172

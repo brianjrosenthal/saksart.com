@@ -1,0 +1,20 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182475214
+host=68.88.224.156
+name=Drawings.Baldwin
+rev=3
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Baldwin_260px.png \\%0aBaldwin\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:Baldwin_full.jpg | Larger Image]]%0a%3c/div>%0a! Baldwin%0aThis house was built in the early 1900's. It was built out of B and Better lumber without any knots in the wood. It weathered many a hurricane and stood for almost a century in Houston, Texas.%0a%0a%0a(:include Drawings/Sidebar :)%0a%0a%0a
+time=1182475353
+author:1182475353=
+diff:1182475353:1182475338:=12,14c12,14%0a%3c (:include Drawings/Sidebar :)%0a%3c %0a%3c %0a---%0a> (:include Drawingst/Sidebar :)%0a> %0a> %0a
+host:1182475353=68.88.224.156
+author:1182475338=
+diff:1182475338:1182475214:=1,8c1,4%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Baldwin_260px.png \\%0a%3c Baldwin\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Baldwin_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Baldwin%0a---%0a> %0a> %0a> %0a> Baldwin%0a10,14d5%0a%3c %0a%3c %0a%3c (:include Drawingst/Sidebar :)%0a%3c %0a%3c %0a
+host:1182475338=68.88.224.156
+author:1182475214=
+diff:1182475214:1182475214:=1,5d0%0a%3c %0a%3c %0a%3c %0a%3c Baldwin%0a%3c This house was built in the early 1900's. It was built out of B and Better lumber without any knots in the wood. It weathered many a hurricane and stood for almost a century in Houston, Texas.%0a
+host:1182475214=68.88.224.156

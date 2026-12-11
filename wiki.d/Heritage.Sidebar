@@ -1,0 +1,26 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_6_8) AppleWebKit/536.11 (KHTML, like Gecko) Chrome/20.0.1132.57 Safari/536.11
+author=
+csum=
+ctime=1182444732
+host=98.248.34.51
+name=Heritage.Sidebar
+rev=5
+targets=Heritage.JamestownANewDay,Heritage.HearTheBells,Heritage.ProclaimLiberty,Heritage.FourthOfJulyCelebration,Heritage.SpiritOfUnityAndPurpose,Heritage.Memories,Heritage.Roots,Heritage.Liberty
+text=* [[Heritage/Jamestown A New Day]]%0a* [[Heritage/Hear the Bells]]%0a* [[Heritage/Proclaim Liberty]]%0a* [[Heritage/Fourth of July Celebration]]%0a* [[Heritage/Spirit of Unity and Purpose]]%0a* [[Heritage/Memories | Memories / Looking for My Heritage]]%0a* [[Heritage/Roots]]%0a* [[Heritage/Liberty]]%0a
+time=1343106445
+author:1343106445=
+diff:1343106445:1183532330:=8d7%0a%3c * [[Heritage/Liberty]]%0a
+host:1343106445=98.248.34.51
+author:1183532330=
+diff:1183532330:1183532321:=7a8%0a> * [[Heritage/The Bridge]]%0a
+host:1183532330=216.145.49.15
+author:1183532321=
+diff:1183532321:1182492651:=1c1%0a%3c * [[Heritage/Jamestown A New Day]]%0a---%0a> * [[Heritage/Jamestowne A New Day]]%0a
+host:1183532321=216.145.49.15
+author:1182492651=
+diff:1182492651:1182444732:=6c6%0a%3c * [[Heritage/Memories | Memories / Looking for My Heritage]]%0a---%0a> * [[Heritage/Memories Looking for My Heritage]]%0a
+host:1182492651=63.150.149.226
+author:1182444732=
+diff:1182444732:1182444732:=1,8d0%0a%3c * [[Heritage/Jamestowne A New Day]]%0a%3c * [[Heritage/Hear the Bells]]%0a%3c * [[Heritage/Proclaim Liberty]]%0a%3c * [[Heritage/Fourth of July Celebration]]%0a%3c * [[Heritage/Spirit of Unity and Purpose]]%0a%3c * [[Heritage/Memories Looking for My Heritage]]%0a%3c * [[Heritage/Roots]]%0a%3c * [[Heritage/The Bridge]]%0a
+host:1182444732=68.88.224.156

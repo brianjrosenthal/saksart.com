@@ -1,0 +1,104 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1181956115
+host=207.126.230.225
+name=Flash.Flash
+rev=31
+targets=Main.HomePage
+text=(:noheader:)%0a(:nofooter:)%0a(:flash Attach:saksart.swf width=500 height=400 :)%0a%0a%25center%25 [[Main/HomePage | Welcome to Saks Art.  Click here to enter.]]%0a
+time=1181958590
+author:1181958590=
+diff:1181958590:1181958571:=5c5%0a%3c %25center%25 [[Main/HomePage | Welcome to Saks Art.  Click here to enter.]]%0a---%0a> %25center%25 [[Home/Home | Welcome to Saks Art.  Click here to enter.]]%0a
+host:1181958590=207.126.230.225
+author:1181958571=
+diff:1181958571:1181958565:=4d3%0a%3c %0a
+host:1181958571=207.126.230.225
+author:1181958565=
+diff:1181958565:1181958517:=3,4c3%0a%3c (:flash Attach:saksart.swf width=500 height=400 :)%0a%3c %25center%25 [[Home/Home | Welcome to Saks Art.  Click here to enter.]]%0a---%0a> (:flash Attach:saksart.swf width=500 height=400 :)%0a\ No newline at end of file%0a
+host:1181958565=207.126.230.225
+author:1181958517=
+diff:1181958517:1181958440:=3c3%0a%3c (:flash Attach:saksart.swf width=500 height=400 :)%0a\ No newline at end of file%0a---%0a> (:flash Attach:saksart.swf width="500" height="400" :)%0a\ No newline at end of file%0a
+host:1181958517=207.126.230.225
+author:1181958440=
+diff:1181958440:1181958246:=3c3,11%0a%3c (:flash Attach:saksart.swf width="500" height="400" :)%0a\ No newline at end of file%0a---%0a> (:raw:)%0a> %3ccenter>%0a> %3cOBJECT classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http//download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=5,0,0,0" %0a> width="500" height="400">%3cPARAM NAME="movie" VALUE="/saksIntro.swf" >%3cPARAM NAME="quality" VALUE="high">%3cPARAM NAME="wmode" VALUE="transparent">%3cPARAM NAME="bgcolor" VALUE="#ffffff">     %3cEMBED src="/saksIntro.swf" quality="high" wmode="transparent" width="500" height="400" bgcolor="#ffffff" TYPE="application/x-shockwave-flash"        PLUGINSPAGE="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash" >%3c/EMBED>%3c/OBJECT>%0a> %3cbr>%0a> %3ca href="/index.php?suppress_splash_p=true">Welcome to Saks Art.  Click here to enter%3c/a>%0a> %3c/center>%0a> %0a> (:rawend:)%0a\ No newline at end of file%0a
+host:1181958440=207.126.230.225
+author:1181958246=
+diff:1181958246:1181958222:=
+host:1181958246=207.126.230.225
+author:1181958222=
+diff:1181958222:1181958191:=6,7c6%0a%3c width="500" height="400">%3cPARAM NAME="movie" VALUE="/saksIntro.swf" >%3cPARAM NAME="quality" VALUE="high">%3cPARAM NAME="wmode" VALUE="transparent">%3cPARAM NAME="bgcolor" VALUE="#ffffff">     %3cEMBED src="/saksIntro.swf" quality="high" wmode="transparent" width="500" height="400" bgcolor="#ffffff" TYPE="application/x-shockwave-flash"        PLUGINSPAGE="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash" >%3c/EMBED>%3c/OBJECT>%0a%3c %3cbr>%0a---%0a> width="500" height="400">%3cPARAM NAME="movie" VALUE="/saksIntro.swf" >%3cPARAM NAME="quality" VALUE="high">%3cPARAM NAME="wmode" VALUE="transparent">%3cPARAM NAME="bgcolor" VALUE="#ffffff">     %3cEMBED src="/saksIntro.swf" quality="high" wmode="transparent" width="500" height="400" bgcolor="#ffffff" TYPE="application/x-shockwave-flash"        PLUGINSPAGE="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash" >%3c/EMBED>%3c/OBJECT>%3cbr>%0a
+host:1181958222=207.126.230.225
+author:1181958191=
+diff:1181958191:1181958146:=5,6c5,12%0a%3c %3cOBJECT classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http//download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=5,0,0,0" %0a%3c width="500" height="400">%3cPARAM NAME="movie" VALUE="/saksIntro.swf" >%3cPARAM NAME="quality" VALUE="high">%3cPARAM NAME="wmode" VALUE="transparent">%3cPARAM NAME="bgcolor" VALUE="#ffffff">     %3cEMBED src="/saksIntro.swf" quality="high" wmode="transparent" width="500" height="400" bgcolor="#ffffff" TYPE="application/x-shockwave-flash"        PLUGINSPAGE="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash" >%3c/EMBED>%3c/OBJECT>%3cbr>%0a---%0a> %3cobject classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http//download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=5,0,0,0" %0a> width="500" height="400">%0a> %3cPARAM NAME="movie" VALUE="/saksIntro.swf" >%0a> %3cPARAM NAME="quality" VALUE="high">%0a> %3cPARAM NAME="wmode" VALUE="transparent">%0a> %3cPARAM NAME="bgcolor" VALUE="#ffffff"> %0a>     %3cEMBED src="/saksIntro.swf" quality="high" wmode="transparent" width="500" height="400" bgcolor="#ffffff" TYPE="application/x-shockwave-flash"        PLUGINSPAGE="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash" >%3c/EMBED>%0a> %3c/OBJECT>%3cbr>%0a
+host:1181958191=207.126.230.225
+author:1181958146=
+diff:1181958146:1181958128:=5c5%0a%3c %3cobject classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http//download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=5,0,0,0" %0a---%0a> %3cOBJECT classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http//download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=5,0,0,0" %0a
+host:1181958146=207.126.230.225
+author:1181958128=
+diff:1181958128:1181958045:=5,13c5,8%0a%3c %3cOBJECT classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http//download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=5,0,0,0" %0a%3c width="500" height="400">%0a%3c %3cPARAM NAME="movie" VALUE="/saksIntro.swf" >%0a%3c %3cPARAM NAME="quality" VALUE="high">%0a%3c %3cPARAM NAME="wmode" VALUE="transparent">%0a%3c %3cPARAM NAME="bgcolor" VALUE="#ffffff"> %0a%3c     %3cEMBED src="/saksIntro.swf" quality="high" wmode="transparent" width="500" height="400" bgcolor="#ffffff" TYPE="application/x-shockwave-flash"        PLUGINSPAGE="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash" >%3c/EMBED>%0a%3c %3c/OBJECT>%3cbr>%0a%3c %3ca href="/index.php?suppress_splash_p=true">Welcome to Saks Art.  Click here to enter%3c/a>%0a---%0a> a%0a> %3cb>%0a> BRIANTEST%0a> %3c/b>%0a15d9%0a%3c %0a
+host:1181958128=207.126.230.225
+author:1181958045=
+diff:1181958045:1181958011:=4d3%0a%3c %3ccenter>%0a9d7%0a%3c %3c/center>%0a
+host:1181958045=207.126.230.225
+author:1181958011=
+diff:1181958011:1181957996:=6c6%0a%3c BRIANTEST%0a---%0a> Hi%0a
+host:1181958011=207.126.230.225
+author:1181957996=
+diff:1181957996:1181957967:=4,7c4,23%0a%3c a%0a%3c %3cb>%0a%3c Hi%0a%3c %3c/b>%0a---%0a> %3ccenter>%0a> %3cOBJECT classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"%0a>  codebase="http//download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=5,0,0,0" %0a> width="500" height="400"%0a> >%0a> %3cPARAM NAME="movie" VALUE="/saksIntro.swf" >%0a> %3cPARAM NAME="quality" VALUE="high">%0a> %3cPARAM NAME="wmode" VALUE="transparent">%0a> %3cPARAM NAME="bgcolor" VALUE="#ffffff"> %0a>     %3cEMBED src="/saksIntro.swf" %0a>         quality="high" %0a>         wmode="transparent" %0a> width="500" height="400"%0a>         bgcolor="#ffffff" %0a>         TYPE="application/x-shockwave-flash" %0a>         PLUGINSPAGE="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash" %0a>     >%3c/EMBED>%3c/OBJECT>%3cbr>%0a> %3ca href="/index.php?suppress_splash_p=true">Welcome to Saks Art.  Click here to enter%3c/a>%0a> %3c/center>%0a> %0a
+host:1181957996=207.126.230.225
+author:1181957967=
+diff:1181957967:1181957917:=4,23c4,7%0a%3c %3ccenter>%0a%3c %3cOBJECT classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"%0a%3c  codebase="http//download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=5,0,0,0" %0a%3c width="500" height="400"%0a%3c >%0a%3c %3cPARAM NAME="movie" VALUE="/saksIntro.swf" >%0a%3c %3cPARAM NAME="quality" VALUE="high">%0a%3c %3cPARAM NAME="wmode" VALUE="transparent">%0a%3c %3cPARAM NAME="bgcolor" VALUE="#ffffff"> %0a%3c     %3cEMBED src="/saksIntro.swf" %0a%3c         quality="high" %0a%3c         wmode="transparent" %0a%3c width="500" height="400"%0a%3c         bgcolor="#ffffff" %0a%3c         TYPE="application/x-shockwave-flash" %0a%3c         PLUGINSPAGE="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash" %0a%3c     >%3c/EMBED>%3c/OBJECT>%3cbr>%0a%3c %3ca href="/index.php?suppress_splash_p=true">Welcome to Saks Art.  Click here to enter%3c/a>%0a%3c %3c/center>%0a%3c %0a---%0a> blah%0a> %3cb>%0a> Hi%0a> %3c/b>%0a
+host:1181957967=207.126.230.225
+author:1181957917=
+diff:1181957917:1181957870:=3c3%0a%3c (:raw:)%0a---%0a> (:brian:)%0a8c8%0a%3c (:rawend:)%0a\ No newline at end of file%0a---%0a> (:brianend:)%0a\ No newline at end of file%0a
+host:1181957917=207.126.230.225
+author:1181957870=
+diff:1181957870:1181957838:=5,7c5%0a%3c %3cb>%0a%3c Hi%0a%3c %3c/b>%0a---%0a> %3cb>Hi%3c/b>%0a
+host:1181957870=207.126.230.225
+author:1181957838=
+diff:1181957838:1181957821:=5d4%0a%3c %3cb>Hi%3c/b>%0a
+host:1181957838=207.126.230.225
+author:1181957821=
+diff:1181957821:1181957507:=3,5c3,9%0a%3c (:brian:)%0a%3c blah%0a%3c (:brianend:)%0a\ No newline at end of file%0a---%0a> [! HI !]%0a> [! %0a> Hello%0a>  !]%0a> FOO%0a> 123%0a> (:FOOend:)%0a\ No newline at end of file%0a
+host:1181957821=207.126.230.225
+author:1181957507=
+diff:1181957507:1181957235:=8,9c8%0a%3c 123%0a%3c (:FOOend:)%0a\ No newline at end of file%0a---%0a> 123%0a\ No newline at end of file%0a
+host:1181957507=207.126.230.225
+author:1181957235=
+diff:1181957235:1181957215:=7,8c7%0a%3c FOO%0a%3c 123%0a\ No newline at end of file%0a---%0a> FOO%0a\ No newline at end of file%0a
+host:1181957235=207.126.230.225
+author:1181957215=
+diff:1181957215:1181957105:=7d6%0a%3c FOO%0a\ No newline at end of file%0a
+host:1181957215=207.126.230.225
+author:1181957105=
+diff:1181957105:1181957046:=4,6d3%0a%3c [! %0a%3c Hello%0a%3c  !]%0a
+host:1181957105=207.126.230.225
+author:1181957046=
+diff:1181957046:1181956970:=3c3,5%0a%3c [! HI !]%0a---%0a> [!%0a> HI%0a> !]%0a
+host:1181957046=207.126.230.225
+author:1181956970=
+diff:1181956970:1181956706:=3,5c3%0a%3c [!%0a%3c HI%0a%3c !]%0a---%0a> (:comment HI :)%0a
+host:1181956970=207.126.230.225
+author:1181956706=
+diff:1181956706:1181956692:=3c3,5%0a%3c (:comment HI :)%0a---%0a> (:comment:)%0a> HI%0a> (:commentend:)%0a\ No newline at end of file%0a
+host:1181956706=207.126.230.225
+author:1181956692=
+diff:1181956692:1181956531:=3c3,4%0a%3c (:comment:)%0a---%0a> [= %0a> %3cb>%0a5c6,7%0a%3c (:commentend:)%0a\ No newline at end of file%0a---%0a> %3c/b>%0a>  =]%0a\ No newline at end of file%0a
+host:1181956692=207.126.230.225
+author:1181956531=
+diff:1181956531:1181956525:=4d3%0a%3c %3cb>%0a6d4%0a%3c %3c/b>%0a
+host:1181956531=207.126.230.225
+author:1181956525=
+diff:1181956525:1181956519:=3,5c3%0a%3c [= %0a%3c HI%0a%3c  =]%0a\ No newline at end of file%0a---%0a> [= HI =]%0a\ No newline at end of file%0a
+host:1181956525=207.126.230.225
+author:1181956519=
+diff:1181956519:1181956124:=2,3c2%0a%3c (:nofooter:)%0a%3c [= HI =]%0a\ No newline at end of file%0a---%0a> (:nofooter:)%0a\ No newline at end of file%0a
+host:1181956519=207.126.230.225
+author:1181956124=
+diff:1181956124:1181956115:=1,2c1%0a%3c (:noheader:)%0a%3c (:nofooter:)%0a\ No newline at end of file%0a---%0a> (:noheader:)%0a\ No newline at end of file%0a
+host:1181956124=207.126.230.225
+author:1181956115=
+diff:1181956115:1181956115:=1d0%0a%3c (:noheader:)%0a\ No newline at end of file%0a
+host:1181956115=207.126.230.225

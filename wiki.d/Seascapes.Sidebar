@@ -1,0 +1,23 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182872715
+host=65.65.183.203
+name=Seascapes.Sidebar
+rev=4
+targets=Seascapes.BirdsOnTheShore,Seascapes.TheSouthwind,Seascapes.EbbAndFlow,Seascapes.Sailing,Seascapes.UmbrellasOnTheBeach
+text=* [[Seascapes/Birds on the Shore]]%0a* [[Seascapes/The Southwind]]%0a* [[Seascapes/Ebb and Flow]]%0a* [[Seascapes/Sailing]]%0a* [[Seascapes/Umbrellas on the Beach]]%0a   %0a
+time=1182874892
+author:1182874892=
+diff:1182874892:1182874819:=2d1%0a%3c * [[Seascapes/The Southwind]]%0a3a3%0a> * [[Seascapes/Southwind]]%0a
+host:1182874892=65.65.183.203
+author:1182874819=
+diff:1182874819:1182872765:=1,6c1,5%0a%3c * [[Seascapes/Birds on the Shore]]%0a%3c * [[Seascapes/Ebb and Flow]]%0a%3c * [[Seascapes/Southwind]]%0a%3c * [[Seascapes/Sailing]]%0a%3c * [[Seascapes/Umbrellas on the Beach]]%0a%3c    %0a---%0a>     * Birds on the Shore%0a>     * Ebb and Flow%0a>     * Sailing%0a>     * Southwind%0a>     * Umbrellas on the Beach%0a
+host:1182874819=65.65.183.203
+author:1182872765=
+diff:1182872765:1182872715:=
+host:1182872765=65.65.183.203
+author:1182872715=
+diff:1182872715:1182872715:=1,5d0%0a%3c     * Birds on the Shore%0a%3c     * Ebb and Flow%0a%3c     * Sailing%0a%3c     * Southwind%0a%3c     * Umbrellas on the Beach%0a
+host:1182872715=65.65.183.203

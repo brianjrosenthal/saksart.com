@@ -1,0 +1,14 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.8.1.15) Gecko/20080623 Firefox/2.0.0.15
+author=
+csum=
+ctime=1215527604
+host=67.180.48.44
+name=Drawings.RetrievingMorning
+rev=1
+targets=
+text=Here
+time=1215527604
+author:1215527604=
+diff:1215527604:1215527604:=1d0%0a%3c Here%0a\ No newline at end of file%0a
+host:1215527604=67.180.48.44

@@ -1,0 +1,47 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.87 Safari/537.36
+author=
+csum=
+ctime=1182881073
+host=94.174.160.84
+name=Heritage.HearTheBells
+rev=12
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Hear_the_Bells_260px.png \\%0aHear the Bells: Let Freedom Ring\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:Hear _the_Bells_full.jpg | Larger Image]]\\%0a%0a%3c/div>%0a! Hear the Bells:Let Freedom Ring%0a%0aThis painting won a National Honorable Mention and a Texas State Certificate of Award in the American Heritage Contest, 2006 %0a%0aThere are three bells ringing in the heavens reminding us of the spirit of the patriotic heroes of the American Revolution. In the first bell, Betsy Ross is making her flag, the symbol of our country. She represents all the women who worked and sacrificed during the war. The middle bell shows George Washington on Blue Skin, his horse whose color was closely akin to white, calling his men to arms and successfully leading his men to victory. In the third bell is the Declaration of Independence, the document declaring our freedom from tyranny, which inspired the foundations of our country. These symbols have inspired millions to support liberty, freedom, and the love of God and country.%0a%0a%0a%0a(:include Heritage/Sidebar :)
+time=1459168475
+author:1459168475=
+diff:1459168475:1306001032:=7a8,30%0a> (:table width="260":)%0a> (:cellnr:)12" x 16" Gicl&eacute;e%0a> (:cell:)$175%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name"Hear the Bells: Let Freedom Ring, 12'' x 16'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8003_12_16">\%0a> %3cinput type="hidden" name="amount" value="175">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)15" x 20" Gicl&eacute;e%0a> (:cell:)$299%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Hear the Bells: Let Freedom Ring, 15'' x 20'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8003_15_20">\%0a> %3cinput type="hidden" name="amount" value="299">\%0a> (:include Site.PaypalFormEnd:)%0a> %0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="amount" value="299">\%0a> (:include Site.PaypalFormEnd:)%0a> (:tableend:)%0a
+host:1459168475=94.174.160.84
+author:1306001032=
+diff:1306001032:1298491094:=
+host:1306001032=70.240.77.170
+author:1298491094=
+diff:1298491094:1298491072:=
+host:1298491094=70.240.72.185
+author:1298491072=
+diff:1298491072:1298490970:=10c10%0a%3c (:cell:)$175%0a---%0a> (:cell:)$89%0a15c15%0a%3c %3cinput type="hidden" name="amount" value="175">\%0a---%0a> %3cinput type="hidden" name="amount" value="89">\%0a27a28,29%0a> %3cinput type="hidden" name="item_name" value="Hear the Bells: Let Freedom Ring, 18'' x 24'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8003_18_24">\%0a
+host:1298491072=70.240.72.185
+author:1298490970=
+diff:1298490970:1286768826:=18c18%0a%3c (:cell:)$299%0a---%0a> (:cell:)$175%0a23c23%0a%3c %3cinput type="hidden" name="amount" value="299">\%0a---%0a> %3cinput type="hidden" name="amount" value="175">\%0a25c25,26%0a%3c %0a---%0a> (:cellnr:)18" x 24" Gicl&eacute;e%0a> (:cell:)$299%0a
+host:1298490970=70.240.72.185
+author:1286768826=
+diff:1286768826:1284234641:=10c10%0a%3c (:cell:)$89%0a---%0a> (:cell:)$85%0a15c15%0a%3c %3cinput type="hidden" name="amount" value="89">\%0a---%0a> %3cinput type="hidden" name="amount" value="85">\%0a18c18%0a%3c (:cell:)$175%0a---%0a> (:cell:)$150%0a23c23%0a%3c %3cinput type="hidden" name="amount" value="175">\%0a---%0a> %3cinput type="hidden" name="amount" value="150">\%0a31c31%0a%3c %3cinput type="hidden" name="amount" value="299">\%0a---%0a> %3cinput type="hidden" name="amount" value="250">\%0a
+host:1286768826=70.240.93.186
+author:1284234641=
+diff:1284234641:1275590977:=26c26%0a%3c (:cell:)$299%0a---%0a> (:cell:)$250%0a
+host:1284234641=69.151.243.49
+author:1275590977=
+diff:1275590977:1274197967:=15c15%0a%3c %3cinput type="hidden" name="amount" value="85">\%0a---%0a> %3cinput type="hidden" name="amount" value="65.99">\%0a23c23%0a%3c %3cinput type="hidden" name="amount" value="150">\%0a---%0a> %3cinput type="hidden" name="amount" value="129.99">\%0a31c31%0a%3c %3cinput type="hidden" name="amount" value="250">\%0a---%0a> %3cinput type="hidden" name="amount" value="299.99">\%0a
+host:1275590977=66.220.144.27
+author:1274197967=
+diff:1274197967:1183839889:=10c10%0a%3c (:cell:)$85%0a---%0a> (:cell:)$65.99%0a18c18%0a%3c (:cell:)$150%0a---%0a> (:cell:)$159.99%0a26c26%0a%3c (:cell:)$250%0a---%0a> (:cell:)$229.99%0a
+host:1274197967=70.240.72.213
+author:1183839889=
+diff:1183839889:1182881935:=6,33c6%0a%3c [[Attach:Hear _the_Bells_full.jpg | Larger Image]]\\%0a%3c %0a%3c (:table width="260":)%0a%3c (:cellnr:)12" x 16" Gicl&eacute;e%0a%3c (:cell:)$65.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name"Hear the Bells: Let Freedom Ring, 12'' x 16'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_12_16">\%0a%3c %3cinput type="hidden" name="amount" value="65.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)15" x 20" Gicl&eacute;e%0a%3c (:cell:)$159.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Hear the Bells: Let Freedom Ring, 15'' x 20'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_15_20">\%0a%3c %3cinput type="hidden" name="amount" value="129.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)18" x 24" Gicl&eacute;e%0a%3c (:cell:)$229.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Hear the Bells: Let Freedom Ring, 18'' x 24'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_18_24">\%0a%3c %3cinput type="hidden" name="amount" value="299.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:tableend:)%0a---%0a> [[Attach:Hear _the_Bells_full.jpg | Larger Image]]%0a
+host:1183839889=70.240.91.183
+author:1182881935=
+diff:1182881935:1182881073:=10,11d9%0a%3c This painting won a National Honorable Mention and a Texas State Certificate of Award in the American Heritage Contest, 2006 %0a%3c %0a14,15c12,13%0a%3c %0a%3c %0a---%0a> This painting won a National Honorable Mention and a Texas State Certificate of Award in the American Heritage Contest, 2006 %0a> %0a
+host:1182881935=70.240.66.221
+author:1182881073=
+diff:1182881073:1182881073:=1,14d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Hear_the_Bells_260px.png \\%0a%3c Hear the Bells: Let Freedom Ring\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Hear _the_Bells_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Hear the Bells:Let Freedom Ring%0a%3c %0a%3c There are three bells ringing in the heavens reminding us of the spirit of the patriotic heroes of the American Revolution. In the first bell, Betsy Ross is making her flag, the symbol of our country. She represents all the women who worked and sacrificed during the war. The middle bell shows George Washington on Blue Skin, his horse whose color was closely akin to white, calling his men to arms and successfully leading his men to victory. In the third bell is the Declaration of Independence, the document declaring our freedom from tyranny, which inspired the foundations of our country. These symbols have inspired millions to support liberty, freedom, and the love of God and country.%0a%3c %0a%3c This painting won a National Honorable Mention and a Texas State Certificate of Award in the American Heritage Contest, 2006 %0a%3c %0a%3c (:include Heritage/Sidebar :)%0a\ No newline at end of file%0a
+host:1182881073=70.240.66.221

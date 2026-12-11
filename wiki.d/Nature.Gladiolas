@@ -1,0 +1,42 @@
+version=pmwiki-2.2.130 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+author=
+charset=UTF-8
+csum=
+ctime=1182759853
+host=72.89.117.3
+name=Nature.Gladiolas
+rev=10
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Gladiolas_260px.png \\%0aGladiolas\\%0a&copy; Judith-Ann Saks\\%0aAcrylics\\%0a%3c/div>%0a!Gladiolas%0aSeveral gladiolas brighten this painting.%0a%0a(:include Nature/Sidebar :)
+time=1779486584
+author:1779486584=
+diff:1779486584:1292182640:=5a6,32%0a> %0a> (:table width="260":)%0a> (:cellnr:)Original%0a> (:cell:)$1299%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Gladiolas, Acrylic on watercolor paper">\%0a> %3cinput type="hidden" name="item_number" value="8046_Original">\%0a> %3cinput type="hidden" name="amount" value="1299">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)Giclee, 9"x12"%0a> (:cell:)$100%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Gladiolas, Giclee, 9''x12''">\%0a> %3cinput type="hidden" name="item_number" value="8046_9_12">\%0a> %3cinput type="hidden" name="amount" value="100">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)Giclee, 12"x16"%0a> (:cell:)$120%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Gladiolas, Giclee, 12''x16''">\%0a> %3cinput type="hidden" name="item_number" value="8046_12_16">\%0a> %3cinput type="hidden" name="amount" value="120">\%0a> (:include Site.PaypalFormEnd:)%0a> (:tableend:)%0a
+host:1779486584=72.89.117.3
+author:1292182640=
+diff:1292182640:1246122646:=7,32c7%0a%3c (:table width="260":)%0a%3c (:cellnr:)Original%0a%3c (:cell:)$1299%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Gladiolas, Acrylic on watercolor paper">\%0a%3c %3cinput type="hidden" name="item_number" value="8046_Original">\%0a%3c %3cinput type="hidden" name="amount" value="1299">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)Giclee, 9"x12"%0a%3c (:cell:)$100%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Gladiolas, Giclee, 9''x12''">\%0a%3c %3cinput type="hidden" name="item_number" value="8046_9_12">\%0a%3c %3cinput type="hidden" name="amount" value="100">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)Giclee, 12"x16"%0a%3c (:cell:)$120%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Gladiolas, Giclee, 12''x16''">\%0a%3c %3cinput type="hidden" name="item_number" value="8046_12_16">\%0a%3c %3cinput type="hidden" name="amount" value="120">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:tableend:)%0a---%0a> %0a
+host:1292182640=98.248.40.90
+author:1246122646=
+diff:1246122646:1183927661:=7c7,24%0a%3c %0a---%0a> (:table width="260":)%0a> (:cellnr:)12" x 16" Giclée%0a> (:cell:)$65.99%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name"Spirit of Unity and Purpose, 12'' x 16'' Giclée">\%0a> %3cinput type="hidden" name="item_number" value="8005_12_16">\%0a> %3cinput type="hidden" name="amount" value="65.99">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)15" x 20" Giclée%0a> (:cell:)$159.99%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 15'' x 20'' Giclée">\%0a> %3cinput type="hidden" name="item_number" value="8005_15_20">\%0a> %3cinput type="hidden" name="amount" value="129.99">\%0a> (:include Site.PaypalFormEnd:)%0a> (:tableend:)%0a
+host:1246122646=69.151.243.241
+author:1183927661=
+diff:1183927661:1183927618:=6d5%0a%3c %0a
+host:1183927661=70.240.91.183
+author:1183927618=
+diff:1183927618:1183927420:=6,23c6%0a%3c (:table width="260":)%0a%3c (:cellnr:)12" x 16" Giclée%0a%3c (:cell:)$65.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name"Spirit of Unity and Purpose, 12'' x 16'' Giclée">\%0a%3c %3cinput type="hidden" name="item_number" value="8005_12_16">\%0a%3c %3cinput type="hidden" name="amount" value="65.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)15" x 20" Giclée%0a%3c (:cell:)$159.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 15'' x 20'' Giclée">\%0a%3c %3cinput type="hidden" name="item_number" value="8005_15_20">\%0a%3c %3cinput type="hidden" name="amount" value="129.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:tableend:)%0a---%0a> %0a
+host:1183927618=70.240.91.183
+author:1183927420=
+diff:1183927420:1182910425:=5,6c5,6%0a%3c Acrylics\\%0a%3c %0a---%0a> oil on canvas\\%0a> %0a
+host:1183927420=70.240.91.183
+author:1182910425=
+diff:1182910425:1182760005:=6c6%0a%3c %0a---%0a> [[Attach:Gladiolas_full.jpg | Larger Image]]%0a
+host:1182910425=70.240.66.221
+author:1182760005=
+diff:1182760005:1182759950:=8c8%0a%3c !Gladiolas%0a---%0a> ! Gladiolas%0a
+host:1182760005=70.240.71.147
+author:1182759950=
+diff:1182759950:1182759853:=9,11c9,11%0a%3c Several gladiolas brighten this painting.%0a%3c %0a%3c (:include Nature/Sidebar :)%0a\ No newline at end of file%0a---%0a> Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a> %0a> (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182759950=70.240.71.147
+author:1182759853=
+diff:1182759853:1182759853:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Gladiolas_260px.png \\%0a%3c Gladiolas\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Gladiolas_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Gladiolas%0a%3c Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a%3c %0a%3c (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182759853=70.240.71.147

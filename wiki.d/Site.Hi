@@ -1,0 +1,18 @@
+version=pmwiki-2.2.130 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/84.0.4147.135 Safari/537.36
+author=Brian
+charset=UTF-8
+csum=
+ctime=1599151944
+host=71.183.241.32
+name=Site.Hi
+rev=2
+targets=
+text=%3cb>Hello%3c/b> World
+time=1599151958
+author:1599151958=Brian
+diff:1599151958:1599151944:=1c1%0a%3c %3cb>Hello%3c/b> World%0a\ No newline at end of file%0a---%0a> Hello World%0a\ No newline at end of file%0a
+host:1599151958=71.183.241.32
+author:1599151944=Brian
+diff:1599151944:1599151944:=1d0%0a%3c Hello World%0a\ No newline at end of file%0a
+host:1599151944=71.183.241.32

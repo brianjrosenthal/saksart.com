@@ -1,0 +1,17 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182761639
+host=70.240.91.183
+name=Nature.Doves
+rev=2
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:doves_260px.png \\%0aDoves\\%0a&copy; Judith-Ann Saks\\%0aAcrylics\\%0a[[Attach:doves_full.jpg | Larger Image]]%0a%3c/div>%0a! Doves%0aTwo doves%0a%0a(:include Nature/Sidebar :)
+time=1183928529
+author:1183928529=
+diff:1183928529:1182761639:=5c5%0a%3c Acrylics\\%0a---%0a> oil on canvas\\%0a
+host:1183928529=70.240.91.183
+author:1182761639=
+diff:1182761639:1182761639:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:doves_260px.png \\%0a%3c Doves\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:doves_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Doves%0a%3c Two doves%0a%3c %0a%3c (:include Nature/Sidebar :)%0a\ No newline at end of file%0a
+host:1182761639=70.240.71.147

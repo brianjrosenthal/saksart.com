@@ -1,0 +1,14 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182470989
+host=68.88.224.156
+name=Heritage.MemoriesLookingForMyHeritage
+rev=1
+targets=
+text=invalid
+time=1182470989
+author:1182470989=
+diff:1182470989:1182470989:=1,14d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Memories_260px.png \\%0a%3c Memories\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Fourth_of_July_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Memories:Looking for  my Heritage%0a%3c %0a%3c Memories: Looking for My Heritage: Family Traditions: Roots of my Heritage shows a young woman searching the dusty attic for her roots and heritage. She is going through old family photographs, papers, boxes, and a trunk to find out about her past. Perhaps this is what all of us do when we search for our genealogy.%0a%3c %0a%3c This painting won a First Prize for the State of Texas and a National Third Prize in the American Heritage Contest sponsored by NSDAR, 2003.%0a%3c %0a%3c (:include Heritage/Sidebar :)%0a\ No newline at end of file%0a
+host:1182470989=68.88.224.156

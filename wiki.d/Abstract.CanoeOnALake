@@ -1,0 +1,20 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182018346
+host=65.64.247.229
+name=Abstract.CanoeOnALake
+rev=3
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:canoe_on_a_lake_260px.png \\%0aCanoe on a Lake\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a%25newwin%25 [[Attach:canoe_on_a_lake_full.jpg | Larger Image]]%0a%3c/div>%0a! Canoe on a Lake%0aThis is a painting of a canoe on a lake.%0a%0a(:include Abstract/Sidebar :)
+time=1182018570
+author:1182018570=
+diff:1182018570:1182018421:=6c6%0a%3c %25newwin%25 [[Attach:canoe_on_a_lake_full.jpg | Larger Image]]%0a---%0a> [[Attach:canoe_on_a_lake_full.jpg | Larger Image]]%0a
+host:1182018570=65.64.247.229
+author:1182018421=
+diff:1182018421:1182018346:=2,3c2,3%0a%3c Attach:canoe_on_a_lake_260px.png \\%0a%3c Canoe on a Lake\\%0a---%0a> Attach:mother_and_child_260px.png \\%0a> Mother and Child\\%0a6c6%0a%3c [[Attach:canoe_on_a_lake_full.jpg | Larger Image]]%0a---%0a> [[Attach:mother_and_child_full.jpg | Larger Image]]%0a8,10c8,10%0a%3c ! Canoe on a Lake%0a%3c This is a painting of a canoe on a lake.%0a%3c %0a---%0a> ! Mother and Child%0a> Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a> %0a
+host:1182018421=65.64.247.229
+author:1182018346=
+diff:1182018346:1182018346:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:mother_and_child_260px.png \\%0a%3c Mother and Child\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:mother_and_child_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Mother and Child%0a%3c Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a%3c %0a%3c (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182018346=65.64.247.229

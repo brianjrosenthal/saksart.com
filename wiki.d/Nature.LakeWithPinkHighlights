@@ -1,0 +1,20 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.87 Safari/537.36
+author=
+csum=
+ctime=1182761227
+host=94.174.160.84
+name=Nature.LakeWithPinkHighlights
+rev=3
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Lake_With_Pink_Highlights_260px.png \\%0aLake With Pink Highlights\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a%3c/div>%0a! Lake with Pink Highlights%0aDucks peacefully gliding on the lake.%0a%0a(:include Nature/Sidebar :)
+time=1459169010
+author:1459169010=
+diff:1459169010:1182761300:=5a6%0a> [[Attach:lake_with_pink_highlights_full.jpg | Larger Image]]%0a
+host:1459169010=94.174.160.84
+author:1182761300=
+diff:1182761300:1182761227:=9,10c9,10%0a%3c Ducks peacefully gliding on the lake.%0a%3c %0a---%0a> Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a> %0a
+host:1182761300=70.240.71.147
+author:1182761227=
+diff:1182761227:1182761227:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Lake_With_Pink_Highlights_260px.png \\%0a%3c Lake With Pink Highlights\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:lake_with_pink_highlights_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Lake with Pink Highlights%0a%3c Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a%3c %0a%3c (:include Nature/Sidebar :)%0a\ No newline at end of file%0a
+host:1182761227=70.240.71.147

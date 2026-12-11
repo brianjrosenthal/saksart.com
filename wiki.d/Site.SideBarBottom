@@ -1,0 +1,158 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.3) Gecko/20070309 Firefox/2.0.0.3
+author=
+csum=
+ctime=1177293206
+host=65.65.25.172
+name=Site.SideBarBottom
+rev=49
+targets=
+text=%0a%0a%0a%0a%0a %0a
+time=1180212144
+author:1180212144=
+diff:1180212144:1180020358:=1,5c1,6%0a%3c %0a%3c %0a%3c %0a%3c %0a%3c %0a---%0a> %3cbr>%0a> Content here.%0a> %0a> %0a> %0a> %0a
+host:1180212144=65.65.25.172
+author:1180020358=
+diff:1180020358:1178043664:=2,6c2,14%0a%3c Content here.%0a%3c %0a%3c %0a%3c %0a%3c %0a---%0a> %3chr style="color: #1d992e; border-color: #1d992e background-color: #1d992e;">%0a> Kidney Associates, PLLC\\%0a> 6624 Fannin, Suite 1400\\%0a> Houston, Texas 77030\\%0a> phone (713) 795-5511\\%0a> %3cbr>%0a> %3chr style="color: #1d992e; border-color: #1d992e background-color: #1d992e;">%3cbr>%0a> %25target=_blank%25 ''[[PlansAndHospitals/plan_flyer|Is Kidney Associates%3cbr>on your health plan?]]''%0a> %0a> %0a> %0a> %0a> %0a
+host:1180020358=128.12.166.240
+author:1178043664=
+diff:1178043664:1177992756:=6d5%0a%3c phone (713) 795-5511\\%0a
+host:1178043664=152.131.9.69
+author:1177992756=
+diff:1177992756:1177990405:=
+host:1177992756=128.249.24.177
+author:1177990405=
+diff:1177990405:1177957719:=8,13c8,13%0a%3c %25target=_blank%25 ''[[PlansAndHospitals/plan_flyer|Is Kidney Associates%3cbr>on your health plan?]]''%0a%3c %0a%3c %0a%3c %0a%3c %0a%3c %0a---%0a> ''[[PlansAndHospitals/plan_flyer|Is Kidney Associates%3cbr>on your health plan?]]''%0a> %0a> %0a> %0a> %0a> %0a
+host:1177990405=128.12.166.240
+author:1177957719=
+diff:1177957719:1177957516:=8,13c8,13%0a%3c ''[[PlansAndHospitals/plan_flyer|Is Kidney Associates%3cbr>on your health plan?]]''%0a%3c %0a%3c %0a%3c %0a%3c %0a%3c %0a---%0a> ''[[PlansAndHospitals/plan_flyer|Is Kidney Associates on your health plan?]]''%0a> %0a> %0a> %0a> %0a> %0a
+host:1177957719=64.9.140.60
+author:1177957516=
+diff:1177957516:1177957464:=8,13c8,13%0a%3c ''[[PlansAndHospitals/plan_flyer|Is Kidney Associates on your health plan?]]''%0a%3c %0a%3c %0a%3c %0a%3c %0a%3c %0a---%0a> ''[[PlansAndHospitals/Is Kidney Associates on your health plan?|+]]''%0a> %0a> %0a> %0a> %0a> %0a
+host:1177957516=64.9.140.60
+author:1177957464=
+diff:1177957464:1177955371:=8,13c8,12%0a%3c ''[[PlansAndHospitals/Is Kidney Associates on your health plan?|+]]''%0a%3c %0a%3c %0a%3c %0a%3c %0a%3c %0a---%0a> %0a> %0a> %0a> %0a> %0a
+host:1177957464=64.9.140.60
+author:1177955371=
+diff:1177955371:1177938693:=9,12c9,14%0a%3c %0a%3c %0a%3c %0a%3c %0a---%0a> [[PlansAndHospitals.plan_flyer | %3ci>Is Kidney Associates on your health plan?%3c/i>]]\\%0a> %0a> %0a> %0a> %0a> %0a
+host:1177955371=64.9.140.60
+author:1177938693=
+diff:1177938693:1177938612:=12,14c12,15%0a%3c %0a%3c %0a%3c %0a---%0a> Attach:PlansAndHospitals.kidney_logo.jpg\\%0a> %0a> %0a> %0a
+host:1177938693=64.9.140.60
+author:1177938612=
+diff:1177938612:1177938491:=12,15c12,19%0a%3c Attach:PlansAndHospitals.kidney_logo.jpg\\%0a%3c %0a%3c %0a%3c %0a---%0a> %0a> %3c%3c%3c%3c%3c%3c%3c %0a> Attach:kidney_logo.jpg%0a> =======%0a> Attach:Site.kidney_logo.jpg%0a> >>>>>>> %0a> %0a> %0a
+host:1177938612=64.9.140.60
+author:1177938491=
+diff:1177938491:1177938477:=13,15d12%0a%3c %3c%3c%3c%3c%3c%3c%3c %0a%3c Attach:kidney_logo.jpg%0a%3c =======%0a17,19c14,15%0a%3c >>>>>>> %0a%3c %0a%3c %0a---%0a> %0a> %0a
+host:1177938491=64.9.140.60
+author:1177938477=
+diff:1177938477:1177938359:=13,15c13,15%0a%3c Attach:Site.kidney_logo.jpg%0a%3c %0a%3c %0a---%0a> Attach:SideBarBottom.kidney_logo.jpg%0a> %0a> %0a
+host:1177938477=64.9.140.60
+author:1177938359=
+diff:1177938359:1177938275:=10,15c10,19%0a%3c %0a%3c %0a%3c %0a%3c Attach:SideBarBottom.kidney_logo.jpg%0a%3c %0a%3c %0a---%0a> %3c%3c%3c%3c%3c%3c%3c %0a> %0a> %0a> Attach:file.ext%0a> %0a> =======%0a> %0a> attach:kidney_logo.jpg%0a> %0a> >>>>>>> %0a
+host:1177938359=64.9.140.60
+author:1177938275=
+diff:1177938275:1177938206:=10,16c10%0a%3c %3c%3c%3c%3c%3c%3c%3c %0a%3c %0a%3c %0a%3c Attach:file.ext%0a%3c %0a%3c =======%0a%3c %0a---%0a> %0a19d12%0a%3c >>>>>>> %0a
+host:1177938275=64.9.140.60
+author:1177938206=
+diff:1177938206:1177937561:=10,12d9%0a%3c %0a%3c attach:kidney_logo.jpg%0a%3c %0a
+host:1177938206=64.9.140.60
+author:1177937561=
+diff:1177937561:1177937512:=9c9%0a%3c [[PlansAndHospitals.plan_flyer | %3ci>Is Kidney Associates on your health plan?%3c/i>]]\\%0a---%0a> [[PlansAndHospitals:plan_flyer | %3ci>Is Kidney Associates on your health plan?%3c/i>]]\\%0a
+host:1177937561=64.9.140.60
+author:1177937512=
+diff:1177937512:1177937369:=9c9%0a%3c [[PlansAndHospitals:plan_flyer | %3ci>Is Kidney Associates on your health plan?%3c/i>]]\\%0a---%0a> [[plan_flyer | %3ci>Is Kidney Associates on your health plan?%3c/i>]]\\%0a
+host:1177937512=64.9.140.60
+author:1177937369=
+diff:1177937369:1177937327:=9c9%0a%3c [[plan_flyer | %3ci>Is Kidney Associates on your health plan?%3c/i>]]\\%0a---%0a> %0a
+host:1177937369=64.9.140.60
+author:1177937327=
+diff:1177937327:1177937310:=8,9c8,9%0a%3c %0a%3c %0a---%0a> [[plan_flyer|Is Kidney Associates on your health plan?]]\\%0a> %0a
+host:1177937327=64.9.140.60
+author:1177937310=
+diff:1177937310:1177937288:=8,9c8,9%0a%3c [[plan_flyer|Is Kidney Associates on your health plan?]]\\%0a%3c %0a---%0a> [[plan_flyer | Is Kidney Associates on your health plan?]]\\%0a> %0a
+host:1177937310=64.9.140.60
+author:1177937288=
+diff:1177937288:1177937272:=8,9c8,9%0a%3c [[plan_flyer | Is Kidney Associates on your health plan?]]\\%0a%3c %0a---%0a> [[plan_flyer | %3ci>Is Kidney Associates on your health plan?]]%3c/i>\\%0a> %0a
+host:1177937288=64.9.140.60
+author:1177937272=
+diff:1177937272:1177937198:=8,9c8,9%0a%3c [[plan_flyer | %3ci>Is Kidney Associates on your health plan?]]%3c/i>\\%0a%3c %0a---%0a> [[plan_flyer | ''Is Kidney Associates on your health plan?]]''\\%0a> %0a
+host:1177937272=64.9.140.60
+author:1177937198=
+diff:1177937198:1177937146:=8,9c8,9%0a%3c [[plan_flyer | ''Is Kidney Associates on your health plan?]]''\\%0a%3c %0a---%0a> ''[[plan_flyer | Is Kidney Associates on your health plan?]]''\\%0a> %0a
+host:1177937198=64.9.140.60
+author:1177937146=
+diff:1177937146:1177937043:=8,9c8,9%0a%3c ''[[plan_flyer | Is Kidney Associates on your health plan?]]''\\%0a%3c %0a---%0a> ''Is Kidney Associates on your health plan?''\\%0a> %0a
+host:1177937146=64.9.140.60
+author:1177937043=
+diff:1177937043:1177937019:=8,9c8,9%0a%3c ''Is Kidney Associates on your health plan?''\\%0a%3c %0a---%0a> Is Kidney Associates on your health plan?\\%0a> %0a
+host:1177937043=64.9.140.60
+author:1177937019=
+diff:1177937019:1177907666:=7d6%0a%3c %3chr style="color: #1d992e; border-color: #1d992e background-color: #1d992e;">%3cbr>%0a9c8%0a%3c %0a---%0a> %3chr style="color: #1d992e; border-color: #1d992e background-color: #1d992e;">%3cbr>%0a
+host:1177937019=64.9.140.60
+author:1177907666=
+diff:1177907666:1177907574:=9c9,11%0a%3c  %0a---%0a>  KidneyAssociates, PLLC%3cbr>%0a> Attach:kidney_logo.jpg%0a> %0a
+host:1177907666=64.9.140.60
+author:1177907574=
+diff:1177907574:1177907418:=9,11c9,12%0a%3c  KidneyAssociates, PLLC%3cbr>%0a%3c Attach:kidney_logo.jpg%0a%3c %0a---%0a> %0a> Attach:kidney_logo.jpg KidneyAssociates, PLLC%0a> %0a> %0a
+host:1177907574=64.9.140.60
+author:1177907418=
+diff:1177907418:1177907330:=9,12c9,10%0a%3c %0a%3c Attach:kidney_logo.jpg KidneyAssociates, PLLC%0a%3c %0a%3c %0a---%0a> attach:ka_logo.jpg KidneyAssociates, PLLC%0a> %0a
+host:1177907418=64.9.140.60
+author:1177907330=
+diff:1177907330:1177897763:=9,10c9%0a%3c attach:ka_logo.jpg KidneyAssociates, PLLC%0a%3c %0a---%0a> %0a
+host:1177907330=64.9.140.60
+author:1177897763=
+diff:1177897763:1177897746:=6d5%0a%3c %3cbr>%0a
+host:1177897763=64.9.140.60
+author:1177897746=
+diff:1177897746:1177897728:=6d5%0a%3c Is Kidney Associates on your health plan?\\%0a8c7%0a%3c %0a---%0a> Is Kidney Associates on your health plan?\\%0a
+host:1177897746=64.9.140.60
+author:1177897728=
+diff:1177897728:1177897715:=7c7%0a%3c Is Kidney Associates on your health plan?\\%0a---%0a> Is Kidney Associates on your health plan?\\%0a\ No newline at end of file%0a
+host:1177897728=64.9.140.60
+author:1177897715=
+diff:1177897715:1177897644:=1d0%0a%3c %3cbr>%0a6,7c5,6%0a%3c %3chr style="color: #1d992e; border-color: #1d992e background-color: #1d992e;">%3cbr>%0a%3c Is Kidney Associates on your health plan?\\%0a\ No newline at end of file%0a---%0a> %3chr>%0a> %25center%25'-%3ci>Is Kidney Associates on your health plan?%3c/i>-'%0a\ No newline at end of file%0a
+host:1177897715=64.9.140.60
+author:1177897644=
+diff:1177897644:1177897608:=6c6%0a%3c %25center%25'-%3ci>Is Kidney Associates on your health plan?%3c/i>-'%0a\ No newline at end of file%0a---%0a> '-%3ci>Is Kidney Associates on your health plan?%3c/i>-'\\%0a\ No newline at end of file%0a
+host:1177897644=64.9.140.60
+author:1177897608=
+diff:1177897608:1177897582:=6c6%0a%3c '-%3ci>Is Kidney Associates on your health plan?%3c/i>-'\\%0a\ No newline at end of file%0a---%0a> '-%3ci>Is Kidney Associates on your health plan?%3c/i>-'%0a\ No newline at end of file%0a
+host:1177897608=64.9.140.60
+author:1177897582=
+diff:1177897582:1177897553:=5,6c5%0a%3c %3chr>%0a%3c '-%3ci>Is Kidney Associates on your health plan?%3c/i>-'%0a\ No newline at end of file%0a---%0a> %3ci>Is Kidney Associates on your health plan?%3c/i>%0a\ No newline at end of file%0a
+host:1177897582=64.9.140.60
+author:1177897553=
+diff:1177897553:1177897541:=5c5%0a%3c %3ci>Is Kidney Associates on your health plan?%3c/i>%0a\ No newline at end of file%0a---%0a> %3ci>Is Kidney Associates on your health plan?>%3c/i>%0a\ No newline at end of file%0a
+host:1177897553=64.9.140.60
+author:1177897541=
+diff:1177897541:1177809955:=4,5c4%0a%3c Houston, Texas 77030\\%0a%3c %3ci>Is Kidney Associates on your health plan?>%3c/i>%0a\ No newline at end of file%0a---%0a> Houston, Texas 77030%0a\ No newline at end of file%0a
+host:1177897541=64.9.140.60
+author:1177809955=
+diff:1177809955:1177294370:=3c3%0a%3c 6624 Fannin, Suite 1400\\%0a---%0a> 6655 Travis, Suite 720\\%0a
+host:1177809955=64.9.140.60
+author:1177294370=
+diff:1177294370:1177294327:=1c1%0a%3c %3chr style="color: #1d992e; border-color: #1d992e background-color: #1d992e;">%0a---%0a> %3chr style="color: orange; border-color: orange; background-color: #1d992e;">%0a
+host:1177294370=128.12.166.240
+author:1177294327=
+diff:1177294327:1177294299:=1c1%0a%3c %3chr style="color: orange; border-color: orange; background-color: #1d992e;">%0a---%0a> %3chr style="color: orange; border-color: orange; background-color: blue;">%0a
+host:1177294327=128.12.166.240
+author:1177294299=
+diff:1177294299:1177294292:=1c1%0a%3c %3chr style="color: orange; border-color: orange; background-color: blue;">%0a---%0a> %3chr style="color: orange; border-color: orange;">%0a
+host:1177294299=128.12.166.240
+author:1177294292=
+diff:1177294292:1177294282:=1c1%0a%3c %3chr style="color: orange; border-color: orange;">%0a---%0a> %3chr style="color: orange;">%0a
+host:1177294292=128.12.166.240
+author:1177294282=
+diff:1177294282:1177293554:=1c1%0a%3c %3chr style="color: orange;">%0a---%0a> %3chr>%0a
+host:1177294282=128.12.166.240
+author:1177293554=
+diff:1177293554:1177293260:=1d0%0a%3c %3chr>%0a
+host:1177293554=128.12.166.240
+author:1177293260=
+diff:1177293260:1177293206:=1,3c1%0a%3c Kidney Associates, PLLC\\%0a%3c 6655 Travis, Suite 720\\%0a%3c Houston, Texas 77030%0a\ No newline at end of file%0a---%0a> %3ca href="https://shifts.kidneyassociates.com/">shifts%3c/a>%0a\ No newline at end of file%0a
+host:1177293260=128.12.166.240
+author:1177293206=
+diff:1177293206:1177293206:=1d0%0a%3c %3ca href="https://shifts.kidneyassociates.com/">shifts%3c/a>%0a\ No newline at end of file%0a
+host:1177293206=128.12.166.240

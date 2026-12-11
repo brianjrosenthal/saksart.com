@@ -1,0 +1,32 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.87 Safari/537.36
+author=
+csum=
+ctime=1182461231
+host=94.174.160.84
+name=Heritage.Memories
+rev=7
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Memories_260px.png \\%0aMemories\\%0a&copy; Judith-Ann Saks'- 2003 All RIghts Reserved-'\\%0aAcrylics\\%0a[[Attach:Fourth_of_July_full.jpg | Larger Image]]%0a%3c/div>%0a! Memories:Looking for  my Heritage%0a%0aMemories: Looking for My Heritage: Family Traditions: Roots of my Heritage shows a young woman searching the dusty attic for her roots and heritage. She is going through old family photographs, papers, boxes, and a trunk to find out about her past. Perhaps this is what all of us do when we search for our genealogy.%0a%0aThis painting won a First Prize for the State of Texas and a National Third Prize in the American Heritage Contest sponsored by NSDAR, 2003.%0a%0a(:include Heritage/Sidebar :)
+time=1459168838
+author:1459168838=
+diff:1459168838:1298491213:=6a7,8%0a> %0a> [[What is a Gicl&eacute;e?]]%0a
+host:1459168838=94.174.160.84
+author:1298491213=
+diff:1298491213:1185896883:=4c4%0a%3c &copy; Judith-Ann Saks'- 2003 All RIghts Reserved-'\\%0a---%0a> &copy; Judith-Ann Saks\\%0a
+host:1298491213=70.240.72.185
+author:1185896883=
+diff:1185896883:1183914487:=7,8d6%0a%3c %0a%3c [[What is a Gicl&eacute;e?]]%0a
+host:1185896883=67.64.187.26
+author:1183914487=
+diff:1183914487:1182461366:=5c5%0a%3c Acrylics\\%0a---%0a> oil on canvas\\%0a
+host:1183914487=70.240.91.183
+author:1182461366=
+diff:1182461366:1182461295:=13,14d12%0a%3c %0a%3c (:include Heritage/Sidebar :)%0a\ No newline at end of file%0a
+host:1182461366=68.88.224.156
+author:1182461295=
+diff:1182461295:1182461231:=8,12c8%0a%3c ! Memories:Looking for  my Heritage%0a%3c %0a%3c Memories: Looking for My Heritage: Family Traditions: Roots of my Heritage shows a young woman searching the dusty attic for her roots and heritage. She is going through old family photographs, papers, boxes, and a trunk to find out about her past. Perhaps this is what all of us do when we search for our genealogy.%0a%3c %0a%3c This painting won a First Prize for the State of Texas and a National Third Prize in the American Heritage Contest sponsored by NSDAR, 2003.%0a---%0a> ! Memories:Looking for  my Heritage%0a\ No newline at end of file%0a
+host:1182461295=68.88.224.156
+author:1182461231=
+diff:1182461231:1182461231:=1,8d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Memories_260px.png \\%0a%3c Memories\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Fourth_of_July_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Memories:Looking for  my Heritage%0a\ No newline at end of file%0a
+host:1182461231=68.88.224.156

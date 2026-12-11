@@ -1,0 +1,20 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182788637
+host=65.66.222.243
+name=Portraits.Portrait
+rev=3
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Portrait_260px.png \\%0aPortrait\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:Portrait_full.jpg | Larger Image]]%0a%3c/div>%0a! Portrait%0aMother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a%0a(:include Portraits/Sidebar :)
+time=1182788680
+author:1182788680=
+diff:1182788680:1182788661:=11c11%0a%3c (:include Portraits/Sidebar :)%0a\ No newline at end of file%0a---%0a> (:include Portrait/Sidebar :)%0a\ No newline at end of file%0a
+host:1182788680=65.66.222.243
+author:1182788661=
+diff:1182788661:1182788637:=11c11%0a%3c (:include Portrait/Sidebar :)%0a\ No newline at end of file%0a---%0a> (:include Nature/Sidebar :)%0a\ No newline at end of file%0a
+host:1182788661=65.66.222.243
+author:1182788637=
+diff:1182788637:1182788637:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Portrait_260px.png \\%0a%3c Portrait\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Portrait_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Portrait%0a%3c Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a%3c %0a%3c (:include Nature/Sidebar :)%0a\ No newline at end of file%0a
+host:1182788637=65.66.222.243

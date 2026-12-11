@@ -1,0 +1,20 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.87 Safari/537.36
+author=
+csum=
+ctime=1182788571
+host=94.174.160.84
+name=Portraits.Cynthia
+rev=3
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Cynathia_260px.png \\%0aCynthia\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas%0a%3c/div>%0a! Cynthia%0aCynthia poses for her portrait.%0a%0a(:include Portraits/Sidebar :)
+time=1459169049
+author:1459169049=
+diff:1459169049:1182824933:=5c5,6%0a%3c oil on canvas%0a---%0a> oil on canvas\\%0a> [[Attach:Cynthia_full.jpg | Larger Image]]%0a
+host:1459169049=94.174.160.84
+author:1182824933=
+diff:1182824933:1182788571:=9,10c9,10%0a%3c Cynthia poses for her portrait.%0a%3c %0a---%0a> Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a> %0a
+host:1182824933=70.240.68.29
+author:1182788571=
+diff:1182788571:1182788571:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Cynathia_260px.png \\%0a%3c Cynthia\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Cynthia_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Cynthia%0a%3c Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a%3c %0a%3c (:include Portraits/Sidebar :)%0a\ No newline at end of file%0a
+host:1182788571=65.66.222.243

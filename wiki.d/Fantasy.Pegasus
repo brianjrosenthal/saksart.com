@@ -1,0 +1,42 @@
+version=pmwiki-2.2.130 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+author=
+charset=UTF-8
+csum=
+ctime=1182471297
+host=72.89.117.3
+name=Fantasy.Pegasus
+rev=10
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Pegasus_260px.png \\%0aPegasus\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:Pegasus_full.jpg | Larger Image]]\\%0a%0a%3c/div>%0a! Pegasus%0aBeautiful white-winged Pegasus rises from the blood of Medusa, the gorgon with snake hair.  After Athena tamed Pegasus, she gave him to the Muses and for a while, he served the poets. Later, he aided Bellerophon in fighting the Amazons and Chimera. Not being immortal, Pegasus, at the last day of his life, was turned into a constellation by Zeus.  Now all winged horses are called Pegasi.%0a%0a(:include Fantasy/Sidebar :)%0a
+time=1779727396
+author:1779727396=
+diff:1779727396:1459168283:=6a7,33%0a> %0a> (:table width="260":)%0a> (:cellnr:)12" x 16" Gicl&eacute;e%0a> (:cell:)$65.99%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name"Pegasus, 12'' x 16'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8003_12_16">\%0a> %3cinput type="hidden" name="amount" value="65.99">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)15" x 20" Gicl&eacute;e%0a> (:cell:)$159.99%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Pegasus, 15'' x 20'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8003_15_20">\%0a> %3cinput type="hidden" name="amount" value="129.99">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)18" x 24" Gicl&eacute;e%0a> (:cell:)$229.99%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Pegasus, 18'' x 24'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8003_18_24">\%0a> %3cinput type="hidden" name="amount" value="299.99">\%0a> (:include Site.PaypalFormEnd:)%0a> (:tableend:)%0a
+host:1779727396=72.89.117.3
+author:1459168283=
+diff:1459168283:1183842846:=7d6%0a%3c %0a
+host:1459168283=94.174.160.84
+author:1183842846=
+diff:1183842846:1183842812:=36,37c36,37%0a%3c Beautiful white-winged Pegasus rises from the blood of Medusa, the gorgon with snake hair.  After Athena tamed Pegasus, she gave him to the Muses and for a while, he served the poets. Later, he aided Bellerophon in fighting the Amazons and Chimera. Not being immortal, Pegasus, at the last day of his life, was turned into a constellation by Zeus.  Now all winged horses are called Pegasi.%0a%3c %0a---%0a> Beautiful white-winged Pegasus rises from the blood of Medusa, the gorgon with snake hair.  After Athena tamed Pegasus, she gave him to the Muses and for a while, he served the poets. Later he aided Bellerophon in fighting the Amazons and Chimera. Not being immortal, Pegasus, at the last day of his life, was turned into a constellation by Zeus.  Now all winged horses are called Pegasi.%0a> %0a
+host:1183842846=70.240.91.183
+author:1183842812=
+diff:1183842812:1182474965:=6,33c6%0a%3c [[Attach:Pegasus_full.jpg | Larger Image]]\\%0a%3c (:table width="260":)%0a%3c (:cellnr:)12" x 16" Gicl&eacute;e%0a%3c (:cell:)$65.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name"Pegasus, 12'' x 16'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_12_16">\%0a%3c %3cinput type="hidden" name="amount" value="65.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)15" x 20" Gicl&eacute;e%0a%3c (:cell:)$159.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Pegasus, 15'' x 20'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_15_20">\%0a%3c %3cinput type="hidden" name="amount" value="129.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)18" x 24" Gicl&eacute;e%0a%3c (:cell:)$229.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Pegasus, 18'' x 24'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_18_24">\%0a%3c %3cinput type="hidden" name="amount" value="299.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:tableend:)%0a%3c %0a---%0a> [[Attach:Pegasus_full.jpg | Larger Image]]%0a
+host:1183842812=70.240.91.183
+author:1182474965=
+diff:1182474965:1182472780:=9,10c9,10%0a%3c Beautiful white-winged Pegasus rises from the blood of Medusa, the gorgon with snake hair.  After Athena tamed Pegasus, she gave him to the Muses and for a while, he served the poets. Later he aided Bellerophon in fighting the Amazons and Chimera. Not being immortal, Pegasus, at the last day of his life, was turned into a constellation by Zeus.  Now all winged horses are called Pegasi.%0a%3c %0a---%0a> Beautiful white winged Pegasus rises from the blood of Medusa, the gorgon with her snake hair. After Athena tamed Pegasus, she gave him to the Muses and he served the poets. Later he aided Bellerophon in fighting the Amazons and Chimera. Zeus turned him into a constellation.  Now all winged horses are called Pegasi.%0a> %0a
+host:1182474965=68.88.224.156
+author:1182472780=
+diff:1182472780:1182472159:=9,10c9,10%0a%3c Beautiful white winged Pegasus rises from the blood of Medusa, the gorgon with her snake hair. After Athena tamed Pegasus, she gave him to the Muses and he served the poets. Later he aided Bellerophon in fighting the Amazons and Chimera. Zeus turned him into a constellation.  Now all winged horses are called Pegasi.%0a%3c %0a---%0a> Beautiful white winged Pegasus rises from the blood of Medusa, the gorgon with her snake hair.%0a> %0a
+host:1182472780=68.88.224.156
+author:1182472159=
+diff:1182472159:1182471736:=11c11%0a%3c (:include Fantasy/Sidebar :)%0a---%0a> (:include Abstract/Sidebar :)%0a
+host:1182472159=68.88.224.156
+author:1182471736=
+diff:1182471736:1182471459:=0a1%0a> %0a9,10c10,11%0a%3c Beautiful white winged Pegasus rises from the blood of Medusa, the gorgon with her snake hair.%0a%3c %0a---%0a> Beautiful white Pegasus rises from the blood of Medusa, with her snake hair.%0a> %0a
+host:1182471736=68.88.224.156
+author:1182471459=
+diff:1182471459:1182471297:=2,12c2,4%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Pegasus_260px.png \\%0a%3c Pegasus\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Pegasus_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Pegasus%0a%3c Beautiful white Pegasus rises from the blood of Medusa, with her snake hair.%0a%3c %0a%3c (:include Abstract/Sidebar :)%0a---%0a> %0a> %0a> Pegasus rises from the blood of Medusa.%0a\ No newline at end of file%0a
+host:1182471459=68.88.224.156
+author:1182471297=
+diff:1182471297:1182471297:=1,4d0%0a%3c %0a%3c %0a%3c %0a%3c Pegasus rises from the blood of Medusa. %0a\ No newline at end of file%0a
+host:1182471297=68.88.224.156

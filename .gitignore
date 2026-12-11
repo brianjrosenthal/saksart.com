@@ -1,0 +1,25 @@
+# Secrets: live config holds site passwords. See local/config.sample.php
+local/config.php
+
+# PmWiki runtime / regenerated files
+wiki.d/.flock
+wiki.d/.lastmod
+wiki.d/.pageindex
+
+# Hosting artifacts (DreamHost symlink, Let's Encrypt challenges)
+.dh-diag
+.well-known/acme-challenge/
+
+# Legacy Subversion metadata
+.svn/
+
+# Editor and OS junk
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

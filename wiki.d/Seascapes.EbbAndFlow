@@ -1,0 +1,26 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182858454
+host=70.240.91.183
+name=Seascapes.EbbAndFlow
+rev=5
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Ebb_and_Flow_260px.png \\%0aEbb and Flow\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:ebb_and_flow_full.jpg | Larger Image]]%0a%3c/div>%0a! Ebb and Flow%0aRoaring of the Waves By Haskell and Judith-Ann Saks Rosenthal c 2002 Hear the roaring of the waves Crashing down on peaceful shores. Ebb and flow: so they go Ebb and flow: so they go. Mighty waters, ere was formed, Passage through Life's endless storm. Let out thy fury, so it be, Your voyage through the rocky sea. Slowly drifting out to sea Endless sands of Eternity. Only to form again anew A peaceful, serene, perfect view. Ebb and flow: so they go Ebb and flow: so we go Like the waves, so are we Traveling through a rocky sea. Like the sands, so are we, Traveling to Eternity. Ebb and flow: so we go. Ebb and flow: so we go. So are the days of our life Filled at times with endless strife, Only to rebuild each day, A peace with God, his perfect way.%0a%0a%0a(:include Seascapes/Sidebar :)%0a%0a%0a%0a
+time=1183928771
+author:1183928771=
+diff:1183928771:1183928710:=5c5%0a%3c oil on canvas\\%0a---%0a> oil on paper\\%0a
+host:1183928771=70.240.91.183
+author:1183928710=
+diff:1183928710:1182858677:=5c5%0a%3c oil on paper\\%0a---%0a> oil on canvas\\%0a
+host:1183928710=70.240.91.183
+author:1182858677=
+diff:1182858677:1182858643:=0a1%0a> %0a12,15c13,16%0a%3c (:include Seascapes/Sidebar :)%0a%3c %0a%3c %0a%3c %0a---%0a> (:include Abstract/Sidebar :)%0a> %0a> %0a> %0a
+host:1182858677=70.240.68.29
+author:1182858643=
+diff:1182858643:1182858454:=2,9c2,7%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Ebb_and_Flow_260px.png \\%0a%3c Ebb and Flow\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:ebb_and_flow_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Ebb and Flow%0a---%0a> %0a> %0a> %0a> %0a> %0a> Ebb and Flow%0a12,16d9%0a%3c %0a%3c (:include Abstract/Sidebar :)%0a%3c %0a%3c %0a%3c %0a
+host:1182858643=70.240.68.29
+author:1182858454=
+diff:1182858454:1182858454:=1,9d0%0a%3c %0a%3c %0a%3c %0a%3c %0a%3c %0a%3c %0a%3c Ebb and Flow%0a%3c Roaring of the Waves By Haskell and Judith-Ann Saks Rosenthal c 2002 Hear the roaring of the waves Crashing down on peaceful shores. Ebb and flow: so they go Ebb and flow: so they go. Mighty waters, ere was formed, Passage through Life's endless storm. Let out thy fury, so it be, Your voyage through the rocky sea. Slowly drifting out to sea Endless sands of Eternity. Only to form again anew A peaceful, serene, perfect view. Ebb and flow: so they go Ebb and flow: so we go Like the waves, so are we Traveling through a rocky sea. Like the sands, so are we, Traveling to Eternity. Ebb and flow: so we go. Ebb and flow: so we go. So are the days of our life Filled at times with endless strife, Only to rebuild each day, A peace with God, his perfect way.%0a%3c %0a
+host:1182858454=70.240.68.29

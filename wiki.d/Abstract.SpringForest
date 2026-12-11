@@ -1,0 +1,17 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182025309
+host=65.64.247.229
+name=Abstract.SpringForest
+rev=2
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Spring_Forest_260px.png \\%0aSpring Forest\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:Spring_Forest_full.jpg | Larger Image]]%0a%3c/div>%0a! Spring Forest%0aIn the spring colors of pink and green, Spring Forest evinces the feeling of growth and rebirth of spring.%0a%0a(:include Abstract/Sidebar :)
+time=1182025401
+author:1182025401=
+diff:1182025401:1182025309:=9,10c9,10%0a%3c In the spring colors of pink and green, Spring Forest evinces the feeling of growth and rebirth of spring.%0a%3c %0a---%0a> M.%0a> %0a
+host:1182025401=65.64.247.229
+author:1182025309=
+diff:1182025309:1182025309:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Spring_Forest_260px.png \\%0a%3c Spring Forest\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Spring_Forest_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Spring Forest%0a%3c M.%0a%3c %0a%3c (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182025309=65.64.247.229

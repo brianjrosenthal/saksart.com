@@ -1,0 +1,17 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182788436
+host=65.66.222.243
+name=Portraits.JulienDavidSaks
+rev=2
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Julien_David_Saks_260px.png \\%0aJulien David Saks\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:Julien_David_Saks_full.jpg | Larger Image]]%0a%3c/div>%0a! Julien David Saks%0aMy father, Colonel Julien David Saks (1906-1993), was Chemical Warfare Officer of the 12th Armored Division (Patton's Mystery Division) that captured the first bridge over the Danube, spearheaded Patton's drive to the Rhine, liberated Colmar, routed the enemy from Alsace-Lorraine, and liberated five concentration camps, all satellites of Dachau near Landsberg Prison, during WWII. Colonel Saks wrote "Indescribable Horror" and "World War II Experiences".%0a%0a%0a(:include Portraits/Sidebar :)
+time=1182793187
+author:1182793187=
+diff:1182793187:1182788436:=9,11c9,10%0a%3c My father, Colonel Julien David Saks (1906-1993), was Chemical Warfare Officer of the 12th Armored Division (Patton's Mystery Division) that captured the first bridge over the Danube, spearheaded Patton's drive to the Rhine, liberated Colmar, routed the enemy from Alsace-Lorraine, and liberated five concentration camps, all satellites of Dachau near Landsberg Prison, during WWII. Colonel Saks wrote "Indescribable Horror" and "World War II Experiences".%0a%3c %0a%3c %0a---%0a> Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a> %0a
+host:1182793187=65.66.222.243
+author:1182788436=
+diff:1182788436:1182788436:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Julien_David_Saks_260px.png \\%0a%3c Julien David Saks\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Julien_David_Saks_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Julien David Saks%0a%3c Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a%3c %0a%3c (:include Portraits/Sidebar :)%0a\ No newline at end of file%0a
+host:1182788436=65.66.222.243

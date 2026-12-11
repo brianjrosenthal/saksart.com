@@ -1,0 +1,44 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1180291291
+host=207.126.230.225
+name=Abstract.MotherAndChild
+rev=11
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:mother_and_child_260px.png \\%0aMother and Child\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:mother_and_child_full.jpg | Larger Image]]%0a%3c/div>%0a! Mother and Child%0aMother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a%0a(:include Abstract/Sidebar :)
+time=1181955808
+author:1181955808=
+diff:1181955808:1180291976:=6c6%0a%3c [[Attach:mother_and_child_full.jpg | Larger Image]]%0a---%0a> [[Attach:mother_and_child_full.jpg]]%0a
+host:1181955808=207.126.230.225
+author:1180291976=
+diff:1180291976:1180291761:=11d10%0a%3c (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1180291976=65.65.25.172
+author:1180291761=
+diff:1180291761:1180291615:=1c1%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a---%0a> %3cdiv style="float:right; text-align: center;">\%0a
+host:1180291761=65.65.25.172
+author:1180291615=
+diff:1180291615:1180291520:=8c8%0a%3c ! Mother and Child%0a---%0a> %0a
+host:1180291615=65.65.25.172
+author:1180291520=
+diff:1180291520:1180291497:=2c2%0a%3c Attach:mother_and_child_260px.png \\%0a---%0a> Attach:mother_and_child_260px.png %3cbr>\%0a4,5c4,5%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a---%0a> &copy; Judith-Ann Saks%3cbr>\%0a> oil on canvas%3cbr>\%0a
+host:1180291520=65.65.25.172
+author:1180291497=
+diff:1180291497:1180291486:=3c3%0a%3c Mother and Child\\%0a---%0a> Mother and Child\\`%0a
+host:1180291497=65.65.25.172
+author:1180291486=
+diff:1180291486:1180291462:=3c3%0a%3c Mother and Child\\`%0a---%0a> Mother and Child%3cbr>\%0a
+host:1180291486=65.65.25.172
+author:1180291462=
+diff:1180291462:1180291408:=1,6c1,3%0a%3c %3cdiv style="float:right; text-align: center;">\%0a%3c Attach:mother_and_child_260px.png %3cbr>\%0a%3c Mother and Child%3cbr>\%0a%3c &copy; Judith-Ann Saks%3cbr>\%0a%3c oil on canvas%3cbr>\%0a%3c [[Attach:mother_and_child_full.jpg]]%0a---%0a> %3cdiv style="float:right;">\%0a> Attach:mother_and_child_260px.png \%0a> %3cbr>Hi%0a
+host:1180291462=65.65.25.172
+author:1180291408=
+diff:1180291408:1180291391:=1c1,2%0a%3c %3cdiv style="float:right;">\%0a---%0a> %25apply=div float:right%25\%0a> %3cdiv>\%0a
+host:1180291408=65.65.25.172
+author:1180291391=
+diff:1180291391:1180291291:=1,6c1%0a%3c %25apply=div float:right%25\%0a%3c %3cdiv>\%0a%3c Attach:mother_and_child_260px.png \%0a%3c %3cbr>Hi%0a%3c %3c/div>%0a%3c %0a---%0a> %25apply=img float:right%25 Attach:mother_and_child_260px.png%0a
+host:1180291391=65.65.25.172
+author:1180291291=
+diff:1180291291:1180291291:=1,3d0%0a%3c %25apply=img float:right%25 Attach:mother_and_child_260px.png%0a%3c Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a%3c %0a
+host:1180291291=65.65.25.172

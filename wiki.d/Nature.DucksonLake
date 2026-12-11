@@ -1,0 +1,23 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10.6; en-US; rv:1.9.1.9) Gecko/20100315 Firefox/3.5.9
+author=
+csum=
+ctime=1182761549
+host=98.248.40.90
+name=Nature.DucksonLake
+rev=4
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Duckson_Lake_260px.png \\%0aDuckson Lake\\%0a&copy; Judith-Ann Saks\\%0aAcrylics\\%0a%3c/div>%0a! Duckson Lake%0aPeaceful lake with ducks.%0a%0a(:include Nature/Sidebar :)
+time=1292183253
+author:1292183253=
+diff:1292183253:1292183233:=5a6%0a> [[Attach:Duckson_Lake_260px.png | Larger Image]]%0a
+host:1292183253=98.248.40.90
+author:1292183233=
+diff:1292183233:1183928364:=6c6%0a%3c [[Attach:Duckson_Lake_260px.png | Larger Image]]%0a---%0a> [[Attach:mother_and_child_full.jpg | Larger Image]]%0a
+host:1292183233=98.248.40.90
+author:1183928364=
+diff:1183928364:1182761549:=5c5%0a%3c Acrylics\\%0a---%0a> oil on canvas\\%0a
+host:1183928364=70.240.91.183
+author:1182761549=
+diff:1182761549:1182761549:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Duckson_Lake_260px.png \\%0a%3c Duckson Lake\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:mother_and_child_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Duckson Lake%0a%3c Peaceful lake with ducks.%0a%3c %0a%3c (:include Nature/Sidebar :)%0a\ No newline at end of file%0a
+host:1182761549=70.240.71.147

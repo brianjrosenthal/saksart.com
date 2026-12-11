@@ -1,0 +1,38 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182024396
+host=65.64.247.229
+name=Abstract.ShadesOfSunlight
+rev=9
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Shades_of_Sunlight_260px.png \\%0aShades of Sunlight\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:shades_of_sunlight_full.jpg | Larger Image]]%0a%3c/div>%0a! Shades of Sunlight%0aSoft pastel colors reflect the sun's rays as it falls on the river and trees.%0a%0a(:include Abstract/Sidebar :)
+time=1182042837
+author:1182042837=
+diff:1182042837:1182042778:=9,10c9,10%0a%3c Soft pastel colors reflect the sun's rays as it falls on the river and trees.%0a%3c %0a---%0a> Soft pastel colors reflect the sun's rays as it falls on the .%0a> %0a
+host:1182042837=65.64.247.229
+author:1182042778=
+diff:1182042778:1182042696:=9,10c9,10%0a%3c Soft pastel colors reflect the sun's rays as it falls on the .%0a%3c %0a---%0a> Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a> %0a
+host:1182042778=65.64.247.229
+author:1182042696=
+diff:1182042696:1182042539:=1c1%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a---%0a> div style="float:right; text-align: center; margin-left: 10px">\%0a6c6%0a%3c [[Attach:shades_of_sunlight_full.jpg | Larger Image]]%0a---%0a> [[Attach:Shades_of_Sunlight_full.jpg | Larger Image]]%0a9,10c9,10%0a%3c Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a%3c %0a---%0a> Shades of Sunlight shows Orange, pink, blue, and green shades blend delicately to shape a soft cubistic feeling of sunlight in the trees %0a> %0a
+host:1182042696=65.64.247.229
+author:1182042539=
+diff:1182042539:1182042460:=3c3%0a%3c Shades of Sunlight\\%0a---%0a> Shades of Su nlight\\%0a
+host:1182042539=65.64.247.229
+author:1182042460=
+diff:1182042460:1182025129:=1c1%0a%3c div style="float:right; text-align: center; margin-left: 10px">\%0a---%0a> %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a3c3%0a%3c Shades of Su nlight\\%0a---%0a> Shades of Sunlight\\%0a9,10c9,12%0a%3c Shades of Sunlight shows Orange, pink, blue, and green shades blend delicately to shape a soft cubistic feeling of sunlight in the trees %0a%3c %0a---%0a>  Orange, pink, blue, and green shades blend delicately to shape a soft cubistic feeling of sunlight in the trees. %0a> %0a> %0a> %0a
+host:1182042460=65.64.247.229
+author:1182025129=
+diff:1182025129:1182024658:=6c6%0a%3c [[Attach:Shades_of_Sunlight_full.jpg | Larger Image]]%0a---%0a> [[Attach:Shades_of_Sunlightfull.jpg | Larger Image]]%0a
+host:1182025129=65.64.247.229
+author:1182024658=
+diff:1182024658:1182024619:=8,12c8,11%0a%3c ! Shades of Sunlight%0a%3c  Orange, pink, blue, and green shades blend delicately to shape a soft cubistic feeling of sunlight in the trees. %0a%3c %0a%3c %0a%3c %0a---%0a> ! Shades of Sunlight: Orange, pink, blue, and green shades blend delicately to shape a soft cubistic feeling of sunlight in the trees. %0a> %0a> %0a> %0a
+host:1182024658=65.64.247.229
+author:1182024619=
+diff:1182024619:1182024396:=8,11c8,10%0a%3c ! Shades of Sunlight: Orange, pink, blue, and green shades blend delicately to shape a soft cubistic feeling of sunlight in the trees. %0a%3c %0a%3c %0a%3c %0a---%0a> ! Shades of Sunlight%0a> Shades of Sunlight shows a landscape broken up by rays of sun in beautiful pastel colors in Cubic Extensionism. %0a> %0a
+host:1182024619=65.64.247.229
+author:1182024396=
+diff:1182024396:1182024396:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Shades_of_Sunlight_260px.png \\%0a%3c Shades of Sunlight\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Shades_of_Sunlightfull.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Shades of Sunlight%0a%3c Shades of Sunlight shows a landscape broken up by rays of sun in beautiful pastel colors in Cubic Extensionism. %0a%3c %0a%3c (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182024396=65.64.247.229

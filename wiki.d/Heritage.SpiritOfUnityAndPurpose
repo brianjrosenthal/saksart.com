@@ -1,0 +1,75 @@
+version=pmwiki-2.2.130 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+author=
+charset=UTF-8
+csum=
+ctime=1182469981
+host=72.89.117.3
+name=Heritage.SpiritOfUnityAndPurpose
+rev=42
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Spirit_of_Unity_and_Purpose_260px.png \\%0aSpirit of Unity and Purpose\\%0a&copy; Judith-Ann Saks '-2000 All Rights Reserved-'\\%0aAcrylics\\%0a[[Attach:Spirit_of_Un ity_and_Purpose_full.jpg | Larger Image]]%0a%0a%3c/div>%0a! Spirit of Unity and Purpose%0aFamily Traditions: Roots of My Heritage %0a%0aThis painting won a National First prize for Acrylics in the American Heritage Contest in 2000.%0a%0aThis painting shows the unity of the family as they gather around the table. %0a%0a%0a%0a(:include Heritage/Sidebar :)
+time=1779486526
+author:1779486526=
+diff:1779486526:1459168777:=7a8,26%0a> (:table width="260":)%0a> (:cellnr:)10" x 12" Gicl&eacute;e%0a> (:cell:)$85%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name"Spirit of Unity and Purpose, 10'' x 12'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8005_10_12">\%0a> %3cinput type="hidden" name="amount" value="85">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)12" x 16" Gicl&eacute;e%0a> (:cell:)$150%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 12'' x 16'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8005_12_16">\%0a> %3cinput type="hidden" name="amount" value="150">\%0a> (:include Site.PaypalFormEnd:)%0a> (:tableend:)%0a> [[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a
+host:1779486526=72.89.117.3
+author:1459168777=
+diff:1459168777:1298491325:=7a8,9%0a> [[What is a Gicl&eacute;e?]]%0a> %0a26d27%0a%3c [[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a
+host:1459168777=94.174.160.84
+author:1298491325=
+diff:1298491325:1298491309:=4c4%0a%3c &copy; Judith-Ann Saks '-2000 All Rights Reserved-'\\%0a---%0a> &copy; Judith-Ann Saks 2000 All Rights Reserved\\%0a
+host:1298491325=70.240.72.185
+author:1298491309=
+diff:1298491309:1284234731:=4c4%0a%3c &copy; Judith-Ann Saks 2000 All Rights Reserved\\%0a---%0a> &copy; Judith-Ann Saks\\%0a
+host:1298491309=70.240.72.185
+author:1284234731=
+diff:1284234731:1275591034:=
+host:1284234731=69.151.243.49
+author:1275591034=
+diff:1275591034:1274198101:=17c17%0a%3c %3cinput type="hidden" name="amount" value="85">\%0a---%0a> %3cinput type="hidden" name="amount" value="65.99">\%0a25c25%0a%3c %3cinput type="hidden" name="amount" value="150">\%0a---%0a> %3cinput type="hidden" name="amount" value="95.99">\%0a
+host:1275591034=66.220.144.27
+author:1274198101=
+diff:1274198101:1185896742:=12c12%0a%3c (:cell:)$85%0a---%0a> (:cell:)$65.99%0a20c20%0a%3c (:cell:)$150%0a---%0a> (:cell:)$95.99%0a
+host:1274198101=70.240.72.213
+author:1185896742=
+diff:1185896742:1185896608:=11c11%0a%3c (:cellnr:)10" x 12" Gicl&eacute;e%0a---%0a> (:cellnr:)12" x 16" Gicl&eacute;e%0a15,16c15,16%0a%3c %3cinput type="hidden" name="item_name"Spirit of Unity and Purpose, 10'' x 12'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8005_10_12">\%0a---%0a> %3cinput type="hidden" name="item_name"Spirit of Unity and Purpose, 12'' x 16'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8005_12_16">\%0a19,20c19,20%0a%3c (:cellnr:)12" x 16" Gicl&eacute;e%0a%3c (:cell:)$95.99%0a---%0a> (:cellnr:)15" x 20" Gicl&eacute;e%0a> (:cell:)$159.99%0a23,25c23,25%0a%3c %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 12'' x 16'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8005_12_16">\%0a%3c %3cinput type="hidden" name="amount" value="95.99">\%0a---%0a> %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 15'' x 20'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8005_15_20">\%0a> %3cinput type="hidden" name="amount" value="129.99">\%0a
+host:1185896742=67.64.187.26
+author:1185896608=
+diff:1185896608:1183927574:=6,9c6,7%0a%3c [[Attach:Spirit_of_Un ity_and_Purpose_full.jpg | Larger Image]]%0a%3c %0a%3c [[What is a Gicl&eacute;e?]]%0a%3c %0a---%0a> [[Attach:Spirit_of_Un ity_and_Purpose_full.jpg | Larger Image]]\\%0a> %0a
+host:1185896608=67.64.187.26
+author:1183927574=
+diff:1183927574:1183927528:=
+host:1183927574=70.240.91.183
+author:1183927528=
+diff:1183927528:1183914163:=24a25,32%0a> (:cellnr:)18" x 24" Gicl&eacute;e%0a> (:cell:)$229.99%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 18'' x 24'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8005_18_24">\%0a> %3cinput type="hidden" name="amount" value="299.99">\%0a> (:include Site.PaypalFormEnd:)%0a
+host:1183927528=70.240.91.183
+author:1183914163=
+diff:1183914163:1183914109:=5c5%0a%3c Acrylics\\%0a---%0a> oil on canvas\\%0a
+host:1183914163=70.240.91.183
+author:1183914109=
+diff:1183914109:1183841726:=14c14%0a%3c %3cinput type="hidden" name="item_number" value="8005_12_16">\%0a---%0a> %3cinput type="hidden" name="item_number" value="8003_12_16">\%0a22c22%0a%3c %3cinput type="hidden" name="item_number" value="8005_15_20">\%0a---%0a> %3cinput type="hidden" name="item_number" value="8003_15_20">\%0a30c30%0a%3c %3cinput type="hidden" name="item_number" value="8005_18_24">\%0a---%0a> %3cinput type="hidden" name="item_number" value="8003_18_24">\%0a
+host:1183914109=70.240.91.183
+author:1183841726=
+diff:1183841726:1183841696:=
+host:1183841726=70.240.91.183
+author:1183841696=
+diff:1183841696:1183841621:=8,33d7%0a%3c (:table width="260":)%0a%3c (:cellnr:)12" x 16" Gicl&eacute;e%0a%3c (:cell:)$65.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name"Spirit of Unity and Purpose, 12'' x 16'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_12_16">\%0a%3c %3cinput type="hidden" name="amount" value="65.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)15" x 20" Gicl&eacute;e%0a%3c (:cell:)$159.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 15'' x 20'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_15_20">\%0a%3c %3cinput type="hidden" name="amount" value="129.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)18" x 24" Gicl&eacute;e%0a%3c (:cell:)$229.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 18'' x 24'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_18_24">\%0a%3c %3cinput type="hidden" name="amount" value="299.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:tableend:)%0a
+host:1183841696=70.240.91.183
+author:1183841621=
+diff:1183841621:1183841592:=7c7,15%0a%3c %0a---%0a> (:table width="260":)%0a> (:cellnr:)12" x 16" Gicl&eacute;e%0a> (:cell:)$65.99%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name"Spirit of Unity and Purpose, 12'' x 16'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8003_12_16">\%0a> %3cinput type="hidden" name="amount" value="65.99">\%0a> (:include Site.PaypalFormEnd:)%0a
+host:1183841621=70.240.91.183
+author:1183841592=
+diff:1183841592:1183841577:=6a7%0a> %0a
+host:1183841592=70.240.91.183
+author:1183841577=
+diff:1183841577:1183841520:=7,16d6%0a%3c %0a%3c (:table width="260":)%0a%3c (:cellnr:)12" x 16" Gicl&eacute;e%0a%3c (:cell:)$65.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name"Spirit of Unity and Purpose, 12'' x 16'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_12_16">\%0a%3c %3cinput type="hidden" name="amount" value="65.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a
+host:1183841577=70.240.91.183
+author:1183841520=
+diff:1183841520:1183841470:=6a7,12%0a> %0a> (:table width="260":)%0a> (:cellnr:)12" x 16" Gicl&eacute;e%0a> (:cell:)$65.99%0a> (:include Site.PaypalFormStart:)%0a> (:tableend:)%0a
+host:1183841520=70.240.91.183
+author:1183841470=
+diff:1183841470:1183841447:=10a11%0a> (:cell:)%0a
+host:1183841470=70.240.91.183
+author:1183841447=
+diff:1183841447:1183841353:=11,12d10%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a
+host:1183841447=70.240.91.183

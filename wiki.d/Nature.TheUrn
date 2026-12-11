@@ -1,0 +1,26 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182761439
+host=70.240.91.183
+name=Nature.TheUrn
+rev=5
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:The_Urn_260px.png \\%0aThe Urn\\%0a&copy; Judith-Ann Saks\\%0aAcrylics\\%0a[[Attach:The_Urn_full.jpg | Larger Image]]%0a%3c/div>%0a! The Urn%0aLarge urn full of plant life%0a%0a(:include Nature/Sidebar :)
+time=1183928572
+author:1183928572=
+diff:1183928572:1182787941:=5c5%0a%3c Acrylics\\%0a---%0a> oil on canvas\\%0a
+host:1183928572=70.240.91.183
+author:1182787941=
+diff:1182787941:1182787870:=11c11%0a%3c (:include Nature/Sidebar :)%0a\ No newline at end of file%0a---%0a> (:include/NatureSidebar :)%0a\ No newline at end of file%0a
+host:1182787941=65.66.222.243
+author:1182787870=
+diff:1182787870:1182787845:=11c11%0a%3c (:include/NatureSidebar :)%0a\ No newline at end of file%0a---%0a> (:include/Nature/Sidebar :)%0a\ No newline at end of file%0a
+host:1182787870=65.66.222.243
+author:1182787845=
+diff:1182787845:1182761439:=11c11%0a%3c (:include/Nature/Sidebar :)%0a\ No newline at end of file%0a---%0a> (:include Naturet/Sidebar :)%0a\ No newline at end of file%0a
+host:1182787845=65.66.222.243
+author:1182761439=
+diff:1182761439:1182761439:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:The_Urn_260px.png \\%0a%3c The Urn\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:The_Urn_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! The Urn%0a%3c Large urn full of plant life%0a%3c %0a%3c (:include Naturet/Sidebar :)%0a\ No newline at end of file%0a
+host:1182761439=70.240.71.147

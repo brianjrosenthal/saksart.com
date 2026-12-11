@@ -1,0 +1,23 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1180291962
+host=128.12.166.240
+name=Abstract.Sidebar
+rev=4
+targets=Abstract.MotherAndChild,Abstract.BrownLandscape,Abstract.TheHandsomePrince,Abstract.CanoeOnALake,Abstract.RedRoof,Abstract.ShadesOfSunlight,Abstract.SpringForest,Abstract.TheBridge
+text=* [[Abstract/Mother and Child]]%0a* [[Abstract/Brown Landscape]]%0a* [[Abstract/The Handsome Prince]]%0a* [[Abstract/Canoe on a Lake]]%0a* [[Abstract/Red Roof]]%0a* [[Abstract/Shades of Sunlight]]%0a* [[Abstract/Spring Forest]]%0a* [[Abstract/The Bridge]]%0a
+time=1182027154
+author:1182027154=
+diff:1182027154:1182016433:=8a9%0a> * [[Abstract/The Brian]]%0a\ No newline at end of file%0a
+host:1182027154=128.12.166.240
+author:1182016433=
+diff:1182016433:1180292819:=8,9c8%0a%3c * [[Abstract/The Bridge]]%0a%3c * [[Abstract/The Brian]]%0a\ No newline at end of file%0a---%0a> * [[Abstract/The Bridge]]%0a\ No newline at end of file%0a
+host:1182016433=65.64.247.229
+author:1180292819=
+diff:1180292819:1180291962:=3c3%0a%3c * [[Abstract/The Handsome Prince]]%0a---%0a> * [[Abstract/Frog]]%0a
+host:1180292819=65.65.25.172
+author:1180291962=
+diff:1180291962:1180291962:=1,8d0%0a%3c * [[Abstract/Mother and Child]]%0a%3c * [[Abstract/Brown Landscape]]%0a%3c * [[Abstract/Frog]]%0a%3c * [[Abstract/Canoe on a Lake]]%0a%3c * [[Abstract/Red Roof]]%0a%3c * [[Abstract/Shades of Sunlight]]%0a%3c * [[Abstract/Spring Forest]]%0a%3c * [[Abstract/The Bridge]]%0a\ No newline at end of file%0a
+host:1180291962=65.65.25.172

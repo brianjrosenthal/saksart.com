@@ -1,0 +1,29 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.87 Safari/537.36
+author=
+csum=
+ctime=1182760933
+host=94.174.160.84
+name=Nature.NightScene
+rev=6
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:night_scene_260px.png \\%0aNight Scene\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas%0a%3c/div>%0a! Night Scene%0aMoon over the water in a night sky.%0a%0a(:include Nature/Sidebar :)
+time=1459168949
+author:1459168949=
+diff:1459168949:1459168938:=5,6c5%0a%3c oil on canvas%0a%3c %3c/div>%0a---%0a> oil on canvas\\%0a
+host:1459168949=94.174.160.84
+author:1459168938=
+diff:1459168938:1274198324:=5a6%0a> [[%0a
+host:1459168938=94.174.160.84
+author:1274198324=
+diff:1274198324:1183928474:=6c6,27%0a%3c [[%0a---%0a> [[Attach:night_scene_full.jpg | Larger Image]]\\%0a> %0a> (:table width="260":)%0a> (:cellnr:)12" x 16" Giclée%0a> (:cell:)$65.99%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name"Night Scene, 12'' x 16'' Giclée">\%0a> %3cinput type="hidden" name="item_number" value="8003_12_16">\%0a> %3cinput type="hidden" name="amount" value="65.99">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)15" x 20" Giclée%0a> (:cell:)$159.99%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Night Scene, 15'' x 20'' Giclée">\%0a> %3cinput type="hidden" name="item_number" value="8003_15_20">\%0a> %3cinput type="hidden" name="amount" value="129.99">\%0a> (:include Site.PaypalFormEnd:)%0a> %0a> (:tableend:)%0a> %3c/div>%0a
+host:1274198324=70.240.72.213
+author:1183928474=
+diff:1183928474:1183842389:=25c25,32%0a%3c %0a---%0a> (:cellnr:)18" x 24" Giclée%0a> (:cell:)$229.99%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Night Scene, 18'' x 24'' Giclée">\%0a> %3cinput type="hidden" name="item_number" value="8003_18_24">\%0a> %3cinput type="hidden" name="amount" value="299.99">\%0a> (:include Site.PaypalFormEnd:)%0a
+host:1183928474=70.240.91.183
+author:1183842389=
+diff:1183842389:1182760933:=6,33c6%0a%3c [[Attach:night_scene_full.jpg | Larger Image]]\\%0a%3c %0a%3c (:table width="260":)%0a%3c (:cellnr:)12" x 16" Giclée%0a%3c (:cell:)$65.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name"Night Scene, 12'' x 16'' Giclée">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_12_16">\%0a%3c %3cinput type="hidden" name="amount" value="65.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)15" x 20" Giclée%0a%3c (:cell:)$159.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Night Scene, 15'' x 20'' Giclée">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_15_20">\%0a%3c %3cinput type="hidden" name="amount" value="129.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)18" x 24" Giclée%0a%3c (:cell:)$229.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Night Scene, 18'' x 24'' Giclée">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_18_24">\%0a%3c %3cinput type="hidden" name="amount" value="299.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:tableend:)%0a---%0a> [[Attach:night_scene_full.jpg | Larger Image]]%0a
+host:1183842389=70.240.91.183
+author:1182760933=
+diff:1182760933:1182760933:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:night_scene_260px.png \\%0a%3c Night Scene\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:night_scene_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Night Scene%0a%3c Moon over the water in a night sky.%0a%3c %0a%3c (:include Nature/Sidebar :)%0a\ No newline at end of file%0a
+host:1182760933=70.240.71.147

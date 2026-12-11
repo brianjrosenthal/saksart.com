@@ -1,0 +1,14 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.8.1.3) Gecko/20070309 Firefox/2.0.0.3
+author=
+csum=
+ctime=1180166658
+host=216.145.49.15
+name=Resources.Middlebar
+rev=1
+targets=
+text=%3cimg src="/images/backgrounds/bar_collegeaccessresources.gif" width="763" height="111">
+time=1180166658
+author:1180166658=
+diff:1180166658:1180166658:=1d0%0a%3c %3cimg src="/images/backgrounds/bar_collegeaccessresources.gif" width="763" height="111">%0a\ No newline at end of file%0a
+host:1180166658=216.145.49.15

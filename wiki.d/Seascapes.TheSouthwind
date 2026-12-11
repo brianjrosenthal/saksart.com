@@ -1,0 +1,20 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182859342
+host=70.240.68.29
+name=Seascapes.TheSouthwind
+rev=3
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:The_Southwind_260px.png \\%0aThe Southwind\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:The_Southwind_full.jpg | Larger Image]]%0a%3c/div>%0a! The Southwind%0aThe Southwind is a picture of a docked shrimp boat called the Southwind. In the background is the feel of the wind and the ocean.%0a%0a%0a(:include Seascapes/Sidebar :)%0a%0a
+time=1182859540
+author:1182859540=
+diff:1182859540:1182859497:=2c2%0a%3c Attach:The_Southwind_260px.png \\%0a---%0a> Attach:The Southwind_260px.png \\%0a
+host:1182859540=70.240.68.29
+author:1182859497=
+diff:1182859497:1182859342:=1,13c1,2%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:The Southwind_260px.png \\%0a%3c The Southwind\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:The_Southwind_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! The Southwind%0a%3c The Southwind is a picture of a docked shrimp boat called the Southwind. In the background is the feel of the wind and the ocean.%0a%3c %0a%3c %0a%3c (:include Seascapes/Sidebar :)%0a%3c %0a---%0a> %0a> The Southwind is a picture of a docked shrimp boat called the Southwind. In the background is the feel of the wind and the ocean.%0a\ No newline at end of file%0a
+host:1182859497=70.240.68.29
+author:1182859342=
+diff:1182859342:1182859342:=1,2d0%0a%3c %0a%3c The Southwind is a picture of a docked shrimp boat called the Southwind. In the background is the feel of the wind and the ocean. %0a\ No newline at end of file%0a
+host:1182859342=70.240.68.29

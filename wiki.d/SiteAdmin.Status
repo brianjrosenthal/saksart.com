@@ -1,0 +1,12 @@
+version=pmwiki-2.2.130 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/84.0.4147.135 Safari/537.36
+author=simon
+charset=ISO-8859-1
+csum=Add summary, see how long a summary lasts?!
+host=71.183.241.32
+name=SiteAdmin.Status
+rev=25
+targets=
+text=(:Summary: PmWiki version {$Version} (VersionNum={$VersionNum}):)%0a(:comment Any local edits to this page may be lost!:)%0a%0aThis site is running {$Version} (VersionNum={$VersionNum}).%0a
+time=1599150891
+updatedto=2002130

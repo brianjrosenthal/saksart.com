@@ -1,0 +1,17 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182788811
+host=70.240.68.29
+name=Portraits.SelfPortrait
+rev=2
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Self_Portrait_260px.png \\%0aSelf Portrait\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:Self_Portrait_full.jpg | Larger Image]]%0a%3c/div>%0a! Self Portrait%0a%0a(:include Portraits/Sidebar :)
+time=1182825620
+author:1182825620=
+diff:1182825620:1182788811:=9c9,10%0a%3c %0a---%0a> Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a> %0a
+host:1182825620=70.240.68.29
+author:1182788811=
+diff:1182788811:1182788811:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Self_Portrait_260px.png \\%0a%3c Self Portrait\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Self_Portrait_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Self Portrait%0a%3c Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a%3c %0a%3c (:include Portraits/Sidebar :)%0a\ No newline at end of file%0a
+host:1182788811=65.66.222.243

@@ -1,0 +1,66 @@
+version=pmwiki-2.2.130 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+author=
+charset=UTF-8
+csum=
+ctime=1182308942
+host=72.89.117.3
+name=Bicentennial.AsTheRailMeetsTheSea
+rev=18
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:As_The_Rail_Meets_The_Sea_260px.png \\%0aAs the Rail Meets the Sea\\%0a&copy; Judith-Ann Saks -1975 All Rights Reserved \\%0aoil on canvas\\%0a[[Attach:As_The_Rail_Meets_The_Sea_full.jpg | Larger Image]]%0a%3c/div>%0a%0a%3c/div>%0a! As the Rail Meets the Sea%0aThis is the scene at Allen's Landing around the year 1870 as our nation approached its Centennial. The St. Clair is typical of the large stern-paddle steamers which traveled rivers like the Mississippi and along the coast carrying passengers and cargo. There are passengers who have disembarked, one of whom is leaving in a carriage. Cotton, then king of crops, is being loaded after being brought from inland on mule-drawn wagons which stand near-by. The barrels contain resin or molasses.%0a%0aNow, Allen's Landing has been cleared of trees and brush except that near the water's edge.%0a%0aThe brightly-colored locomotive on the trestle over White Oak Bayou at its junction with Buffalo Bayou is the "General Sherman", the first engine used in Texas. Through Joe Bart of the Southern Pacific Railroad, the artist found George F. Wessels, a retired railroad executive, who was given a scale model of the General Sherman on his retirement. Locomotives and other equipment of that era were all brightly colored. Back of the coal tender is a Wells Fargo box car, authentic for the times, as is the clothing in the painting which was researched from newspaper ads of the period and other sources.%0a%0aAs the rail connected with the waterway, Houston rapidly became a busy city. Ziegler's warehouse, one of the first warehouses to store goods for import or export, is painted with a United States and a Texas flag that is symbolic that Texas is now part of the United States.%0a%0aThus, in less than forty years after the Laura struggled up the overgrown Buffalo Bayou to a tent village on the prairie, Houston had become a thriving shipping and trading center. At the height of rail activity, there were seventeen rail lines meeting the sea serving Houston and its port.%0a%0a%0a(:include Bicentennial/Sidebar :)
+time=1779486325
+author:1779486325=
+diff:1779486325:1459167953:=6a7,35%0a> %0a> (:table width="260":)%0a> (:cellnr:)10" x 13" Gicl&eacute;e%0a> (:cell:)$89%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="As the Rail Meets the Sea, 10'' x 12'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8001_10_12">\%0a> %3cinput type="hidden" name="amount" value="89">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cell:)%0a> (:cellnr:)12" x 16" Gicl&eacute;e%0a> (:cell:)$175%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="As rthe Rail Meets the Sea, 12'' x 16'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8001_12_16">\%0a> %3cinput type="hidden" name="amount" value="175">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)15" x 20" Gicl&eacute;e%0a> (:cell:)$299%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value=", 15'' x 20'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8001_15_20">\%0a> %3cinput type="hidden" name="amount" value="299">\%0a> (:include Site.PaypalFormEnd:)%0a> (:tableend:)%0a> [[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a
+host:1779486325=72.89.117.3
+author:1459167953=
+diff:1459167953:1459167367:=6,7c6%0a%3c [[Attach:As_The_Rail_Meets_The_Sea_full.jpg | Larger Image]]%0a%3c %0a---%0a> [[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a35d33%0a%3c [[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a37c35%0a%3c %0a---%0a> [[Attach:As_The_Rail_Meets_The_Sea_full.jpg | Larger Image]]%0a
+host:1459167953=94.174.160.84
+author:1459167367=
+diff:1459167367:1459167347:=6a7%0a> %3c/div>%0a
+host:1459167367=94.174.160.84
+author:1459167347=
+diff:1459167347:1306000349:=6,7c6,7%0a%3c [[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a%3c %3c/div>%0a---%0a> /div>[[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a> %0a
+host:1459167347=94.174.160.84
+author:1306000349=
+diff:1306000349:1305999695:=
+host:1306000349=70.240.77.170
+author:1305999695=
+diff:1305999695:1305999612:=13c13%0a%3c %3cinput type="hidden" name="item_name" value="As the Rail Meets the Sea, 10'' x 12'' Gicl&eacute;e">\%0a---%0a> %3cinput type="hidden" name="item_name" value="The Laura, 10'' x 12'' Gicl&eacute;e">\%0a22c22%0a%3c %3cinput type="hidden" name="item_name" value="As rthe Rail Meets the Sea, 12'' x 16'' Gicl&eacute;e">\%0a---%0a> %3cinput type="hidden" name="item_name" value="The Laura, 12'' x 16'' Gicl&eacute;e">\%0a
+host:1305999695=70.240.77.170
+author:1305999612=
+diff:1305999612:1298491376:=6,35d5%0a%3c /div>[[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a%3c %0a%3c (:table width="260":)%0a%3c (:cellnr:)10" x 13" Gicl&eacute;e%0a%3c (:cell:)$89%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="The Laura, 10'' x 12'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8001_10_12">\%0a%3c %3cinput type="hidden" name="amount" value="89">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cell:)%0a%3c (:cellnr:)12" x 16" Gicl&eacute;e%0a%3c (:cell:)$175%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="The Laura, 12'' x 16'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8001_12_16">\%0a%3c %3cinput type="hidden" name="amount" value="175">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)15" x 20" Gicl&eacute;e%0a%3c (:cell:)$299%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value=", 15'' x 20'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8001_15_20">\%0a%3c %3cinput type="hidden" name="amount" value="299">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:tableend:)%0a%3c %3c/div>%0a
+host:1305999612=70.240.77.170
+author:1298491376=
+diff:1298491376:1298483424:=4c4%0a%3c &copy; Judith-Ann Saks -1975 All Rights Reserved \\%0a---%0a> &copy; Judith-Ann Saks '-1975 All Rights Reserved \\%0a
+host:1298491376=70.240.72.185
+author:1298483424=
+diff:1298483424:1298483238:=17,19c17,19%0a%3c Thus, in less than forty years after the Laura struggled up the overgrown Buffalo Bayou to a tent village on the prairie, Houston had become a thriving shipping and trading center. At the height of rail activity, there were seventeen rail lines meeting the sea serving Houston and its port.%0a%3c %0a%3c %0a---%0a> Thus, in less than forty years after the Laura struggled up the overgrown Buffalo Bayou to a tent village on the prairie, Houston had become a thriving shipping and trading center. At the height of rail activity, there were seventeen rail lines serving Houston and its port.%0a> %0a> %0a
+host:1298483424=70.240.72.185
+author:1298483238=
+diff:1298483238:1298483205:=4c4%0a%3c &copy; Judith-Ann Saks '-1975 All Rights Reserved \\%0a---%0a> &copy; Judith-Ann Saks '-1975 All Rights Reserved \-'\%0a
+host:1298483238=70.240.72.185
+author:1298483205=
+diff:1298483205:1298483141:=4c4%0a%3c &copy; Judith-Ann Saks '-1975 All Rights Reserved \-'\%0a---%0a> &copy; Judith-Ann Saks '-1975 All Rights Reserved\-'\%0a
+host:1298483205=70.240.72.185
+author:1298483141=
+diff:1298483141:1182358497:=4c4%0a%3c &copy; Judith-Ann Saks '-1975 All Rights Reserved\-'\%0a---%0a> &copy; Judith-Ann Saks\\%0a
+host:1298483141=70.240.72.185
+author:1182358497=
+diff:1182358497:1182310236:=20c20%0a%3c (:include Bicentennial/Sidebar :)%0a\ No newline at end of file%0a---%0a> (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182358497=68.88.224.156
+author:1182310236=
+diff:1182310236:1182310162:=20c20,22%0a%3c (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a---%0a> %0a> %0a> (:include Abstractl/Sidebar :)%0a\ No newline at end of file%0a
+host:1182310236=65.67.159.144
+author:1182310162=
+diff:1182310162:1182310123:=22c22%0a%3c (:include Abstractl/Sidebar :)%0a\ No newline at end of file%0a---%0a> (:include Bicentennial/Sidebar :)%0a\ No newline at end of file%0a
+host:1182310162=65.67.159.144
+author:1182310123=
+diff:1182310123:1182309159:=22c22%0a%3c (:include Bicentennial/Sidebar :)%0a\ No newline at end of file%0a---%0a> (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182310123=65.67.159.144
+author:1182309159=
+diff:1182309159:1182308942:=2,3c2,3%0a%3c Attach:As_The_Rail_Meets_The_Sea_260px.png \\%0a%3c As the Rail Meets the Sea\\%0a---%0a> Attach:the_Laura_260px.png \\%0a> The Laura\\%0a6c6%0a%3c [[Attach:As_The_Rail_Meets_The_Sea_full.jpg | Larger Image]]%0a---%0a> [[Attach:The_Laura_full.jpg | Larger Image]]%0a8,21c8,13%0a%3c ! As the Rail Meets the Sea%0a%3c This is the scene at Allen's Landing around the year 1870 as our nation approached its Centennial. The St. Clair is typical of the large stern-paddle steamers which traveled rivers like the Mississippi and along the coast carrying passengers and cargo. There are passengers who have disembarked, one of whom is leaving in a carriage. Cotton, then king of crops, is being loaded after being brought from inland on mule-drawn wagons which stand near-by. The barrels contain resin or molasses.%0a%3c %0a%3c Now, Allen's Landing has been cleared of trees and brush except that near the water's edge.%0a%3c %0a%3c The brightly-colored locomotive on the trestle over White Oak Bayou at its junction with Buffalo Bayou is the "General Sherman", the first engine used in Texas. Through Joe Bart of the Southern Pacific Railroad, the artist found George F. Wessels, a retired railroad executive, who was given a scale model of the General Sherman on his retirement. Locomotives and other equipment of that era were all brightly colored. Back of the coal tender is a Wells Fargo box car, authentic for the times, as is the clothing in the painting which was researched from newspaper ads of the period and other sources.%0a%3c %0a%3c As the rail connected with the waterway, Houston rapidly became a busy city. Ziegler's warehouse, one of the first warehouses to store goods for import or export, is painted with a United States and a Texas flag that is symbolic that Texas is now part of the United States.%0a%3c %0a%3c Thus, in less than forty years after the Laura struggled up the overgrown Buffalo Bayou to a tent village on the prairie, Houston had become a thriving shipping and trading center. At the height of rail activity, there were seventeen rail lines serving Houston and its port.%0a%3c %0a%3c %0a%3c %0a%3c %0a---%0a> ! The Laura%0a> %0a> This painting portrays the birth of Houston's water transportation system in January,1837.%0a> %0a> %0a> %0a
+host:1182309159=65.67.159.144
+author:1182308942=
+diff:1182308942:1182308942:=1,14d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:the_Laura_260px.png \\%0a%3c The Laura\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:The_Laura_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! The Laura%0a%3c %0a%3c This painting portrays the birth of Houston's water transportation system in January,1837.%0a%3c %0a%3c %0a%3c %0a%3c (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182308942=65.67.159.144

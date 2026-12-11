@@ -1,0 +1,13 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+host=65.64.247.229
+name=Main.WikiSandbox
+rev=4
+targets=
+text=Hi, my name is Brian
+time=1182017282
+author:1182017282=
+diff:1182017282:1093548433:=1c1,2%0a%3c Hi, my name is Brian%0a\ No newline at end of file%0a---%0a> Feel free to use this page to experiment with the [[PmWiki/Text Formatting Rules]].  Just click the "Edit Page" link at the bottom of the page.%0a> ----%0a
+host:1182017282=65.64.247.229

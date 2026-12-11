@@ -1,0 +1,11 @@
+IndexIgnore *
+# Use mod_rewrite to enable "Clean URLs" for a PmWiki installation.
+RewriteEngine On
+# Define the rewrite base.
+RewriteBase /
+
+RewriteRule ^index.php$           /pmwiki.php  [L]
+# Send requests without parameters to pmwiki.php.
+RewriteRule ^$           pmwiki.php  [L]
+RewriteRule ^index\.php$ pmwiki.php  [L]
+RewriteRule ^([^/a-z].*) pmwiki.php?n=$1  [QSA,L]

@@ -1,0 +1,14 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182759175
+host=70.240.71.147
+name=Nature.CountryLandscape
+rev=1
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Country_Landscape_260px.png \\%0aCountry Landscape\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:Country_Landscape_full.jpg | Larger Image]]%0a%3c/div>%0a! Country Landscape%0a.%0a%0a(:include Abstract/Sidebar :)
+time=1182759175
+author:1182759175=
+diff:1182759175:1182759175:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Country_Landscape_260px.png \\%0a%3c Country Landscape\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Country_Landscape_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Country Landscape%0a%3c .%0a%3c %0a%3c (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182759175=70.240.71.147

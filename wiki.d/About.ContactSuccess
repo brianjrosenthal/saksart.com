@@ -1,0 +1,20 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1183564724
+host=216.145.49.15
+name=About.ContactSuccess
+rev=3
+targets=
+text=! Saks Art Contact Us Submission Confirmation%0a%0aThank you for contacting us.  Please email us at "jhir AT swbell.net" if you do not receive a reply in 48 hours.%0a%0a|| cellspacing=0 width="" align="center"%0a||         Last Name:||{$?last_name}        ||%0a||        First Name:||{$?first_name}       ||%0a||      Phone Number:||{$?phone}            ||%0a||     Email Address:||{$?email_address}    ||%0a%0aComments:%0a{$?comments}
+time=1183564808
+author:1183564808=
+diff:1183564808:1183564776:=3,4c3,4%0a%3c Thank you for contacting us.  Please email us at "jhir AT swbell.net" if you do not receive a reply in 48 hours.%0a%3c %0a---%0a> Thank you for contacting us.  Please contact us again if you do not receive a reply in 48 hours.%0a> %0a
+host:1183564808=216.145.49.15
+author:1183564776=
+diff:1183564776:1183564724:=1,4c1,4%0a%3c ! Saks Art Contact Us Submission Confirmation%0a%3c %0a%3c Thank you for contacting us.  Please contact us again if you do not receive a reply in 48 hours.%0a%3c %0a---%0a> !Request Promotional Materials Confirmation%0a> %0a> Thank you for contacting us.  Please [[http://www.sarcomacancer.org/about/contact|call us]] if you do not receive a reply in 48 hours.%0a> %0a
+host:1183564776=216.145.49.15
+author:1183564724=
+diff:1183564724:1183564724:=1,12d0%0a%3c !Request Promotional Materials Confirmation%0a%3c %0a%3c Thank you for contacting us.  Please [[http://www.sarcomacancer.org/about/contact|call us]] if you do not receive a reply in 48 hours.%0a%3c %0a%3c || cellspacing=0 width="" align="center"%0a%3c ||         Last Name:||{$?last_name}        ||%0a%3c ||        First Name:||{$?first_name}       ||%0a%3c ||      Phone Number:||{$?phone}            ||%0a%3c ||     Email Address:||{$?email_address}    ||%0a%3c %0a%3c Comments:%0a%3c {$?comments}%0a\ No newline at end of file%0a
+host:1183564724=216.145.49.15

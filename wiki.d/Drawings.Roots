@@ -1,0 +1,38 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182475509
+host=66.142.130.88
+name=Drawings.Roots
+rev=9
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Roots_260px.png \\%0aRoots of Our Heritage\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:Rootsl.jpg | Larger Image]]%0a%3c/div>%0a! Roots of Our Heritage%0aThis drawing, Roots, Family Traditions: Roots of Our Heritage,the American Experience, shows a strong tree with many generations or descendants flowering in its branches. In its trunk are a mother and child. In its roots are our ancestors. If one looks, one can find a Viking, Christopher Colombus, Presidents, Pilgrims, colonial figures, frontiersman, cowboy, an Indian, and others representative of our Nation's collective history. My interest in family genealogy and my roots inspired me to think about all our family histories and traditions and how each generation builds on those who came before. Roots depicts America itself growing from the foundation of its discoverers and colonial founders.%0a%0aThis drawing won a First Prize for the State of Texas in the American Heritage Contest sponsored by NSDAR, 2002.%0a%0a%0a%0a(:include Drawings/Sidebar :)
+time=1182637193
+author:1182637193=
+diff:1182637193:1182476258:=15c15%0a%3c (:include Drawings/Sidebar :)%0a\ No newline at end of file%0a---%0a> (:include Heritage/Sidebar :)%0a\ No newline at end of file%0a
+host:1182637193=66.142.130.88
+author:1182476258=
+diff:1182476258:1182476196:=1,15d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Roots_260px.png \\%0a%3c Roots of Our Heritage\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Rootsl.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Roots of Our Heritage%0a%3c This drawing, Roots, Family Traditions: Roots of Our Heritage,the American Experience, shows a strong tree with many generations or descendants flowering in its branches. In its trunk are a mother and child. In its roots are our ancestors. If one looks, one can find a Viking, Christopher Colombus, Presidents, Pilgrims, colonial figures, frontiersman, cowboy, an Indian, and others representative of our Nation's collective history. My interest in family genealogy and my roots inspired me to think about all our family histories and traditions and how each generation builds on those who came before. Roots depicts America itself growing from the foundation of its discoverers and colonial founders.%0a%3c %0a%3c This drawing won a First Prize for the State of Texas in the American Heritage Contest sponsored by NSDAR, 2002.%0a%3c %0a%3c %0a%3c %0a%3c (:include Heritage/Sidebar :)%0a\ No newline at end of file%0a
+host:1182476258=68.88.224.156
+author:1182476196=
+diff:1182476196:1182476156:=0a1,11%0a> %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a> Attach:Roots_260px.png \\%0a> Roots\\%0a> &copy; Judith-Ann Saks\\%0a> oil on canvas\\%0a> [[Attach:Roots_full.jpg | Larger Image]]%0a> %3c/div>%0a> !Roots%0a> Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a> %0a> (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182476196=68.88.224.156
+author:1182476156=
+diff:1182476156:1182476022:=7,11c7,13%0a%3c %3c/div>%0a%3c !Roots%0a%3c Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a%3c %0a%3c (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a---%0a> %0a> ! Roots of Our Heritage%0a> This drawing, Roots, Family Traditions: Roots of Our Heritage,the American Experience, shows a strong tree with many generations or descendants flowering in its branches. In its trunk are a mother and child. In its roots are our ancestors. If one looks, one can find a Viking, Christopher Colombus, Presidents, Pilgrims, colonial figures, frontiersman, cowboy, an Indian, and others representative of our Nation's collective history. My interest in family genealogy and my roots inspired me to think about all our family histories and traditions and how each generation builds on those who came before. Roots depicts America itself growing from the foundation of its discoverers and colonial founders.%0a> %0a> This drawing won a First Prize for the State of Texas in the American Heritage Contest sponsored by NSDAR, 2002.%0a> %0a> (:include Drawings/Sidebar :)div style="float:right; text-align: center; margin-left: 10px">\%0a
+host:1182476156=68.88.224.156
+author:1182476022=
+diff:1182476022:1182475902:=1,7c1%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Roots_260px.png \\%0a%3c Roots\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Roots_full.jpg | Larger Image]]%0a%3c %0a---%0a> %0a
+host:1182476022=68.88.224.156
+author:1182475902=
+diff:1182475902:1182475870:=1c1,7%0a%3c %0a---%0a> %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a> Attach:Roots_260px.png \\%0a> Roots of Our Heritage\\%0a> &copy; Judith-Ann Saks\\%0a> oil on canvas\\%0a> [[Attach:Rootsl.jpg | Larger Image]]%0a> %3c/div>%0a
+host:1182475902=68.88.224.156
+author:1182475870=
+diff:1182475870:1182475703:=3c3%0a%3c Roots of Our Heritage\\%0a---%0a> Roots\\%0a6c6%0a%3c [[Attach:Rootsl.jpg | Larger Image]]%0a---%0a> [[Attach:Roots_full.jpg | Larger Image]]%0a13c13%0a%3c (:include Drawings/Sidebar :)div style="float:right; text-align: center; margin-left: 10px">\%0a---%0a> (:include Abstract/Sidebar :)div style="float:right; text-align: center; margin-left: 10px">\%0a
+host:1182475870=68.88.224.156
+author:1182475703=
+diff:1182475703:1182475509:=1c1%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a---%0a> div style="float:right; text-align: center; margin-left: 10px">\%0a3c3%0a%3c Roots\\%0a---%0a> Roots of Our Heritage\\%0a6c6%0a%3c [[Attach:Roots_full.jpg | Larger Image]]%0a---%0a> [[Attach:Rootsl.jpg | Larger Image]]%0a13c13%0a%3c (:include Abstract/Sidebar :)div style="float:right; text-align: center; margin-left: 10px">\%0a---%0a> %0a
+host:1182475703=68.88.224.156
+author:1182475509=
+diff:1182475509:1182475509:=1,13d0%0a%3c div style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Roots_260px.png \\%0a%3c Roots of Our Heritage\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Rootsl.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Roots of Our Heritage%0a%3c This drawing, Roots, Family Traditions: Roots of Our Heritage,the American Experience, shows a strong tree with many generations or descendants flowering in its branches. In its trunk are a mother and child. In its roots are our ancestors. If one looks, one can find a Viking, Christopher Colombus, Presidents, Pilgrims, colonial figures, frontiersman, cowboy, an Indian, and others representative of our Nation's collective history. My interest in family genealogy and my roots inspired me to think about all our family histories and traditions and how each generation builds on those who came before. Roots depicts America itself growing from the foundation of its discoverers and colonial founders.%0a%3c %0a%3c This drawing won a First Prize for the State of Texas in the American Heritage Contest sponsored by NSDAR, 2002.%0a%3c %0a%3c %0a
+host:1182475509=68.88.224.156

@@ -1,0 +1,14 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.0; .NET CLR 1.1.4322)
+author=
+csum=
+ctime=1182025593
+host=65.64.247.229
+name=Abstract.TheBridge
+rev=1
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:The_Bridge_260px.png \\%0aThe Bridge\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:The_Bridge_full.jpg | Larger Image]]%0a%3c/div>%0a! The Bridge%0aThe Bridge is an abstract rendition of a bridge glistening in the rays of the sun.%0a(:include Abstract/Sidebar :)
+time=1182025593
+author:1182025593=
+diff:1182025593:1182025593:=1,10d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:The_Bridge_260px.png \\%0a%3c The Bridge\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:The_Bridge_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! The Bridge%0a%3c The Bridge is an abstract rendition of a bridge glistening in the rays of the sun.%0a%3c (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182025593=65.64.247.229

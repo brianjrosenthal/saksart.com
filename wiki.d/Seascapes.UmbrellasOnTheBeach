@@ -1,0 +1,75 @@
+version=pmwiki-2.2.130 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+author=
+charset=UTF-8
+csum=
+ctime=1182873770
+host=72.89.117.3
+name=Seascapes.UmbrellasOnTheBeach
+rev=21
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Umbrellas_on_the_Beach_260px.png \\%0aUmbrellas on the Beach\\%0a&copy; Judith-Ann Saks\\%0aAcrylics\\%0a[[Attach:umbrellas_on_the_beach_full.jpg | Larger Image]]%0a%0a%3c/div>%0a! Umbrellas on the Beach%0aUnbrellas on the Beach portrays the rhythmic ebb and flow of a quiet beach at dusk. The people seem to feel private, but not alone. And, the moment is captured at dusk, representing how short fleeting moments like this might last, if they were not captured on canvas. The scene seems to represent tranquility in its most ideal form. The umbrellas provide protective shade, but do not constrain the space of those on the beach.%0a%0a(:include Seascapes/Sidebar :)
+time=1779486649
+author:1779486649=
+diff:1779486649:1459169136:=7a8,34%0a> (:table width="260":)%0a> (:cellnr:)10" x 12" Gicl&eacute;e%0a> (:cell:)$85%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name"Umbrellas_on_the_Beach, 10'' x 12'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8005_10_12">\%0a> %3cinput type="hidden" name="amount" value="85">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)12" x 16"Gicl&eacute;e%0a> (:cell:)$250%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Umbrellas_on_the_Beach, 12'' x 16''Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8005_12_16">\%0a> %3cinput type="hidden" name="amount" value="250">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)15" x 20"Gicl&eacute;e%0a> (:cell:)$300%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Umbrellas_on_the_Beach, 15' x 20''Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8005_15_20">\%0a> %3cinput type="hidden" name="amount" value="300">\%0a> (:include Site.PaypalFormEnd:)%0a> (:tableend:)%0a> [[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a
+host:1779486649=72.89.117.3
+author:1459169136=
+diff:1459169136:1275591073:=7a8,9%0a> [[What is a Giclee?]]%0a> %0a34d35%0a%3c [[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a
+host:1459169136=94.174.160.84
+author:1275591073=
+diff:1275591073:1275539998:=17c17%0a%3c %3cinput type="hidden" name="amount" value="85">\%0a---%0a> %3cinput type="hidden" name="amount" value="$150">\%0a25c25%0a%3c %3cinput type="hidden" name="amount" value="250">\%0a---%0a> %3cinput type="hidden" name="amount" value="95.99">\%0a33c33%0a%3c %3cinput type="hidden" name="amount" value="300">\%0a---%0a> %3cinput type="hidden" name="amount" value="129.99">\%0a
+host:1275591073=66.220.144.27
+author:1275539998=
+diff:1275539998:1275539977:=
+host:1275539998=70.240.64.29
+author:1275539977=
+diff:1275539977:1274198438:=28c28%0a%3c (:cell:)$300%0a---%0a> (:cell:)$129.99%0a
+host:1275539977=70.240.64.29
+author:1274198438=
+diff:1274198438:1185899856:=12c12%0a%3c (:cell:)$85%0a---%0a> (:cell:)$65.99%0a17c17%0a%3c %3cinput type="hidden" name="amount" value="$150">\%0a---%0a> %3cinput type="hidden" name="amount" value="65.99">\%0a20c20%0a%3c (:cell:)$250%0a---%0a> (:cell:)$95.99%0a
+host:1274198438=70.240.72.213
+author:1185899856=
+diff:1185899856:1185899782:=21d20%0a%3c (:cell:)%0a29d27%0a%3c (:cell:)%0a
+host:1185899856=67.64.187.26
+author:1185899782=
+diff:1185899782:1185899706:=20a21%0a> (:cell:)%0a
+host:1185899782=67.64.187.26
+author:1185899706=
+diff:1185899706:1185899653:=19c19%0a%3c (:cellnr:)12" x 16"Gicl&eacute;e%0a---%0a> (:cellnr:)12" x 16" Gicl&eacute;e%0a27c27%0a%3c (:cellnr:)15" x 20"Gicl&eacute;e%0a---%0a> (:cellnr:)15" x 20" Gicl&eacute;e%0a
+host:1185899706=67.64.187.26
+author:1185899653=
+diff:1185899653:1185899367:=15c15%0a%3c %3cinput type="hidden" name="item_name"Umbrellas_on_the_Beach, 10'' x 12'' Gicl&eacute;e">\%0a---%0a> %3cinput type="hidden" name="item_name"Spirit of Unity and Purpose, 10'' x 12'' Gicl&eacute;e">\%0a23c23%0a%3c %3cinput type="hidden" name="item_name" value="Umbrellas_on_the_Beach, 12'' x 16''Gicl&eacute;e">\%0a---%0a> %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 12'' x 16''Gicl&eacute;e">\%0a27,28d26%0a%3c (:cellnr:)15" x 20" Gicl&eacute;e%0a%3c (:cell:)$129.99%0a30c28%0a%3c %3cinput type="hidden" name="item_name" value="Umbrellas_on_the_Beach, 15' x 20''Gicl&eacute;e">\%0a---%0a> %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 15' x 20''Gicl&eacute;e">\%0a
+host:1185899653=67.64.187.26
+author:1185899367=
+diff:1185899367:1185897523:=30c30%0a%3c %3cinput type="hidden" name="amount" value="129.99">\%0a---%0a> %3cinput type="hidden" name="amount" value="159.99">\%0a
+host:1185899367=67.64.187.26
+author:1185897523=
+diff:1185897523:1185897470:=26a27%0a> (:cell:)$65.99%0a
+host:1185897523=67.64.187.26
+author:1185897470=
+diff:1185897470:1185897390:=27d26%0a%3c (:cell:)$65.99%0a
+host:1185897470=67.64.187.26
+author:1185897390=
+diff:1185897390:1185897312:=21d20%0a%3c (:cell:)%0a23c22%0a%3c %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 12'' x 16''Gicl&eacute;e">\%0a---%0a> %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 12'' x 16'' Gicl&eacute;e">\%0a28c27%0a%3c %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 15' x 20''Gicl&eacute;e">\%0a---%0a> %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 15' x 20'' Gicl&eacute;e">\%0a
+host:1185897390=67.64.187.26
+author:1185897312=
+diff:1185897312:1185897284:=25a26%0a> (:cell:)%0a
+host:1185897312=67.64.187.26
+author:1185897284=
+diff:1185897284:1185897244:=20a21%0a> (:cell:)%0a
+host:1185897284=67.64.187.26
+author:1185897244=
+diff:1185897244:1185897147:=27d26%0a%3c (:cell:)%0a
+host:1185897244=67.64.187.26
+author:1185897147=
+diff:1185897147:1183928676:=8,9d7%0a%3c [[What is a Gicl&eacute;e?]]%0a%3c %0a11c9%0a%3c (:cellnr:)10" x 12" Gicl&eacute;e%0a---%0a> (:cellnr:)12" x 16" Gicl&eacute;e%0a15,16c13,14%0a%3c %3cinput type="hidden" name="item_name"Spirit of Unity and Purpose, 10'' x 12'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8005_10_12">\%0a---%0a> %3cinput type="hidden" name="item_name"Spirit of Unity and Purpose, 12'' x 16'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8005_12_16">\%0a19,20c17,18%0a%3c (:cellnr:)12" x 16" Gicl&eacute;e%0a%3c (:cell:)$95.99%0a---%0a> (:cellnr:)15" x 20" Gicl&eacute;e%0a> (:cell:)$159.99%0a23,25c21,23%0a%3c %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 12'' x 16'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8005_12_16">\%0a%3c %3cinput type="hidden" name="amount" value="95.99">\%0a---%0a> %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 15'' x 20'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8005_15_20">\%0a> %3cinput type="hidden" name="amount" value="129.99">\%0a27,31d24%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 15' x 20'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8005_15_20">\%0a%3c %3cinput type="hidden" name="amount" value="159.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a
+host:1185897147=67.64.187.26
+author:1183928676=
+diff:1183928676:1182874591:=5c5%0a%3c Acrylics\\%0a---%0a> oil on canvas\\%0a7,25d6%0a%3c %0a%3c (:table width="260":)%0a%3c (:cellnr:)12" x 16" Gicl&eacute;e%0a%3c (:cell:)$65.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name"Spirit of Unity and Purpose, 12'' x 16'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8005_12_16">\%0a%3c %3cinput type="hidden" name="amount" value="65.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)15" x 20" Gicl&eacute;e%0a%3c (:cell:)$159.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Spirit of Unity and Purpose, 15'' x 20'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8005_15_20">\%0a%3c %3cinput type="hidden" name="amount" value="129.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:tableend:)%0a
+host:1183928676=70.240.91.183
+author:1182874591=
+diff:1182874591:1182873770:=8,11c8,11%0a%3c ! Umbrellas on the Beach%0a%3c Unbrellas on the Beach portrays the rhythmic ebb and flow of a quiet beach at dusk. The people seem to feel private, but not alone. And, the moment is captured at dusk, representing how short fleeting moments like this might last, if they were not captured on canvas. The scene seems to represent tranquility in its most ideal form. The umbrellas provide protective shade, but do not constrain the space of those on the beach.%0a%3c %0a%3c (:include Seascapes/Sidebar :)%0a\ No newline at end of file%0a---%0a> ! Mother and Child%0a> Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a> %0a> (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182874591=65.65.183.203
+author:1182873770=
+diff:1182873770:1182873770:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Umbrellas_on_the_Beach_260px.png \\%0a%3c Umbrellas on the Beach\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:umbrellas_on_the_beach_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Mother and Child%0a%3c Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a%3c %0a%3c (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182873770=65.65.183.203

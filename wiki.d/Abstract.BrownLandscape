@@ -1,0 +1,17 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1180291987
+host=128.12.166.240
+name=Abstract.BrownLandscape
+rev=2
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:brown_landscape_260px.png \\%0aBrown Landscape\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:brown_landscape_full.jpg | Larger Image]]%0a%3c/div>%0a! Brown Landscape%0aLandscape in Brown shows a dark forest in browns where the eye tunnels through the dark cubistic trees along a creek into the bright sunlight.%0a%0a(:include Abstract/Sidebar :)
+time=1182014092
+author:1182014092=
+diff:1182014092:1180291987:=1,11c1%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:brown_landscape_260px.png \\%0a%3c Brown Landscape\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:brown_landscape_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Brown Landscape%0a%3c Landscape in Brown shows a dark forest in browns where the eye tunnels through the dark cubistic trees along a creek into the bright sunlight.%0a%3c %0a%3c (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a---%0a> test%0a\ No newline at end of file%0a
+host:1182014092=128.12.166.240
+author:1180291987=
+diff:1180291987:1180291987:=1d0%0a%3c test%0a\ No newline at end of file%0a
+host:1180291987=65.65.25.172

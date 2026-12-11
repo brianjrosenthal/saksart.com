@@ -1,0 +1,75 @@
+version=pmwiki-2.2.130 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+author=
+charset=UTF-8
+csum=
+ctime=1182440320
+host=72.89.117.3
+name=Heritage.ProclaimLiberty
+rev=29
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Proclaim_Liberty_260px.png \\%0aProclaim Liberty\\%0a&copy; Judith-Ann Saks '-2005 All Rights Reserved-'\\%0aAcrylics\\%0a[[Attach:Proclaim_Liberty_full.jpg | Larger Image]]%0a%0a%3c/div>%0a! Proud Heritage of Freedom: Proclaim Liberty %0a%0aThis painting won a First Prize for the State of Texas and a National Third Prize in the American Heritage Contest, sponsored by NSDAR, 2005 %0a%0aEmphasizing out country's Proud Heritage of Freedom, Paul Revere sounds the alarm to his countrymen that the British are coming. Prominent in the painting is the Liberty Bell, which symbolizes the spirit of freedom of the new country. On it, the words 'Proclaim Liberty' stands out. On the left side of the Liberty Bell are ships bringing new settlers who seek freedom to the new land; on the right is the old North Church which still stands in Boston. At the top is part of the flag of Bennington which the artist selected because, of the various flags of this period, the number 76 shows clearly on it, as well as the thirteen stars representing the thirteen colonies. All symbols depict our country's desire for freedom. This heroic past gave birth to a new nation conceived in liberty and freedom. %0a%0a%0a(:include Heritage/Sidebar :)
+time=1779486509
+author:1779486509=
+diff:1779486509:1459168615:=7a8,34%0a> (:table width="260":)%0a> (:cellnr:)10" x 12" Gicl&eacute;e%0a> (:cell:)$89%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Proud Heritage of Freedom: Proclaim Liberty, 10'' x 12'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8003_12_16">\%0a> %3cinput type="hidden" name="amount" value="89.00">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)12" x 16" Gicl&eacute;e%0a> (:cell:)$175%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Proud Heritage of Freedom: Proclaim Liberty, 15'' x 20'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8003_15_20">\%0a> %3cinput type="hidden" name="amount" value="175.00">\%0a> (:include Site.PaypalFormEnd:)%0a> (:cellnr:)15" x 20" Gicl&eacute;e%0a> (:cell:)$299%0a> (:cell:)%0a> (:include Site.PaypalFormStart:)%0a> %3cinput type="hidden" name="item_name" value="Proud Heritage of Freedom: Proclaim Liberty, 15'' x 20'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8003_15_20">\%0a> %3cinput type="hidden" name="amount" value="299.00">\%0a> (:include Site.PaypalFormEnd:)%0a> (:tableend:)%0a> [[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a
+host:1779486509=72.89.117.3
+author:1459168615=
+diff:1459168615:1298491153:=7a8,9%0a> [[What is a Giclee?]]%0a> %0a34d35%0a%3c [[About/GiclEWhatIsAGiclE | What is a Gicl&eacute;e?]]%0a
+host:1459168615=94.174.160.84
+author:1298491153=
+diff:1298491153:1298491135:=4c4%0a%3c &copy; Judith-Ann Saks '-2005 All Rights Reserved-'\\%0a---%0a> &copy; Judith-Ann Saks 2005 All Rights Reserved\\%0a
+host:1298491153=70.240.72.185
+author:1298491135=
+diff:1298491135:1286768677:=4c4%0a%3c &copy; Judith-Ann Saks 2005 All Rights Reserved\\%0a---%0a> &copy; Judith-Ann Saks\\%0a
+host:1298491135=70.240.72.185
+author:1286768677=
+diff:1286768677:1286768652:=12c12%0a%3c (:cell:)$89%0a---%0a> (:cell:)$85%0a
+host:1286768677=70.240.93.186
+author:1286768652=
+diff:1286768652:1286768609:=17c17%0a%3c %3cinput type="hidden" name="amount" value="89.00">\%0a---%0a> %3cinput type="hidden" name="amount" value="85.00">\%0a
+host:1286768652=70.240.93.186
+author:1286768609=
+diff:1286768609:1284234672:=20c20%0a%3c (:cell:)$175%0a---%0a> (:cell:)$150%0a25c25%0a%3c %3cinput type="hidden" name="amount" value="175.00">\%0a---%0a> %3cinput type="hidden" name="amount" value="150.00">\%0a28c28%0a%3c (:cell:)$299%0a---%0a> (:cell:)$250%0a
+host:1286768609=70.240.93.186
+author:1284234672=
+diff:1284234672:1275590943:=33c33%0a%3c %3cinput type="hidden" name="amount" value="299.00">\%0a---%0a> %3cinput type="hidden" name="amount" value="250.00">\%0a
+host:1284234672=69.151.243.49
+author:1275590943=
+diff:1275590943:1274198016:=17c17%0a%3c %3cinput type="hidden" name="amount" value="85.00">\%0a---%0a> %3cinput type="hidden" name="amount" value="65.99">\%0a25c25%0a%3c %3cinput type="hidden" name="amount" value="150.00">\%0a---%0a> %3cinput type="hidden" name="amount" value="129.99">\%0a33c33%0a%3c %3cinput type="hidden" name="amount" value="250.00">\%0a---%0a> %3cinput type="hidden" name="amount" value="159.99">\%0a
+host:1275590943=66.220.144.27
+author:1274198016=
+diff:1274198016:1185845770:=12c12%0a%3c (:cell:)$85%0a---%0a> (:cell:)$65.99%0a20c20%0a%3c (:cell:)$150%0a---%0a> (:cell:)$95.99%0a28c28%0a%3c (:cell:)$250%0a---%0a> (:cell:)$159.99%0a
+host:1274198016=70.240.72.213
+author:1185845770=
+diff:1185845770:1185845725:=27c27%0a%3c (:cellnr:)15" x 20" Gicl&eacute;e%0a---%0a> (:cellnr:)18" x 24" Gicl&eacute;e%0a
+host:1185845770=67.64.187.26
+author:1185845725=
+diff:1185845725:1185845590:=28c28%0a%3c (:cell:)$159.99%0a---%0a> (:cell:)$229.99%0a31,33c31,33%0a%3c %3cinput type="hidden" name="item_name" value="Proud Heritage of Freedom: Proclaim Liberty, 15'' x 20'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_15_20">\%0a%3c %3cinput type="hidden" name="amount" value="159.99">\%0a---%0a> %3cinput type="hidden" name="item_name" value="Proud Heritage of Freedom: Proclaim Liberty, 18'' x 24'' Gicl&eacute;e">\%0a> %3cinput type="hidden" name="item_number" value="8003_18_24">\%0a> %3cinput type="hidden" name="amount" value="299.99">\%0a
+host:1185845725=67.64.187.26
+author:1185845590=
+diff:1185845590:1185845484:=11c11%0a%3c (:cellnr:)10" x 12" Gicl&eacute;e%0a---%0a> (:cellnr:)12" x 16" Gicl&eacute;e%0a15c15%0a%3c %3cinput type="hidden" name="item_name" value="Proud Heritage of Freedom: Proclaim Liberty, 10'' x 12'' Gicl&eacute;e">\%0a---%0a> %3cinput type="hidden" name="item_name" value="Proud Heritage of Freedom: Proclaim Liberty, 12'' x 16'' Gicl&eacute;e">\%0a19,20c19,20%0a%3c (:cellnr:)12" x 16" Gicl&eacute;e%0a%3c (:cell:)$95.99%0a---%0a> (:cellnr:)15" x 20" Gicl&eacute;e%0a> (:cell:)$159.99%0a
+host:1185845590=67.64.187.26
+author:1185845484=
+diff:1185845484:1185845461:=8,9c8,9%0a%3c [[What is a Gicl&eacute;e?]]%0a%3c %0a---%0a> [[What is a Gicl&eacute;e?]]\\%0a> %0a
+host:1185845484=67.64.187.26
+author:1185845461=
+diff:1185845461:1185726967:=7,9d6%0a%3c %0a%3c [[What is a Gicl&eacute;e?]]\\%0a%3c %0a
+host:1185845461=67.64.187.26
+author:1185726967=
+diff:1185726967:1183914436:=
+host:1185726967=67.64.187.26
+author:1183914436=
+diff:1183914436:1183839623:=5c5%0a%3c Acrylics\\%0a---%0a> oil on canvas\\%0a
+host:1183914436=70.240.91.183
+author:1183839623=
+diff:1183839623:1183838904:=9c9%0a%3c (:cell:)$65.99%0a---%0a> (:cell:)$99.99%0a
+host:1183839623=70.240.91.183
+author:1183838904=
+diff:1183838904:1183838877:=
+host:1183838904=70.240.91.183
+author:1183838877=
+diff:1183838877:1183838803:=14c14%0a%3c %3cinput type="hidden" name="amount" value="65.99">\%0a---%0a> %3cinput type="hidden" name="amount" value="99.99">\%0a
+host:1183838877=70.240.91.183
+author:1183838803=
+diff:1183838803:1182878872:=7,32d6%0a%3c (:table width="260":)%0a%3c (:cellnr:)12" x 16" Gicl&eacute;e%0a%3c (:cell:)$99.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Proud Heritage of Freedom: Proclaim Liberty, 12'' x 16'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_12_16">\%0a%3c %3cinput type="hidden" name="amount" value="99.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)15" x 20" Gicl&eacute;e%0a%3c (:cell:)$159.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Proud Heritage of Freedom: Proclaim Liberty, 15'' x 20'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_15_20">\%0a%3c %3cinput type="hidden" name="amount" value="129.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:cellnr:)18" x 24" Gicl&eacute;e%0a%3c (:cell:)$229.99%0a%3c (:cell:)%0a%3c (:include Site.PaypalFormStart:)%0a%3c %3cinput type="hidden" name="item_name" value="Proud Heritage of Freedom: Proclaim Liberty, 18'' x 24'' Gicl&eacute;e">\%0a%3c %3cinput type="hidden" name="item_number" value="8003_18_24">\%0a%3c %3cinput type="hidden" name="amount" value="299.99">\%0a%3c (:include Site.PaypalFormEnd:)%0a%3c (:tableend:)%0a
+host:1183838803=70.240.91.183

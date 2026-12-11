@@ -1,0 +1,35 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.95 Safari/537.36
+author=
+csum=
+ctime=1182698236
+host=99.62.94.4
+name=Portraits.Portraits
+rev=8
+targets=Portraits.JulienDavidSaks,Portraits.Brian,Portraits.Cynthia,Portraits.Portrait,Portraits.SelfPortrait,Portraits.LillyInWhite
+text=! %25center%25 Portraits%0aJudith-Ann Saks loves people and enjoys painting portraits.  Here are some of her portraits.%0a%0a(:table  class="category_pieces":)%0a(:cell:)[[Portraits/Julien David Saks | Attach:Julien_David_Saks_180px.png]]%0a(:cell:)[[[Portraits/Brian | Attach:Brian_180px.png]]%0a(:cell:)[[[Portraits/Cynthia | Attach:brown_Cynthia_180px.png]]%0a(:cellnr:)[[[Portraits/Julien David Saks| Julien David Saks]]\\%0a[[Portraits/Julien David Saks | oil on canvas]]%0a(:cell:)[[[Portraits/Brian | Brian]]%0a(:cell:)[[[Portraits/Cynthia | Cynthia]]%0a%0a(:cellnr:)[[[Portraits/Portrait | Attach:Portrait_180px.png]]%0a(:cell:)[[[Portraits/Self Portrait | Attach:Self_Portrait_180px.png]]%0a(:cell:)[[[Portraits/Lilly In White | Attach:lilly180pxht.png]]%0a(:cellnr:)[[Portraits/Portrait | Portrait]]%0a(:cell:)[[Portraits/Self Portrait | Portrait]]%0a(:cell:)[[Portraits/Lilly In White | Lilly In White]]%0a
+time=1419121412
+author:1419121412=
+diff:1419121412:1419121341:=14c14%0a%3c (:cell:)[[[Portraits/Self Portrait | Attach:Self_Portrait_180px.png]]%0a---%0a> (:cell:)[[[Portraits/Portrait | Attach:Self_Portrait_180px.png]]%0a17c17%0a%3c (:cell:)[[Portraits/Self Portrait | Portrait]]%0a---%0a> (:cell:)[[Portraits/Portrait | Portrait]]%0a
+host:1419121412=99.62.94.4
+author:1419121341=
+diff:1419121341:1275753296:=9c9%0a%3c [[Portraits/Julien David Saks | oil on canvas]]%0a---%0a> [[Abstract/Mother and child | oil on canvas]]%0a15d14%0a%3c (:cell:)[[[Portraits/Lilly In White | Attach:lilly180pxht.png]]%0a18d16%0a%3c (:cell:)[[Portraits/Lilly In White | Lilly In White]]%0a
+host:1419121341=99.62.94.4
+author:1275753296=
+diff:1275753296:1183521181:=14c14%0a%3c (:cell:)[[[Portraits/Portrait | Attach:Self_Portrait_180px.png]]%0a---%0a> (:cell:)[[[Portraits/Self Portrait | Attach:Self_Portrait_180px.png]]%0a16c16%0a%3c (:cell:)[[Portraits/Portrait | Portrait]]%0a---%0a> (:cell:)[[Portraits/Self portrait | Self Portrait]]%0a
+host:1275753296=76.102.13.6
+author:1183521181=
+diff:1183521181:1182699057:=2,3c2,3%0a%3c Judith-Ann Saks loves people and enjoys painting portraits.  Here are some of her portraits.%0a%3c %0a---%0a> Judith-Ann Saks' abstract art is unique in its style - the way it plays with light, color, and shapes. She has developed a style, Abstract Extensionism, that extends natural lines into abstract cubistic patterns.%0a> %0a
+host:1183521181=66.142.130.129
+author:1182699057=
+diff:1182699057:1182698928:=
+host:1182699057=66.142.130.88
+author:1182698928=
+diff:1182698928:1182698887:=
+host:1182698928=66.142.130.88
+author:1182698887=
+diff:1182698887:1182698236:=5,7c5,7%0a%3c (:cell:)[[Portraits/Julien David Saks | Attach:Julien_David_Saks_180px.png]]%0a%3c (:cell:)[[[Portraits/Brian | Attach:Brian_180px.png]]%0a%3c (:cell:)[[[Portraits/Cynthia | Attach:brown_Cynthia_180px.png]]%0a---%0a> (:cell:)[[Portraits/Jlien David Saks | Attach:Julien_David_Saks_180px.png]]%0a> (:cell:)[[[Portraits/Frog | Attach:frog_180px.png]]%0a> (:cell:)[[Abstrac/Brown Landscape | Attach:brown_landscape_180px.png]]%0a10,16c10,18%0a%3c (:cell:)[[[Portraits/Brian | Brian]]%0a%3c (:cell:)[[[Portraits/Cynthia | Cynthia]]%0a%3c %0a%3c (:cellnr:)[[[Portraits/Portrait | Attach:Portrait_180px.png]]%0a%3c (:cell:)[[[Portraits/Self Portrait | Attach:Self_Portrait_180px.png]]%0a%3c (:cellnr:)[[Portraits/Portrait | Portrait]]%0a%3c (:cell:)[[Portraits/Self portrait | Self Portrait]]%0a---%0a> (:cell:)[[Abstract/Frog | Frog]]%0a> (:cell:)[[Abstract/Brown Landscape | Brown Landscape]]%0a> %0a> (:cellnr:)[[Abstract/Canoe on a Lake | Attach:canoe_on_a_lake_180px.png]]%0a> (:cell:)[[Abstract/Red Roof | Attach:red_roof_180px.png]]%0a> (:cell:)[[Abstract/Shades of Sunlight | Attach:shades_of_sunlight_180px.png]]%0a> (:cellnr:)[[Abstract/Canoe on a Lake | Canoe on a Lake]]%0a> (:cell:)[[Abstract/Red Roof | Red Roof]]%0a> (:cell:)[[Abstract/Shades of Sunlight | Shades of Sunlight]]%0a\ No newline at end of file%0a
+host:1182698887=66.142.130.88
+author:1182698236=
+diff:1182698236:1182698236:=1,18d0%0a%3c ! %25center%25 Portraits%0a%3c Judith-Ann Saks' abstract art is unique in its style - the way it plays with light, color, and shapes. She has developed a style, Abstract Extensionism, that extends natural lines into abstract cubistic patterns.%0a%3c %0a%3c (:table  class="category_pieces":)%0a%3c (:cell:)[[Portraits/Jlien David Saks | Attach:Julien_David_Saks_180px.png]]%0a%3c (:cell:)[[[Portraits/Frog | Attach:frog_180px.png]]%0a%3c (:cell:)[[Abstrac/Brown Landscape | Attach:brown_landscape_180px.png]]%0a%3c (:cellnr:)[[[Portraits/Julien David Saks| Julien David Saks]]\\%0a%3c [[Abstract/Mother and child | oil on canvas]]%0a%3c (:cell:)[[Abstract/Frog | Frog]]%0a%3c (:cell:)[[Abstract/Brown Landscape | Brown Landscape]]%0a%3c %0a%3c (:cellnr:)[[Abstract/Canoe on a Lake | Attach:canoe_on_a_lake_180px.png]]%0a%3c (:cell:)[[Abstract/Red Roof | Attach:red_roof_180px.png]]%0a%3c (:cell:)[[Abstract/Shades of Sunlight | Attach:shades_of_sunlight_180px.png]]%0a%3c (:cellnr:)[[Abstract/Canoe on a Lake | Canoe on a Lake]]%0a%3c (:cell:)[[Abstract/Red Roof | Red Roof]]%0a%3c (:cell:)[[Abstract/Shades of Sunlight | Shades of Sunlight]]%0a\ No newline at end of file%0a
+host:1182698236=66.142.130.88

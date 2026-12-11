@@ -1,0 +1,23 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182024060
+host=65.64.247.229
+name=Abstract.RedRoof
+rev=4
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:The_Red_Roof_260px.png \\%0aThe Red Roof\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:The_Red_Roof_full.jpg | Larger Image]]%0a%3c/div>%0a! The Red Roof%0aThe Red Roof shows a house in the woods in gold,  orange, and red  colors in Cubic Extensionism. %0a%0a(:include Abstract/Sidebar :)
+time=1182024232
+author:1182024232=
+diff:1182024232:1182024144:=9,10c9,10%0a%3c The Red Roof shows a house in the woods in gold,  orange, and red  colors in Cubic Extensionism. %0a%3c %0a---%0a> The Red Roof shows a house in the woods in gold and orange colors in Cubic Extensionism. %0a> %0a
+host:1182024232=65.64.247.229
+author:1182024144=
+diff:1182024144:1182024113:=9,10c9,10%0a%3c The Red Roof shows a house in the woods in gold and orange colors in Cubic Extensionism. %0a%3c %0a---%0a> The Red Roof shows a house in the woods in gold and orange colors in Cubic Exrtensionism. %0a> %0a
+host:1182024144=65.64.247.229
+author:1182024113=
+diff:1182024113:1182024060:=9,10c9,10%0a%3c The Red Roof shows a house in the woods in gold and orange colors in Cubic Exrtensionism. %0a%3c %0a---%0a> 'The Red Roof' shows a house in the woods in gold and orange colors in Cubic Exrtensionism %0a> %0a
+host:1182024113=65.64.247.229
+author:1182024060=
+diff:1182024060:1182024060:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:The_Red_Roof_260px.png \\%0a%3c The Red Roof\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:The_Red_Roof_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! The Red Roof%0a%3c 'The Red Roof' shows a house in the woods in gold and orange colors in Cubic Exrtensionism %0a%3c %0a%3c (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182024060=65.64.247.229

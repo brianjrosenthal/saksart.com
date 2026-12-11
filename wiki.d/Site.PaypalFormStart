@@ -1,0 +1,17 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.10) Gecko/20071115 Firefox/2.0.0.10
+author=
+csum=
+ctime=1183831264
+host=69.151.244.252
+name=Site.PaypalFormStart
+rev=2
+targets=
+text=%3cform action="https://www.paypal.com/cgi-bin/webscr" method="post">\
+time=1196308075
+author:1196308075=
+diff:1196308075:1183831264:=1c1%0a%3c %3cform action="https://www.paypal.com/cgi-bin/webscr" method="post">\%0a\ No newline at end of file%0a---%0a> %3cform target="paypal" action="https://www.paypal.com/cgi-bin/webscr" method="post">\%0a\ No newline at end of file%0a
+host:1196308075=69.151.244.252
+author:1183831264=
+diff:1183831264:1183831264:=1d0%0a%3c %3cform target="paypal" action="https://www.paypal.com/cgi-bin/webscr" method="post">\%0a\ No newline at end of file%0a
+host:1183831264=70.240.91.183

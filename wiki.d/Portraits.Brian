@@ -1,0 +1,26 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182788457
+host=65.65.183.203
+name=Portraits.Brian
+rev=5
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Brian_260px.png \\%0aBrian\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:Brian_full.jpg | Larger Image]]%0a%3c/div>%0a! Brian%0aMy son, Brian, at age 8.  He now has a degree in Computer Science from Harvard and was instrumental in the construction of this website.%0a%0a(:include Portraits/Sidebar :)
+time=1182875825
+author:1182875825=
+diff:1182875825:1182875808:=9,10c9,10%0a%3c My son, Brian, at age 8.  He now has a degree in Computer Science from Harvard and was instrumental in the construction of this website.%0a%3c %0a---%0a> My son, Brian at age 8.  He now has a degree in Computer Science from Harvard and was instrumental in the construction of this website.%0a> %0a
+host:1182875825=65.65.183.203
+author:1182875808=
+diff:1182875808:1182825133:=9,10c9,10%0a%3c My son, Brian at age 8.  He now has a degree in Computer Science from Harvard and was instrumental in the construction of this website.%0a%3c %0a---%0a> My son, Brian at age 8, was instrumental in the construction of this website.%0a> %0a
+host:1182875808=65.65.183.203
+author:1182825133=
+diff:1182825133:1182788488:=2,3c2,3%0a%3c Attach:Brian_260px.png \\%0a%3c Brian\\%0a---%0a> Attach:mother_and_child_260px.png \\%0a> Mother and Child\\%0a6c6%0a%3c [[Attach:Brian_full.jpg | Larger Image]]%0a---%0a> [[Attach:mother_and_child_full.jpg | Larger Image]]%0a8,10c8,10%0a%3c ! Brian%0a%3c My son, Brian at age 8, was instrumental in the construction of this website.%0a%3c %0a---%0a> ! Mother and Child%0a> Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a> %0a
+host:1182825133=70.240.68.29
+author:1182788488=
+diff:1182788488:1182788457:=11c11%0a%3c (:include Portraits/Sidebar :)%0a\ No newline at end of file%0a---%0a> (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182788488=65.66.222.243
+author:1182788457=
+diff:1182788457:1182788457:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:mother_and_child_260px.png \\%0a%3c Mother and Child\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:mother_and_child_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Mother and Child%0a%3c Mother and Child on a Bench Mother and child sit in the sunlight in a cubistic extensionist forest where the sun's prism light refects it's rays.%0a%3c %0a%3c (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182788457=65.66.222.243

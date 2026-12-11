@@ -1,0 +1,14 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1183831004
+host=70.240.91.183
+name=Site.PaypalFormEnd
+rev=1
+targets=
+text=%3cinput type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but22.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">\%0a%3cimg alt="" border="0" src="https://www.paypal.com/en_US/i/scr/pixel.gif" width="1" height="1">\%0a%3cinput type="hidden" name="add" value="1">\%0a%3cinput type="hidden" name="cmd" value="_cart">\%0a%3cinput type="hidden" name="business" value="&#106;&#104;&#105;&#114;&#064;&#115;&#119;&#098;&#101;&#108;&#108;&#046;&#110;&#101;&#116;">\%0a%3cinput type="hidden" name="no_shipping" value="2">\%0a%3cinput type="hidden" name="currency_code" value="USD">\%0a%3cinput type="hidden" name="lc" value="US">\%0a%3cinput type="hidden" name="bn" value="PP-ShopCartBF">\%0a%3c/form>
+time=1183831004
+author:1183831004=
+diff:1183831004:1183831004:=1,10d0%0a%3c %3cinput type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but22.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">\%0a%3c %3cimg alt="" border="0" src="https://www.paypal.com/en_US/i/scr/pixel.gif" width="1" height="1">\%0a%3c %3cinput type="hidden" name="add" value="1">\%0a%3c %3cinput type="hidden" name="cmd" value="_cart">\%0a%3c %3cinput type="hidden" name="business" value="&#106;&#104;&#105;&#114;&#064;&#115;&#119;&#098;&#101;&#108;&#108;&#046;&#110;&#101;&#116;">\%0a%3c %3cinput type="hidden" name="no_shipping" value="2">\%0a%3c %3cinput type="hidden" name="currency_code" value="USD">\%0a%3c %3cinput type="hidden" name="lc" value="US">\%0a%3c %3cinput type="hidden" name="bn" value="PP-ShopCartBF">\%0a%3c %3c/form>%0a\ No newline at end of file%0a
+host:1183831004=70.240.91.183

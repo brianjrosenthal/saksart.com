@@ -1,0 +1,17 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182872620
+host=65.65.183.203
+name=Seascapes.Sailing
+rev=2
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Sailing_260px.png \\%0aSailing\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:sailing_full.jpg | Larger Image]]%0a%3c/div>%0a! Sailing%0aSailing depicts a sailboat far out in the Gulf.%0a%0a(:include Seascapes/Sidebar :)
+time=1182875595
+author:1182875595=
+diff:1182875595:1182872620:=11c11%0a%3c (:include Seascapes/Sidebar :)%0a\ No newline at end of file%0a---%0a> (:include Sailing/Sidebar :)%0a\ No newline at end of file%0a
+host:1182875595=65.65.183.203
+author:1182872620=
+diff:1182872620:1182872620:=1,11d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Sailing_260px.png \\%0a%3c Sailing\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:sailing_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c ! Sailing%0a%3c Sailing depicts a sailboat far out in the Gulf.%0a%3c %0a%3c (:include Sailing/Sidebar :)%0a\ No newline at end of file%0a
+host:1182872620=65.65.183.203

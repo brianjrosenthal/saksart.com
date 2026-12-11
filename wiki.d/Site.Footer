@@ -1,0 +1,356 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1171791436
+host=128.12.166.240
+name=Site.Footer
+rev=115
+targets=
+text=%3chr>%0aThe rights to all artwork on this web site are owned exclusively by Judith-Ann Saks ©, all rights reserved.%0aFor written permission to copy or redistribute, please contact Judith-Ann Saks at "jhir at swbell.net".%0a%3chr>%0a%3cspan style="color: #cccccc;">Admin: %3ca href="javascript:" onclick="quickHelp(); return false;">%3cspan style="color: #cccccc;">help%3c/span>%3c/a>%0a, %3ca href="javascript:" onclick="quickEdit(); return false;">%3cspan style="color: #cccccc;">edit%3c/span>%3c/a>%0a, %3ca href="javascript:" onclick="quickSidebar(); return false;">%3cspan style="color: #cccccc;">left%3c/span>%3c/a>%0a, %3ca href="javascript:" onclick="quickUpload(); return false;">%3cspan style="color: #cccccc;">uploads%3c/span>%3c/a>%0a%3c/span>
+time=1182016641
+author:1182016641=
+diff:1182016641:1182016630:=
+host:1182016641=128.12.166.240
+author:1182016630=
+diff:1182016630:1182016604:=2,4d1%0a%3c The rights to all artwork on this web site are owned exclusively by Judith-Ann Saks ©, all rights reserved.%0a%3c For written permission to copy or redistribute, please contact Judith-Ann Saks at "jhir at swbell.net".%0a%3c %3chr>%0a
+host:1182016630=128.12.166.240
+author:1182016604=
+diff:1182016604:1180020425:=2,6c2,3%0a%3c %3cspan style="color: #cccccc;">Admin: %3ca href="javascript:" onclick="quickHelp(); return false;">%3cspan style="color: #cccccc;">help%3c/span>%3c/a>%0a%3c , %3ca href="javascript:" onclick="quickEdit(); return false;">%3cspan style="color: #cccccc;">edit%3c/span>%3c/a>%0a%3c , %3ca href="javascript:" onclick="quickSidebar(); return false;">%3cspan style="color: #cccccc;">left%3c/span>%3c/a>%0a%3c , %3ca href="javascript:" onclick="quickUpload(); return false;">%3cspan style="color: #cccccc;">uploads%3c/span>%3c/a>%0a%3c %3c/span>%0a\ No newline at end of file%0a---%0a> © 1998-2007 Let's Get Ready! 50 Broadway, Suite 806 New York, NY 10004%0a> %3chr>%0a\ No newline at end of file%0a
+host:1182016604=128.12.166.240
+author:1180020425=
+diff:1180020425:1178234983:=0a1,33%0a> %3ca href="/About/">About%3c/a>%0a> | %3ca href="/Patients/">Patients%3c/a>%0a> | %3ca href="/PlansAndHospitals/">Plans &amp; Hospitals%3c/a>%0a> | %3ca href="/Research/">Research%3c/a>%0a> | %3ca href="/Providers/">Providers%3c/a>%0a> | %3ca href="/CKD/">CKD%3c/a>%0a> | %3ca href="/DialysisAndTransplant/">Dialysis &amp; Transplant%3c/a>%0a> %3cbr/>%0a> %3cbr>%0a>  %0a> %3ctable align="center" valign="top" width="60%25">%0a>  %0a> %3ctr>%0a> %3ctd>Attach:PlansAndHospitals/kidney_logo.jpg%0a> %3c/td>%0a> %3ctd align="left" valign="top" >%0a> %3cspan style="text-align:center;color:black;font-weight:bold;font-size:16px;">Kidney Associates, PLLC%3c/span>%0a> %3chr style="wdth:120;"> %0a> %3cspan style="text-align:center;color:black;font-style:italic;font-size:x-small;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a> %0a> %3c/td>%0a> %3c/tr>%0a> %3c/table>%3cbr>%0a> %3cspan style="color:black;text-align:center;">&copy; 2007 Kidney Associates, PLLC%3c/span>%0a> %0a> %0a> %0a> %0a> %3cspan style="color: #cccccc;">Admin: %3ca href="javascript:" onclick="quickHelp(); return false;">%3cspan style="color: #cccccc;">help%3c/span>%3c/a>%0a> , %3ca href="javascript:" onclick="quickEdit(); return false;">%3cspan style="color: #cccccc;">edit%3c/span>%3c/a>%0a> , %3ca href="javascript:" onclick="quickSidebar(); return false;">%3cspan style="color: #cccccc;">left%3c/span>%3c/a>%0a> , %3ca href="javascript:" onclick="quickUpload(); return false;">%3cspan style="color: #cccccc;">uploads%3c/span>%3c/a>%0a> %3c/span>%0a2,3c35,36%0a%3c © 1998-2007 Let's Get Ready! 50 Broadway, Suite 806 New York, NY 10004%0a%3c %3chr>%0a\ No newline at end of file%0a---%0a> %0a> %0a
+host:1180020425=128.12.166.240
+author:1178234983=
+diff:1178234983:1178234905:=24,28c24,28%0a%3c %3cspan style="color:black;text-align:center;">&copy; 2007 Kidney Associates, PLLC%3c/span>%0a%3c %0a%3c %0a%3c %0a%3c %0a---%0a> %3cspan style="color: #cccccc;">&copy; 2007 Kidney Associates, PLLC%3c/span>%0a> %0a> %0a> %0a> %0a
+host:1178234983=208.252.236.26
+author:1178234905=
+diff:1178234905:1178234803:=24,28c24,28%0a%3c %3cspan style="color: #cccccc;">&copy; 2007 Kidney Associates, PLLC%3c/span>%0a%3c %0a%3c %0a%3c %0a%3c %0a---%0a> %3ctd>&copy; 2007 Kidney Associates, PLLC%0a> %0a> %0a> %0a> %0a
+host:1178234905=208.252.236.26
+author:1178234803=
+diff:1178234803:1178234787:=17c17%0a%3c %3cspan style="text-align:center;color:black;font-weight:bold;font-size:16px;">Kidney Associates, PLLC%3c/span>%0a---%0a> %3cspan style="text-align:center;color:black;font-weight:bold;text-size:14px;">Kidney Associates, PLLC%3c/span>%0a
+host:1178234803=208.252.236.26
+author:1178234787=
+diff:1178234787:1178234750:=17c17%0a%3c %3cspan style="text-align:center;color:black;font-weight:bold;text-size:14px;">Kidney Associates, PLLC%3c/span>%0a---%0a> %3cspan style="text-align:left;color:black;font-weight:bold;font-size:14px;">Kidney Associates, PLLC%3c/span>%0a
+host:1178234787=208.252.236.26
+author:1178234750=
+diff:1178234750:1178234726:=17c17%0a%3c %3cspan style="text-align:left;color:black;font-weight:bold;font-size:14px;">Kidney Associates, PLLC%3c/span>%0a---%0a> %3cspan style="text-align:center;color:black;font-weight:bold;font-size:12px;">Kidney Associates, PLLC%3c/span>%0a
+host:1178234750=208.252.236.26
+author:1178234726=
+diff:1178234726:1178234502:=17c17%0a%3c %3cspan style="text-align:center;color:black;font-weight:bold;font-size:12px;">Kidney Associates, PLLC%3c/span>%0a---%0a> %3cspan style="text-align:center;color:black;font-weight:bold;font-size:large;">Kidney Associates, PLLC%3c/span>%0a
+host:1178234726=208.252.236.26
+author:1178234502=
+diff:1178234502:1178234431:=17c17%0a%3c %3cspan style="text-align:center;color:black;font-weight:bold;font-size:large;">Kidney Associates, PLLC%3c/span>%0a---%0a> %3cspan style="text-align:center;color:black;font-weight:bold;font-size:x-large;">Kidney Associates, PLLC%3c/span>%0a
+host:1178234502=208.252.236.26
+author:1178234431=
+diff:1178234431:1178234338:=17c17%0a%3c %3cspan style="text-align:center;color:black;font-weight:bold;font-size:x-large;">Kidney Associates, PLLC%3c/span>%0a---%0a> ''''+Kidney Associates, PLLC+''''\\%0a19,20c19,20%0a%3c %3cspan style="text-align:center;color:black;font-style:italic;font-size:x-small;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a%3c %0a---%0a> %3cspan style="text-align:center;color:black;center;font-style:italic;font-size:x-small;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a> %0a
+host:1178234431=208.252.236.26
+author:1178234338=
+diff:1178234338:1178234227:=16c16%0a%3c %3ctd align="left" valign="top" >%0a---%0a> %3ctd align="left" valign="top" style="color:black;">%0a19,20c19,20%0a%3c %3cspan style="text-align:center;color:black;center;font-style:italic;font-size:x-small;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a%3c %0a---%0a> %3cspan style="text-align:color:black;center;font-style:italic;font-size:x-small;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a> %0a
+host:1178234338=208.252.236.26
+author:1178234227=
+diff:1178234227:1178234170:=16c16%0a%3c %3ctd align="left" valign="top" style="color:black;">%0a---%0a> %3ctd align="left" valign="top">%0a
+host:1178234227=208.252.236.26
+author:1178234170=
+diff:1178234170:1178198145:=17a18%0a>  %0a19,20c20,22%0a%3c %3cspan style="text-align:color:black;center;font-style:italic;font-size:x-small;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a%3c %0a---%0a> %0a> %3cspan style="text-align:center;font-style:italic;font-size:x-small;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a> %0a
+host:1178234170=208.252.236.26
+author:1178198145=
+diff:1178198145:1178198100:=11c11%0a%3c %3ctable align="center" valign="top" width="60%25">%0a---%0a> %3ctable align="center" valign="top" width="40%25">%0a
+host:1178198145=64.9.140.60
+author:1178198100=
+diff:1178198100:1178198044:=10,12c10%0a%3c  %0a%3c %3ctable align="center" valign="top" width="40%25">%0a%3c  %0a---%0a> %3ctable align="center" valign="top" "40%25">%0a
+host:1178198100=64.9.140.60
+author:1178198044=
+diff:1178198044:1178197932:=10c10%0a%3c %3ctable align="center" valign="top" "40%25">%0a---%0a> %3ctable align="center" valign="top">%0a
+host:1178198044=64.9.140.60
+author:1178197932=
+diff:1178197932:1178197832:=18,20c18,19%0a%3c %0a%3c %3cspan style="text-align:center;font-style:italic;font-size:x-small;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a%3c %0a---%0a> %3cspan style="text-align:center;padding:6px;font-style:italic;font-size:x-small;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a>    %0a
+host:1178197932=64.9.140.60
+author:1178197832=
+diff:1178197832:1178197782:=18,19c18,20%0a%3c %3cspan style="text-align:center;padding:6px;font-style:italic;font-size:x-small;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a%3c    %0a---%0a>  %0a> %3cspan style="text-align:center;padding:3px;font-style:italic;font-size:x-small;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a>   %0a
+host:1178197832=64.9.140.60
+author:1178197782=
+diff:1178197782:1178197711:=18,20c18%0a%3c  %0a%3c %3cspan style="text-align:center;padding:3px;font-style:italic;font-size:x-small;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a%3c   %0a---%0a> %3cspan style="text-align:center;margin:3px;font-style:italic;font-size:x-small;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a
+host:1178197782=64.9.140.60
+author:1178197711=
+diff:1178197711:1178197556:=16d15%0a%3c  %0a18c17,18%0a%3c %3cspan style="text-align:center;margin:3px;font-style:italic;font-size:x-small;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a---%0a> %3cspan style="text-align:center;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a> %0a
+host:1178197711=64.9.140.60
+author:1178197556=
+diff:1178197556:1178197527:=16c16,18%0a%3c %3chr style="wdth:120;"> %0a---%0a> %3chr style="wdth:120;">%0a> %0a> %0a18a21%0a> %0a
+host:1178197556=64.9.140.60
+author:1178197527=
+diff:1178197527:1178197305:=17,21c17,22%0a%3c %0a%3c %0a%3c %3cspan style="text-align:center;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a%3c %0a%3c %0a---%0a> %3c%3c%3c%3c%3c%3c%3c %0a> %3cspan style="text-decoration:italic;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a> =======%0a> %3cspan>To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a> >>>>>>> %0a> %0a
+host:1178197527=64.9.140.60
+author:1178197305=
+diff:1178197305:1178197253:=17,19d16%0a%3c %3c%3c%3c%3c%3c%3c%3c %0a%3c %3cspan style="text-decoration:italic;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a%3c =======%0a21,22c18%0a%3c >>>>>>> %0a%3c %0a---%0a> %0a
+host:1178197305=64.9.140.60
+author:1178197253=
+diff:1178197253:1178196986:=17,18c17,18%0a%3c %3cspan>To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/span>%0a%3c %0a---%0a> To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%0a> %0a
+host:1178197253=64.9.140.60
+author:1178196986=
+diff:1178196986:1178196930:=
+host:1178196986=64.9.140.60
+author:1178196930=
+diff:1178196930:1178196833:=17,18d16%0a%3c To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%0a%3c %0a
+host:1178196930=64.9.140.60
+author:1178196833=
+diff:1178196833:1178196800:=15a16,18%0a> %3c%3c%3c%3c%3c%3c%3c %0a> -->%3chr style="wdth:120;">%0a> =======%0a16a20,21%0a> >>>>>>> %0a> %0a
+host:1178196833=64.9.140.60
+author:1178196800=
+diff:1178196800:1178196782:=16,18d15%0a%3c %3c%3c%3c%3c%3c%3c%3c %0a%3c -->%3chr style="wdth:120;">%0a%3c =======%0a20,21c17%0a%3c >>>>>>> %0a%3c %0a---%0a> %0a
+host:1178196800=64.9.140.60
+author:1178196782=
+diff:1178196782:1178196702:=17c17,23%0a%3c %0a---%0a> %3c%3c%3c%3c%3c%3c%3c %0a> =======%0a>  %0a> >>>>>>> %0a> '-''To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.''-'%0a>  %0a> %0a
+host:1178196782=64.9.140.60
+author:1178196702=
+diff:1178196702:1178196669:=17,18d16%0a%3c %3c%3c%3c%3c%3c%3c%3c %0a%3c =======%0a20d17%0a%3c >>>>>>> %0a
+host:1178196702=64.9.140.60
+author:1178196669=
+diff:1178196669:1178196547:=16a17,18%0a> %3c%3c%3c%3c%3c%3c%3c %0a> %0a18c20%0a%3c '-''To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.''-'%0a---%0a> '-''%3cspan style="margin-left:5px;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/style>''-'%0a20a23,35%0a> =======%0a> %3c%3c%3c%3c%3c%3c%3c %0a>  %0a> '-''%3cspan style="margin-left:5px;display:block;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/style>''-'%0a>  %0a> =======%0a>  %0a> '-''%3cspan style="margin-left:5px">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/style>''-'%0a> =======%0a> '-''To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.''-'%0a>  %0a> >>>>>>> %0a> >>>>>>> %0a
+host:1178196669=64.9.140.60
+author:1178196547=
+diff:1178196547:1178196516:=18d17%0a%3c %0a20c19%0a%3c '-''%3cspan style="margin-left:5px;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/style>''-'%0a---%0a> '-''%3cspan style="margin-left:5px;display:block;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/style>''-'%0a22d20%0a%3c %0a24d21%0a%3c %3c%3c%3c%3c%3c%3c%3c %0a26,27c23%0a%3c '-''%3cspan style="margin-left:5px;display:block;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/style>''-'%0a%3c  %0a---%0a> '-''%3cspan style="margin-left:5px">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/style>''-'%0a28a25%0a> '-''To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.''-'%0a30,33d26%0a%3c '-''%3cspan style="margin-left:5px">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/style>''-'%0a%3c =======%0a%3c '-''To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.''-'%0a%3c  %0a35d27%0a%3c >>>>>>> %0a
+host:1178196547=64.9.140.60
+author:1178196516=
+diff:1178196516:1178196479:=17d16%0a%3c %3c%3c%3c%3c%3c%3c%3c %0a19,20c18%0a%3c '-''%3cspan style="margin-left:5px;display:block;">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/style>''-'%0a%3c  %0a---%0a> '-''%3cspan style="margin-left:5px">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/style>''-'%0a21a20%0a> '-''To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.''-'%0a23,27d21%0a%3c '-''%3cspan style="margin-left:5px">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/style>''-'%0a%3c =======%0a%3c '-''To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.''-'%0a%3c  %0a%3c >>>>>>> %0a
+host:1178196516=64.9.140.60
+author:1178196479=
+diff:1178196479:1178196382:=17,19d16%0a%3c  %0a%3c '-''%3cspan style="margin-left:5px">To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.%3c/style>''-'%0a%3c =======%0a21c18%0a%3c  %0a---%0a> %0a
+host:1178196479=64.9.140.60
+author:1178196382=
+diff:1178196382:1178196330:=17,18c17,18%0a%3c '-''To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.''-'%0a%3c %0a---%0a> >'-''To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.''-'%0a> %0a
+host:1178196382=64.9.140.60
+author:1178196330=
+diff:1178196330:1178196279:=17,18c17,18%0a%3c >'-''To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.''-'%0a%3c %0a---%0a> ->'-''To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.''-'%0a> %0a
+host:1178196330=64.9.140.60
+author:1178196279=
+diff:1178196279:1178196234:=17,18c17,18%0a%3c ->'-''To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.''-'%0a%3c %0a---%0a> -->'-''To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.''-'%0a> %0a
+host:1178196279=64.9.140.60
+author:1178196234=
+diff:1178196234:1178196122:=17,18c17,18%0a%3c -->'-''To provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.''-'%0a%3c %0a---%0a> '-''To provide the highest standards of care and %3cspan style="background-color: #FFFFCC; border-top: solid 1px; border-bottom: solid 1px" title="%3cspan style="background-color: #FFFFCC; border-top: solid 1px; border-bottom: solid 1px" title="%3cspan style="background-color: #FFFFCC; border-top: solid 1px; border-bottom: solid 1px" title="service n. Any work done for the benefit of another.">service%3c/span> n. Any work done for the benefit of another.">service%3c/span> n. Any work done for the benefit of another.">service%3c/span> to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.''-'%0a> %0a
+host:1178196234=64.9.140.60
+author:1178196122=
+diff:1178196122:1178196086:=17,18c17,18%0a%3c '-''To provide the highest standards of care and %3cspan style="background-color: #FFFFCC; border-top: solid 1px; border-bottom: solid 1px" title="%3cspan style="background-color: #FFFFCC; border-top: solid 1px; border-bottom: solid 1px" title="%3cspan style="background-color: #FFFFCC; border-top: solid 1px; border-bottom: solid 1px" title="service n. Any work done for the benefit of another.">service%3c/span> n. Any work done for the benefit of another.">service%3c/span> n. Any work done for the benefit of another.">service%3c/span> to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.''-'%0a%3c %0a---%0a> '-''To provide the highest standards of care and %3cspan style="background-color: #FFFFCC; border-top: solid 1px; border-bottom: solid 1px" title="%3cspan style="background-color: #FFFFCC; border-top: solid 1px; border-bottom: solid 1px" title="service n. Any work done for the benefit of another.">service%3c/span> n. Any work done for the benefit of another.">service%3c/span> to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.'''-'%0a> %0a
+host:1178196122=64.9.140.60
+author:1178196086=
+diff:1178196086:1178195485:=17,18c17,18%0a%3c '-''To provide the highest standards of care and %3cspan style="background-color: #FFFFCC; border-top: solid 1px; border-bottom: solid 1px" title="%3cspan style="background-color: #FFFFCC; border-top: solid 1px; border-bottom: solid 1px" title="service n. Any work done for the benefit of another.">service%3c/span> n. Any work done for the benefit of another.">service%3c/span> to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.'''-'%0a%3c %0a---%0a> '-''The mission of Kidney Associates is to provide the highest standards of care and %3cspan style="background-color: #FFFFCC; border-top: solid 1px; border-bottom: solid 1px" title="service n. Any work done for the benefit of another.">service%3c/span> to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.'''-'%0a> %0a
+host:1178196086=64.9.140.60
+author:1178195485=
+diff:1178195485:1178195422:=16,18c16,18%0a%3c %3chr style="wdth:120;">%0a%3c '-''The mission of Kidney Associates is to provide the highest standards of care and %3cspan style="background-color: #FFFFCC; border-top: solid 1px; border-bottom: solid 1px" title="service n. Any work done for the benefit of another.">service%3c/span> to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.'''-'%0a%3c %0a---%0a> ----%0a> '-''The mission of Kidney Associates is to provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.'''-'%0a> %0a
+host:1178195485=64.9.140.60
+author:1178195422=
+diff:1178195422:1177992649:=15,18c15,16%0a%3c ''''+Kidney Associates, PLLC+''''\\%0a%3c ----%0a%3c '-''The mission of Kidney Associates is to provide the highest standards of care and service to our patients, as well as optimal service to our colleagues and payors, and to provide an excellent work environment.'''-'%0a%3c %0a---%0a> ''''+Kidney Associates, PLLC+''''%3cbr>%0a> %0a
+host:1178195422=64.9.140.60
+author:1177992649=
+diff:1177992649:1177989528:=
+host:1177992649=128.249.24.177
+author:1177989528=
+diff:1177989528:1177989225:=
+host:1177989528=128.249.24.177
+author:1177989225=
+diff:1177989225:1177989139:=28c28%0a%3c , %3ca href="javascript:" onclick="quickUpload(); return false;">%3cspan style="color: #cccccc;">uploads%3c/span>%3c/a>%0a---%0a> , %3ca href="javascript:" onclick="quickUploads(); return false;">%3cspan style="color: #cccccc;">uploads%3c/span>%3c/a>%0a
+host:1177989225=128.12.166.240
+author:1177989139=
+diff:1177989139:1177986782:=28d27%0a%3c , %3ca href="javascript:" onclick="quickUploads(); return false;">%3cspan style="color: #cccccc;">uploads%3c/span>%3c/a>%0a
+host:1177989139=128.12.166.240
+author:1177986782=
+diff:1177986782:1177957440:=6d5%0a%3c | %3ca href="/CKD/">CKD%3c/a>%0a
+host:1177986782=64.9.140.60
+author:1177957440=
+diff:1177957440:1177957411:=15c15%0a%3c %0a---%0a> ''[[PlansAndHospitals/Is Kidney Associates on your health plan?|+]]''%0a
+host:1177957440=64.9.140.60
+author:1177957411=
+diff:1177957411:1177957116:=15c15%0a%3c ''[[PlansAndHospitals/Is Kidney Associates on your health plan?|+]]''%0a---%0a> ''[[PlansAndHospitals/Is Kidney Associates on your health plan?]]''%0a
+host:1177957411=64.9.140.60
+author:1177957116=
+diff:1177957116:1177957084:=15c15%0a%3c ''[[PlansAndHospitals/Is Kidney Associates on your health plan?]]''%0a---%0a> ''[[Is Kidney Associates on your health plan?]]''%0a
+host:1177957116=64.9.140.60
+author:1177957084=
+diff:1177957084:1177957005:=
+host:1177957084=64.9.140.60
+author:1177957005=
+diff:1177957005:1177956999:=
+host:1177957005=64.9.140.60
+author:1177956999=
+diff:1177956999:1177956838:=
+host:1177956999=64.9.140.60
+author:1177956838=
+diff:1177956838:1177956801:=15c15%0a%3c ''[[Is Kidney Associates on your health plan?]]''%0a---%0a> ''[[PlansAndHospitals.plan_flyer | Is Kidney Associates on your health plan?]]''%0a
+host:1177956838=64.9.140.60
+author:1177956801=
+diff:1177956801:1177956442:=15c15%0a%3c ''[[PlansAndHospitals.plan_flyer | Is Kidney Associates on your health plan?]]''%0a---%0a> [[PlansAndHospitals.plan_flyer|''Is Kidney Associates on your health plan?'']]%0a
+host:1177956801=64.9.140.60
+author:1177956442=
+diff:1177956442:1177956384:=13c13%0a%3c %3ctd align="left" valign="top">%0a---%0a> %3ctd align="left">%0a
+host:1177956442=64.9.140.60
+author:1177956384=
+diff:1177956384:1177956368:=14c14%0a%3c ''''+Kidney Associates, PLLC+''''%3cbr>%0a---%0a> '+''''+Kidney Associates, PLLC+''''+'%3cbr>%0a
+host:1177956384=64.9.140.60
+author:1177956368=
+diff:1177956368:1177956270:=14c14%0a%3c '+''''+Kidney Associates, PLLC+''''+'%3cbr>%0a---%0a> '''Kidney Associates, PLLC'''%3cbr>%0a
+host:1177956368=64.9.140.60
+author:1177956270=
+diff:1177956270:1177956154:=9c9%0a%3c %3ctable align="center" valign="top">%0a---%0a> %3ctable align="center">%0a13,14c13,14%0a%3c %3ctd align="left">%0a%3c '''Kidney Associates, PLLC'''%3cbr>%0a---%0a> %3ctd valign="top" style="text-align:left;color:black;">%0a> %3cspan style="text-align:left;">'''Kidney Associates, PLLC'''%3c/span>%3cbr>%0a
+host:1177956270=64.9.140.60
+author:1177956154=
+diff:1177956154:1177956097:=14c14%0a%3c %3cspan style="text-align:left;">'''Kidney Associates, PLLC'''%3c/span>%3cbr>%0a---%0a> %3cp style="text-align:left;">'''Kidney Associates, PLLC'''%3c/p>%0a18c18%0a%3c %3c/table>%3cbr>%0a---%0a> %3ctr>%0a21,23c21,27%0a%3c %0a%3c %0a%3c %0a---%0a> %3c/td>%0a> %3c/table>%3cbr>%0a> %0a> %0a> %0a> %0a> %0a
+host:1177956154=64.9.140.60
+author:1177956097=
+diff:1177956097:1177956012:=18,21d17%0a%3c %3ctr>%0a%3c %3ctd>&copy; 2007 Kidney Associates, PLLC%0a%3c %0a%3c %3c/td>%0a23,27c19,24%0a%3c %0a%3c %0a%3c %0a%3c %0a%3c %0a---%0a> &copy; 2007 Kidney Associates, PLLC%0a> %0a> %0a> %0a> %0a> %0a
+host:1177956097=64.9.140.60
+author:1177956012=
+diff:1177956012:1177955920:=15c15%0a%3c [[PlansAndHospitals.plan_flyer|''Is Kidney Associates on your health plan?'']]%0a---%0a> [[PlansAndHospitals.plan_flyer |''Is Kidney Associates on your health plan?'']]%0a
+host:1177956012=64.9.140.60
+author:1177955920=
+diff:1177955920:1177955848:=13c13%0a%3c %3ctd valign="top" style="text-align:left;color:black;">%0a---%0a> %3ctd valign="top" style="text-align:left;">%0a
+host:1177955920=64.9.140.60
+author:1177955848=
+diff:1177955848:1177955795:=15c15%0a%3c [[PlansAndHospitals.plan_flyer |''Is Kidney Associates on your health plan?'']]%0a---%0a> [[PlansAndHospitals.plan_flyer | ''Is Kidney Associates on your health plan?'']]%0a
+host:1177955848=64.9.140.60
+author:1177955795=
+diff:1177955795:1177955715:=14,15c14,15%0a%3c %3cp style="text-align:left;">'''Kidney Associates, PLLC'''%3c/p>%0a%3c [[PlansAndHospitals.plan_flyer | ''Is Kidney Associates on your health plan?'']]%0a---%0a> %3cp style="font-weight:bold;text-align:left;">Kidney Associates, PLLC%3c/p>%0a> [[PlansAndHospitals.plan_flyer | Is Kidney Associates on your health plan?]]%0a
+host:1177955795=64.9.140.60
+author:1177955715=
+diff:1177955715:1177955669:=15c15%0a%3c [[PlansAndHospitals.plan_flyer | Is Kidney Associates on your health plan?]]%0a---%0a> %3cp style="text-align:left;">[[PlansAndHospitals.plan_flyer |Is Kidney Associates on your health plan?]]%3c/p>%0a
+host:1177955715=64.9.140.60
+author:1177955669=
+diff:1177955669:1177955630:=15c15%0a%3c %3cp style="text-align:left;">[[PlansAndHospitals.plan_flyer |Is Kidney Associates on your health plan?]]%3c/p>%0a---%0a> %3cp style="text-decoration:italic;text-align:left;">[[PlansAndHospitals.plan_flyer |Is Kidney Associates on your health plan?]]%3c/p>%0a
+host:1177955669=64.9.140.60
+author:1177955630=
+diff:1177955630:1177955596:=
+host:1177955630=64.9.140.60
+author:1177955596=
+diff:1177955596:1177955312:=14,15c14,15%0a%3c %3cp style="font-weight:bold;text-align:left;">Kidney Associates, PLLC%3c/p>%0a%3c %3cp style="text-decoration:italic;text-align:left;">[[PlansAndHospitals.plan_flyer |Is Kidney Associates on your health plan?]]%3c/p>%0a---%0a> %3cp style="font-weight:bold;">%3cb>Kidney Associates, PLLC%3c/b>%3c/p>%0a> %3cp>%3ci>Is Kidney Associates on your health plan?%3c/i>%3c/p>%0a
+host:1177955596=64.9.140.60
+author:1177955312=
+diff:1177955312:1177955244:=13,15c13,15%0a%3c %3ctd valign="top" style="text-align:left;">%0a%3c %3cp style="font-weight:bold;">%3cb>Kidney Associates, PLLC%3c/b>%3c/p>%0a%3c %3cp>%3ci>Is Kidney Associates on your health plan?%3c/i>%3c/p>%0a---%0a> %3ctd valign="top" style="text-align:left;display:block;">%0a> %3cb>Kidney Associates, PLLC%3c/b>%3cbr>%0a> %3ci>Is Kidney Associates on your health plan?%3c/i>%0a
+host:1177955312=64.9.140.60
+author:1177955244=
+diff:1177955244:1177955146:=13,14c13,14%0a%3c %3ctd valign="top" style="text-align:left;display:block;">%0a%3c %3cb>Kidney Associates, PLLC%3c/b>%3cbr>%0a---%0a> %3ctd valign="top" style="text-align:left;">%0a> %3cb> Kidney Associates, PLLC%3c/b>%3cbr>%0a
+host:1177955244=64.9.140.60
+author:1177955146=
+diff:1177955146:1177955059:=9c9%0a%3c %3ctable align="center">%0a---%0a> %3ctable align="left">%0a13c13%0a%3c %3ctd valign="top" style="text-align:left;">%0a---%0a> %3ctd valign="top" align="left">%0a
+host:1177955146=64.9.140.60
+author:1177955059=
+diff:1177955059:1177955025:=9c9%0a%3c %3ctable align="left">%0a---%0a> %3ctable>%0a
+host:1177955059=64.9.140.60
+author:1177955025=
+diff:1177955025:1177954990:=13c13%0a%3c %3ctd valign="top" align="left">%0a---%0a> %3ctd valign="top">%0a
+host:1177955025=64.9.140.60
+author:1177954990=
+diff:1177954990:1177954917:=9c9%0a%3c %3ctable>%0a---%0a> %3ctable style="vertical-align:text-top;align:center;">%0a13c13%0a%3c %3ctd valign="top">%0a---%0a> %3ctd valign="top>%0a
+host:1177954990=64.9.140.60
+author:1177954917=
+diff:1177954917:1177954826:=9,18c9%0a%3c %3ctable style="vertical-align:text-top;align:center;">%0a%3c %3ctr>%0a%3c %3ctd>Attach:PlansAndHospitals/kidney_logo.jpg%0a%3c %3c/td>%0a%3c %3ctd valign="top>%0a%3c %3cb> Kidney Associates, PLLC%3c/b>%3cbr>%0a%3c %3ci>Is Kidney Associates on your health plan?%3c/i>%0a%3c %3c/td>%0a%3c %3c/tr>%0a%3c %3c/table>%3cbr>%0a---%0a> %3ctable style="vertical-align:text-top;align:center;">%3ctr>%3ctd>Attach:PlansAndHospitals/kidney_logo.jpg%3c/td>%3ctd valign="top>%3cb> Kidney Associates, PLLC%3c/b>%3cbr>%3ci>Is Kidney Associates on your health plan?%3c/i>%3c/td>%3c/tr>%3c/table>%3cbr>%0a
+host:1177954917=64.9.140.60
+author:1177954826=
+diff:1177954826:1177954773:=9c9%0a%3c %3ctable style="vertical-align:text-top;align:center;">%3ctr>%3ctd>Attach:PlansAndHospitals/kidney_logo.jpg%3c/td>%3ctd valign="top>%3cb> Kidney Associates, PLLC%3c/b>%3cbr>%3ci>Is Kidney Associates on your health plan?%3c/i>%3c/td>%3c/tr>%3c/table>%3cbr>%0a---%0a> %3ctable style="vertical-align:text-top;align:center;">%3ctr>%3ctd>Attach:PlansAndHospitals/kidney_logo.jpg%3c/td>%3ctd valign="top>%3cb> Kidney Associates, PLLC%3c/b>%3cbr>%3ci>Is Kidney Associates on your health plan?%3c/i>%3c/span>%3c/td>%3c/tr>%3c/table>%3cbr>%0a
+host:1177954826=64.9.140.60
+author:1177954773=
+diff:1177954773:1177954567:=9c9,10%0a%3c %3ctable style="vertical-align:text-top;align:center;">%3ctr>%3ctd>Attach:PlansAndHospitals/kidney_logo.jpg%3c/td>%3ctd valign="top>%3cb> Kidney Associates, PLLC%3c/b>%3cbr>%3ci>Is Kidney Associates on your health plan?%3c/i>%3c/span>%3c/td>%3c/tr>%3c/table>%3cbr>%0a---%0a> %3cspan style="vertical-align:text-top;float:right;">Attach:PlansAndHospitals/kidney_logo.jpg %3cb> Kidney Associates, PLLC%3c/b>%3cbr>%3ci>Is Kidney Associates on your health plan?%3c/i>%3c/span>%0a> %3cbr/>%3cbr>%0a
+host:1177954773=64.9.140.60
+author:1177954567=
+diff:1177954567:1177954542:=9c9%0a%3c %3cspan style="vertical-align:text-top;float:right;">Attach:PlansAndHospitals/kidney_logo.jpg %3cb> Kidney Associates, PLLC%3c/b>%3cbr>%3ci>Is Kidney Associates on your health plan?%3c/i>%3c/span>%0a---%0a> %3cspan style="vertical-align:text-top;float:left;">Attach:PlansAndHospitals/kidney_logo.jpg %3cb> Kidney Associates, PLLC%3c/b>%3cbr>%3ci>Is Kidney Associates on your health plan?%3c/i>%3c/span>%0a
+host:1177954567=64.9.140.60
+author:1177954542=
+diff:1177954542:1177954503:=9c9%0a%3c %3cspan style="vertical-align:text-top;float:left;">Attach:PlansAndHospitals/kidney_logo.jpg %3cb> Kidney Associates, PLLC%3c/b>%3cbr>%3ci>Is Kidney Associates on your health plan?%3c/i>%3c/span>%0a---%0a> %3cspan style="vertical-align:text-top;">Attach:PlansAndHospitals/kidney_logo.jpg %3cb> Kidney Associates, PLLC%3c/b>%3cbr>%3ci>Is Kidney Associates on your health plan?%3c/i>%3c/span>%0a
+host:1177954542=64.9.140.60
+author:1177954503=
+diff:1177954503:1177954487:=10c10%0a%3c %3cbr/>%3cbr>%0a---%0a> %3cbr/>%0a
+host:1177954503=64.9.140.60
+author:1177954487=
+diff:1177954487:1177954463:=9c9%0a%3c %3cspan style="vertical-align:text-top;">Attach:PlansAndHospitals/kidney_logo.jpg %3cb> Kidney Associates, PLLC%3c/b>%3cbr>%3ci>Is Kidney Associates on your health plan?%3c/i>%3c/span>%0a---%0a> %3cspan style="vertical-align:text-top;">Attach:PlansAndHospitals/kidney_logo.jpg %3cb> Kidney Associates, PLLC%3c/b>%3cbr>%3chr>%3ci>Is Kidney Associates on your health plan?%3c/i>%3c/span>%0a
+host:1177954487=64.9.140.60
+author:1177954463=
+diff:1177954463:1177954405:=9c9%0a%3c %3cspan style="vertical-align:text-top;">Attach:PlansAndHospitals/kidney_logo.jpg %3cb> Kidney Associates, PLLC%3c/b>%3cbr>%3chr>%3ci>Is Kidney Associates on your health plan?%3c/i>%3c/span>%0a---%0a> %3cspan style="vertical-align:text-top;font-weight:bold;">Attach:PlansAndHospitals/kidney_logo.jpg  Kidney Associates, PLLC%3cbr>%3ci>Is Kidney Associates on your health plan?%3c/i>%3c/span>%0a
+host:1177954463=64.9.140.60
+author:1177954405=
+diff:1177954405:1177954314:=9c9%0a%3c %3cspan style="vertical-align:text-top;font-weight:bold;">Attach:PlansAndHospitals/kidney_logo.jpg  Kidney Associates, PLLC%3cbr>%3ci>Is Kidney Associates on your health plan?%3c/i>%3c/span>%0a---%0a> %3cspan style="vertical-align:text-top;font-weight:bold;">Attach:PlansAndHospitals/kidney_logo.jpg  Kidney Associates, PLLC%3c/span>%0a
+host:1177954405=64.9.140.60
+author:1177954314=
+diff:1177954314:1177954251:=9c9%0a%3c %3cspan style="vertical-align:text-top;font-weight:bold;">Attach:PlansAndHospitals/kidney_logo.jpg  Kidney Associates, PLLC%3c/span>%0a---%0a> '+%3cspan style="vertical-align:text-top;font-weight:bold;">Attach:PlansAndHospitals/kidney_logo.jpg  Kidney Associates, PLLC%3c/span>+'%0a
+host:1177954314=64.9.140.60
+author:1177954251=
+diff:1177954251:1177954170:=9c9%0a%3c '+%3cspan style="vertical-align:text-top;font-weight:bold;">Attach:PlansAndHospitals/kidney_logo.jpg  Kidney Associates, PLLC%3c/span>+'%0a---%0a> '+%3cspan style="vertical-align:top;font-weight:bold;">Attach:PlansAndHospitals/kidney_logo.jpg  Kidney Associates, PLLC%3c/span>+'%0a
+host:1177954251=64.9.140.60
+author:1177954170=
+diff:1177954170:1177954143:=8d7%0a%3c %3cbr>%0a
+host:1177954170=64.9.140.60
+author:1177954143=
+diff:1177954143:1177953994:=8,9c8%0a%3c '+%3cspan style="vertical-align:top;font-weight:bold;">Attach:PlansAndHospitals/kidney_logo.jpg  Kidney Associates, PLLC%3c/span>+'%0a%3c %3cbr/>%0a---%0a> %0a21,22c20,21%0a%3c %0a%3c %0a---%0a> '+%3cspan style="vertical-align:top;font-weight:bold;">Attach:PlansAndHospitals/kidney_logo.jpg  Kidney Associates, PLLC%3c/span>+'%0a> %0a
+host:1177954143=64.9.140.60
+author:1177953994=
+diff:1177953994:1177907247:=19,21d18%0a%3c %3chr>%0a%3c '+%3cspan style="vertical-align:top;font-weight:bold;">Attach:PlansAndHospitals/kidney_logo.jpg  Kidney Associates, PLLC%3c/span>+'%0a%3c %0a
+host:1177953994=64.9.140.60
+author:1177907247=
+diff:1177907247:1177907214:=9,14c9,14%0a%3c &copy; 2007 Kidney Associates, PLLC%0a%3c %0a%3c %0a%3c %0a%3c %0a%3c %0a---%0a> +&copy; 2007 Kidney Associates, PLLC%0a> %0a> %0a> %0a> %0a> %0a
+host:1177907247=64.9.140.60
+author:1177907214=
+diff:1177907214:1177907118:=8a9%0a> %3c%3c%3c%3c%3c%3c%3c %0a10,14c11,17%0a%3c %0a%3c %0a%3c %0a%3c %0a%3c %0a---%0a> =======%0a> %3ccenter>%3ctable valign="top" >%3ctr>%3ctd valign="top">Attach:kidney_logo.jpg%3c/td>%3ctd valign="top">''''+&copy; 2007 Kidney Associates, PLLC+''''%3c/td>%3c/tr>%3c/table>%3c/center>%0a> >>>>>>> %0a> %0a> %0a> %0a> %0a
+host:1177907214=64.9.140.60
+author:1177907118=
+diff:1177907118:1177907024:=9,11d8%0a%3c %3c%3c%3c%3c%3c%3c%3c %0a%3c +&copy; 2007 Kidney Associates, PLLC%0a%3c =======%0a13,17c10,13%0a%3c >>>>>>> %0a%3c %0a%3c %0a%3c %0a%3c %0a---%0a> %0a> %0a> %0a> %0a
+host:1177907118=64.9.140.60
+author:1177907024=
+diff:1177907024:1177906923:=7,13c7,13%0a%3c %3cbr/>%0a%3c %0a%3c %3ccenter>%3ctable valign="top" >%3ctr>%3ctd valign="top">Attach:kidney_logo.jpg%3c/td>%3ctd valign="top">''''+&copy; 2007 Kidney Associates, PLLC+''''%3c/td>%3c/tr>%3c/table>%3c/center>%0a%3c %0a%3c %0a%3c %0a%3c %0a---%0a> %3cbr />%0a> %0a> %3ctable valign="top" center>%3ctr>%3ctd valign="top">Attach:kidney_logo.jpg%3c/td>%3ctd valign="top">''''+&copy; 2007 Kidney Associates, PLLC+''''%3c/td>%3c/tr>%3c/table>%0a> %0a> %0a> %0a> %0a
+host:1177907024=64.9.140.60
+author:1177906923=
+diff:1177906923:1177906868:=9,13c9,13%0a%3c %3ctable valign="top" center>%3ctr>%3ctd valign="top">Attach:kidney_logo.jpg%3c/td>%3ctd valign="top">''''+&copy; 2007 Kidney Associates, PLLC+''''%3c/td>%3c/tr>%3c/table>%0a%3c %0a%3c %0a%3c %0a%3c %0a---%0a> %3ctable valign="top">%3ctr>%3ctd valign="top">Attach:kidney_logo.jpg%3c/td>%3ctd valign="top">''''+&copy; 2007 Kidney Associates, PLLC+''''%3c/td>%3c/tr>%3c/table>%0a> %0a> %0a> %0a> %0a
+host:1177906923=64.9.140.60
+author:1177906868=
+diff:1177906868:1177906795:=9,13c9,12%0a%3c %3ctable valign="top">%3ctr>%3ctd valign="top">Attach:kidney_logo.jpg%3c/td>%3ctd valign="top">''''+&copy; 2007 Kidney Associates, PLLC+''''%3c/td>%3c/tr>%3c/table>%0a%3c %0a%3c %0a%3c %0a%3c %0a---%0a> %3ctable valign="top">%3ctr>%3ctd valign="top">Attach:kidney_logo.jpg%3c/td>%3ctd valign="top">&copy; 2007 Kidney Associates, PLLC%3c/td>%3c/tr>%3c/table>%0a> %0a> %0a> %0a
+host:1177906868=64.9.140.60
+author:1177906795=
+diff:1177906795:1177906679:=9,12c9,12%0a%3c %3ctable valign="top">%3ctr>%3ctd valign="top">Attach:kidney_logo.jpg%3c/td>%3ctd valign="top">&copy; 2007 Kidney Associates, PLLC%3c/td>%3c/tr>%3c/table>%0a%3c %0a%3c %0a%3c %0a---%0a> %0a> %3ctable valign="top">%3ctr>%3ctd valign="top">&copy; 2007 Kidney Associates, PLLC%3c/td>%3ctd valign="top">Attach:kidney_logo.jpg%3c/td>%3c/tr>%3c/table>%0a> %0a> %0a
+host:1177906795=64.9.140.60
+author:1177906679=
+diff:1177906679:1177906583:=8,12c8,20%0a%3c %0a%3c %0a%3c %3ctable valign="top">%3ctr>%3ctd valign="top">&copy; 2007 Kidney Associates, PLLC%3c/td>%3ctd valign="top">Attach:kidney_logo.jpg%3c/td>%3c/tr>%3c/table>%0a%3c %0a%3c %0a---%0a> %3c%3c%3c%3c%3c%3c%3c %0a> %0a> %0a> %3ctable valign="top">%3ctr>%3ctd valign="top">&copy; 2007 Kidney Associates, PLLC.Attach:kidney_logo.jpg%3c/td>%3c/td>%3c/table>%0a> =======%0a> %3cbr />%0a> %3c%3c%3c%3c%3c%3c%3c %0a> %0a> %3ctable valign="top">%3ctr>%3ctd>&copy; 2007 Kidney Associates, PLLC.Attach:kidney_logo.jpg%3c/td>%3c/td>%3c/table>%0a> >>>>>>> %0a> %0a> %0a> %3cbr>%0a
+host:1177906679=64.9.140.60
+author:1177906583=
+diff:1177906583:1177906545:=7a8%0a> %3cbr />%0a10,15d10%0a%3c %0a%3c %3ctable valign="top">%3ctr>%3ctd valign="top">&copy; 2007 Kidney Associates, PLLC.Attach:kidney_logo.jpg%3c/td>%3c/td>%3c/table>%0a%3c =======%0a%3c %3cbr />%0a%3c %3c%3c%3c%3c%3c%3c%3c %0a%3c %0a17,19c12,13%0a%3c >>>>>>> %0a%3c %0a%3c %0a---%0a> %0a> %0a
+host:1177906583=64.9.140.60
+author:1177906545=
+diff:1177906545:1177906458:=9,13c9,11%0a%3c %3c%3c%3c%3c%3c%3c%3c %0a%3c %0a%3c %3ctable valign="top">%3ctr>%3ctd>&copy; 2007 Kidney Associates, PLLC.Attach:kidney_logo.jpg%3c/td>%3c/td>%3c/table>%0a%3c %0a%3c %0a---%0a> %0a> &copy; 2007 Kidney Associates, PLLC.%3cstyle="valign:top;">Attach:kidney_logo.jpg%0a> %0a14a13%0a> %3cbr>%0a
+host:1177906545=64.9.140.60
+author:1177906458=
+diff:1177906458:1177906325:=9,11c9,13%0a%3c %0a%3c &copy; 2007 Kidney Associates, PLLC.%3cstyle="valign:top;">Attach:kidney_logo.jpg%0a%3c %0a---%0a> %3c%3c%3c%3c%3c%3c%3c %0a> &copy; 2007 Kidney Associates, PLLC.%25float left valign=top%25 Attach:kidney_logo.jpg%0a> =======%0a> &copy; 2007 Kidney Associates, PLLC. Attach:kidney_logo.jpg%0a> >>>>>>> %0a
+host:1177906458=64.9.140.60
+author:1177906325=
+diff:1177906325:1177906118:=9,11d8%0a%3c %3c%3c%3c%3c%3c%3c%3c %0a%3c &copy; 2007 Kidney Associates, PLLC.%25float left valign=top%25 Attach:kidney_logo.jpg%0a%3c =======%0a13d9%0a%3c >>>>>>> %0a19c15%0a%3c %3c/span>%0a---%0a> %3c/span>%0a\ No newline at end of file%0a
+host:1177906325=64.9.140.60
+author:1177906118=
+diff:1177906118:1177906067:=9c9%0a%3c &copy; 2007 Kidney Associates, PLLC. Attach:kidney_logo.jpg%0a---%0a> &copy; 2007 Kidney Associates, PLLC. Attach:file.ext%0a
+host:1177906118=64.9.140.60
+author:1177906067=
+diff:1177906067:1177292009:=9c9%0a%3c &copy; 2007 Kidney Associates, PLLC. Attach:file.ext%0a---%0a> &copy; 2007 Kidney Associates, PLLC.%0a
+host:1177906067=64.9.140.60
+author:1177292009=
+diff:1177292009:1177291994:=11a12%0a> %3cbr>%0a
+host:1177292009=128.12.166.240
+author:1177291994=
+diff:1177291994:1177291982:=0a1%0a> %3cbr>%0a8d8%0a%3c %3cbr />%0a
+host:1177291994=128.12.166.240
+author:1177291982=
+diff:1177291982:1177289715:=1d0%0a%3c %3cbr>%0a
+host:1177291982=128.12.166.240
+author:1177289715=
+diff:1177289715:1171852170:=2,3c2%0a%3c | %3ca href="/Patients/">Patients%3c/a>%0a%3c | %3ca href="/PlansAndHospitals/">Plans &amp; Hospitals%3c/a>%0a---%0a> | %3ca href="/Education/">Education%3c/a>%0a5,6c4,8%0a%3c | %3ca href="/Providers/">Providers%3c/a>%0a%3c | %3ca href="/DialysisAndTransplant/">Dialysis &amp; Transplant%3c/a>%0a---%0a> | %3ca href="/Events/">Events%3c/a>%0a> | %3ca href="/PatientServices/">Patient Services%3c/a>%0a> | %3ca href="/Professionals/">Professionals%3c/a>%0a> | %3ca href="/Donations/">Donations%3c/a>%0a> | %3ca href="/Links/">Links%3c/a>%3cbr />%0a8c10,11%0a%3c &copy; 2007 Kidney Associates, PLLC.%0a---%0a> %3ca href="http://www.kidney.org/about/privacy.cfm" title="national kidney foundation privacy policy" class="secondary">Our Privacy Policy%3c/a>%0a> | &copy; 2007 National Kidney Foundation, Inc.%0a15c18%0a%3c %3c/span>%0a\ No newline at end of file%0a---%0a> %3c/span>%0a
+host:1177289715=128.12.166.240
+author:1171852170=
+diff:1171852170:1171852030:=1,8c1,7%0a%3c %3ca href="/About/">About%3c/a>%0a%3c | %3ca href="/Education/">Education%3c/a>%0a%3c | %3ca href="/Research/">Research%3c/a>%0a%3c | %3ca href="/Events/">Events%3c/a>%0a%3c | %3ca href="/PatientServices/">Patient Services%3c/a>%0a%3c | %3ca href="/Professionals/">Professionals%3c/a>%0a%3c | %3ca href="/Donations/">Donations%3c/a>%0a%3c | %3ca href="/Links/">Links%3c/a>%3cbr />%0a---%0a> %3ca href="http://www.kidney.org/kidneyDisease/">Kidney Disease%3c/a>%0a> | %3ca href="http://www.kidney.org/patients/">Patients%3c/a>%0a> | %3ca href="http://www.kidney.org/transplantation/">Transplantation%3c/a>%0a> | %3ca href="http://www.kidney.org/professionals/">Professionals%3c/a>%0a> | %3ca href="http://www.kidney.org/news/">News and Events%3c/a>%0a> | %3ca href="http://www.kidney.org/support/">You Can Help%3c/a>%0a> | %3ca href="http://www.kidney.org/about/">Who We Are%3c/a>%3cbr />%0a10c9,10%0a%3c %3ca href="http://www.kidney.org/about/privacy.cfm" title="national kidney foundation privacy policy" class="secondary">Our Privacy Policy%3c/a>%0a---%0a> %3ca href="http://www.kidney.org/about/sitemap.cfm" title="national kidney foundation site map" class="secondary">Site Map%3c/a>%0a> | %3ca href="http://www.kidney.org/about/privacy.cfm" title="national kidney foundation privacy policy" class="secondary">Our Privacy Policy%3c/a>%0a
+host:1171852170=216.145.49.15
+author:1171852030=
+diff:1171852030:1171851979:=13,15c13%0a%3c %3cbr>%0a%3c %3cbr>%0a%3c %3cspan style="color: #cccccc;">Admin: %3ca href="javascript:" onclick="quickHelp(); return false;">%3cspan style="color: #cccccc;">help%3c/span>%3c/a>%0a---%0a> Admin: %3ca href="javascript:" onclick="quickHelp(); return false;">%3cspan style="color: #cccccc;">help%3c/span>%3c/a>%0a18d15%0a%3c %3c/span>%0a
+host:1171852030=216.145.49.15
+author:1171851979=
+diff:1171851979:1171851960:=14,15c14,15%0a%3c , %3ca href="javascript:" onclick="quickEdit(); return false;">%3cspan style="color: #cccccc;">edit%3c/span>%3c/a>%0a%3c , %3ca href="javascript:" onclick="quickSidebar(); return false;">%3cspan style="color: #cccccc;">left%3c/span>%3c/a>%0a---%0a> , %3ca href="javascript:" onclick="quickEdit(); return false;">edit%3c/a>%0a> , %3ca href="javascript:" onclick="quickSidebar(); return false;">left%3c/a>%0a
+host:1171851979=216.145.49.15
+author:1171851960=
+diff:1171851960:1171851878:=10a11,13%0a> | Admin: %3ca href="javascript:" onclick="quickHelp(); return false;">help%3c/a>%0a> , %3ca href="javascript:" onclick="quickEdit(); return false;">edit%3c/a>%0a> , %3ca href="javascript:" onclick="quickSidebar(); return false;">left%3c/a>%0a12,15d14%0a%3c %3cbr>%0a%3c Admin: %3ca href="javascript:" onclick="quickHelp(); return false;">%3cspan style="color: #cccccc;">help%3c/span>%3c/a>%0a%3c , %3ca href="javascript:" onclick="quickEdit(); return false;">edit%3c/a>%0a%3c , %3ca href="javascript:" onclick="quickSidebar(); return false;">left%3c/a>%0a
+host:1171851960=216.145.49.15
+author:1171851878=
+diff:1171851878:1171791436:=11,13d10%0a%3c | Admin: %3ca href="javascript:" onclick="quickHelp(); return false;">help%3c/a>%0a%3c , %3ca href="javascript:" onclick="quickEdit(); return false;">edit%3c/a>%0a%3c , %3ca href="javascript:" onclick="quickSidebar(); return false;">left%3c/a>%0a
+host:1171851878=216.145.49.15
+author:1171791436=
+diff:1171791436:1171791436:=1,11d0%0a%3c %3ca href="http://www.kidney.org/kidneyDisease/">Kidney Disease%3c/a>%0a%3c | %3ca href="http://www.kidney.org/patients/">Patients%3c/a>%0a%3c | %3ca href="http://www.kidney.org/transplantation/">Transplantation%3c/a>%0a%3c | %3ca href="http://www.kidney.org/professionals/">Professionals%3c/a>%0a%3c | %3ca href="http://www.kidney.org/news/">News and Events%3c/a>%0a%3c | %3ca href="http://www.kidney.org/support/">You Can Help%3c/a>%0a%3c | %3ca href="http://www.kidney.org/about/">Who We Are%3c/a>%3cbr />%0a%3c %3cbr />%0a%3c %3ca href="http://www.kidney.org/about/sitemap.cfm" title="national kidney foundation site map" class="secondary">Site Map%3c/a>%0a%3c | %3ca href="http://www.kidney.org/about/privacy.cfm" title="national kidney foundation privacy policy" class="secondary">Our Privacy Policy%3c/a>%0a%3c | &copy; 2007 National Kidney Foundation, Inc.%0a
+host:1171791436=128.12.166.240

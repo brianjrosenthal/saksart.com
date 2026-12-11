@@ -1,0 +1,32 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182397756
+host=66.142.130.88
+name=Heritage.Jamestowne
+rev=7
+targets=
+text=%3cdiv style="float:right; text-align: center; margin-left: 10px">\%0aAttach:Jamestowne_260px.png \\%0aJamestowne 2007, A New Day\\%0a&copy; Judith-Ann Saks\\%0aoil on canvas\\%0a[[Attach:Jamestowne_full.jpg | Larger Image]]%0a%3c/div>%0a!Jamestowne A New Day%0aThis painting has won a National First Prize for Acrylics.%0a%0aA New Day – A Heritage Remembered represents the beginning of the settling of Jamestown, the first permanent English settlement in America in 1607, and a new day in the history of the world.%0a%0aThe settling of Jamestown, celebrates its four hundredth anniversary this year.  It is a heritage all of us should remember as an entire new world opened up.  Descendants of these first settlers, along with those of the twelve other colonies, would become a major part of the American Revolution resulting in a new country, the United States, the greatest nation of the world. %0a %0aIn the painting, the sun rises on a new day.  Three small sailing ships, the Susan Constant, the Godspeed, and the Discovery, arrive at what would become Jamestown.  Painting of these ships is based on authentic wooden models of the three ships.  The terrain is based on written accounts of the land and the James River which was deep enough for the ships to be anchored to trees, as there were no docks.  On shore is the beautiful Indian princess, Matoaka, known as Pocahontas, holding an ear of corn.  Pocahontas supplied corn, other food, and farming advice to the settlers.  Behind her is her father Wahunsunacock, better known as Chief Powhatan, who was the powerful ruler or werowance of the large Powhatan Confederacy.  They represent the Indians already in Virginia.  Also on shore are Captain John Smith, with his red hair and his musket, and two men unloading goods, representing the new settlers determined to settle a new land.  A new era begins. %0a%0a%0a(:include Heritage/Sidebar :)
+time=1182638872
+author:1182638872=
+diff:1182638872:1182638830:=
+host:1182638872=66.142.130.88
+author:1182638830=
+diff:1182638830:1182398541:=
+host:1182638830=66.142.130.88
+author:1182398541=
+diff:1182398541:1182398044:=18c18%0a%3c (:include Heritage/Sidebar :)%0a\ No newline at end of file%0a---%0a> (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182398541=68.88.224.156
+author:1182398044=
+diff:1182398044:1182397896:=9,10d8%0a%3c This painting has won a National First Prize for Acrylics.%0a%3c %0a
+host:1182398044=68.88.224.156
+author:1182397896=
+diff:1182397896:1182397859:=
+host:1182397896=68.88.224.156
+author:1182397859=
+diff:1182397859:1182397756:=11c11%0a%3c The settling of Jamestown, celebrates its four hundredth anniversary this year.  It is a heritage all of us should remember as an entire new world opened up.  Descendants of these first settlers, along with those of the twelve other colonies, would become a major part of the American Revolution resulting in a new country, the United States, the greatest nation of the world. %0a---%0a>   	The settling of Jamestown, celebrates its four hundredth anniversary this year.  It is a heritage all of us should remember as an entire new world opened up.  Descendants of these first settlers, along with those of the twelve other colonies, would become a major part of the American Revolution resulting in a new country, the United States, the greatest nation of the world. %0a
+host:1182397859=68.88.224.156
+author:1182397756=
+diff:1182397756:1182397756:=1,16d0%0a%3c %3cdiv style="float:right; text-align: center; margin-left: 10px">\%0a%3c Attach:Jamestowne_260px.png \\%0a%3c Jamestowne 2007, A New Day\\%0a%3c &copy; Judith-Ann Saks\\%0a%3c oil on canvas\\%0a%3c [[Attach:Jamestowne_full.jpg | Larger Image]]%0a%3c %3c/div>%0a%3c !Jamestowne A New Day%0a%3c A New Day – A Heritage Remembered represents the beginning of the settling of Jamestown, the first permanent English settlement in America in 1607, and a new day in the history of the world.%0a%3c %0a%3c   	The settling of Jamestown, celebrates its four hundredth anniversary this year.  It is a heritage all of us should remember as an entire new world opened up.  Descendants of these first settlers, along with those of the twelve other colonies, would become a major part of the American Revolution resulting in a new country, the United States, the greatest nation of the world. %0a%3c  %0a%3c In the painting, the sun rises on a new day.  Three small sailing ships, the Susan Constant, the Godspeed, and the Discovery, arrive at what would become Jamestown.  Painting of these ships is based on authentic wooden models of the three ships.  The terrain is based on written accounts of the land and the James River which was deep enough for the ships to be anchored to trees, as there were no docks.  On shore is the beautiful Indian princess, Matoaka, known as Pocahontas, holding an ear of corn.  Pocahontas supplied corn, other food, and farming advice to the settlers.  Behind her is her father Wahunsunacock, better known as Chief Powhatan, who was the powerful ruler or werowance of the large Powhatan Confederacy.  They represent the Indians already in Virginia.  Also on shore are Captain John Smith, with his red hair and his musket, and two men unloading goods, representing the new settlers determined to settle a new land.  A new era begins. %0a%3c %0a%3c %0a%3c (:include Abstract/Sidebar :)%0a\ No newline at end of file%0a
+host:1182397756=68.88.224.156

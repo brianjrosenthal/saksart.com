@@ -1,0 +1,14 @@
+version=pmwiki-2.1.27 ordered=1 urlencoded=1
+agent=Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.8.1.4) Gecko/20070515 Firefox/2.0.0.4
+author=
+csum=
+ctime=1182013840
+host=128.12.166.240
+name=Bicentennial.Topmenu
+rev=1
+targets=
+text=(:include Site.Topmenu lines=1..4 :)%0a(:cell:) %3ca class="main_menu main_menu_selected" href="/Bicentennial/Bicentennial">Bicentennial%3c/a>%0a(:include Site.Topmenu lines=6..12 :)
+time=1182013840
+author:1182013840=
+diff:1182013840:1182013840:=1,3d0%0a%3c (:include Site.Topmenu lines=1..4 :)%0a%3c (:cell:) %3ca class="main_menu main_menu_selected" href="/Bicentennial/Bicentennial">Bicentennial%3c/a>%0a%3c (:include Site.Topmenu lines=6..12 :)%0a\ No newline at end of file%0a
+host:1182013840=128.12.166.240
